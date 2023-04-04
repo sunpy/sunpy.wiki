@@ -1,6 +1,6 @@
-**# Scraper Rewrite**
+**Scraper Rewrite**
 
-**## Contributor Information**
+**Contributor Information**
 Name: My Le
 University: Case Western Reserve University
 Year: Sophomore
