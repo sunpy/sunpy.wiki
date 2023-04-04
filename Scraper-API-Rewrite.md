@@ -9,13 +9,14 @@ Slack: mhl88@case.edu
 Github: [StupidPork](https://github.com/StupidPork)
 PR link(s): [Updated Astro_Images.ipynb](https://github.com/OpenAstronomy/workshop_sunpy_astropy/compare/master...StupidPork:workshop_sunpy_astropy:master)
 
-
 **Background**
 I am a sophomore at Case Western Reserve University majoring in Computer Science and Computer Engineering. I have worked on multiple research projects using Python to implement machine learning models and have experience using PyTorch and data visualization libraries such as matplotlib and seaborn. As my primary concentration is Artificial Intelligence, I also have a solid mathematical foundation in linear algebra, convexity and optimization, and analysis, and a background in statistics and probability. In addition, I have a passion for astronomy and astrophysics, and have competed in the Science Olympiad in Astronomy in high school.
 I am also proficient in Java programming and am currently working on a few fullstack web and mobile development projects using HTML, CSS, Javascript, and MERN stack.
 I hope that joining GSoC 2023 would allow me to refine my programming skills, contribute to a codebase that serves users worldwide, and at the same time enjoy the process thanks to my joint passion for coding and astronomy.
+
 **Problem Statement**
 The documentation for the Scraper class is currently incomplete, lacks details and is not comprehensive, hence making it hard for developers to extract information from the API and use the methods. The algorithms are also not optimal for big data processing.
+
 **Project Implementation**
 Data extraction should be consistent and accurate, and the source code for the Scrapper class should be optimized and cleaned to boost readability and maintainability. In addition, there are a lot of different kinds of websites on the Internet, thus the data that the scraper might need to work with are extremely diverse. This can lead to a few problems:
 +) The formatting of the dates is also an issue because different countries in the world have different ways to format the dates, which leads to a higher data variance. In order to mitigate this, I will use the Python library dateutil to parse different date and time formats and convert them into a standardized format.
@@ -35,10 +36,13 @@ If multiple machines are not available, I would suggest multithreading because s
 +) I would also add support for authentication (OAuth).
 +) I would add support for data filtering. This would allow users to filter the data that is retrieved from the data source, reducing the amount of data that needs to be processed.
 +) I will ensure privacy and security of the target website and its users, complying with current privacy laws and regulations. It should not cause any harm or damage to the website, its servers, or its users, ensuring the best user experience possible.
+
 **Why I chose this project**
 As mentioned above, I also have a strong passion for astronomy and would love to integrate my programming and astronomy interests through this project. Rewriting an API is also a challenging task that requires deep understanding of the API's functionality and the requirements of the new implementation, which allows me to hone my problem-solving skills and push myself to the limit. Coming up with new ways to improve the Scraper API gives me a chance to exercise my creativity and come up with new and innovative solutions to problems, and I believe that my understanding of code architecture and best practices will also be significantly enhanced. Rewriting an API is also a great way for me to learn new skills and technologies, as I explore new ways of implementing the same functionality. Lastly, rewriting an API can have a significant impact on the product or service that uses it, and I am excited to make a meaningful contribution to the team or organization through contributing to an open source project that will serve many users worldwide.
+
 **Why I think I am a good fit for this project**
 With my background in Python programming for artificial intelligence and machine learning, I believe that I possess the necessary technical skills and knowledge for this project. Additionally, my familiarity with the SunPy API would allow me to start contributing right away. I am also familiar with Git version control and have used it for multiple projects both in and outside of class before. However, I have not contributed to open source before. My pull request to the SunPy repository was my first experience with open source.
+
 **What other people have done on this idea**
 The API has been revised many times in the past, with modifications and suggestions such as using parse instead of regex for the scraper to improve versatility, redesigning Scraper due to persisting bugs and issues (for instance, to convert Astropy Time objects to normal calendar dates), extracting code to a higher level, and implementing parallel queries
 
@@ -72,7 +76,6 @@ Final Week (August 21 - August  28)
 Functional replacement ready for review and merging into SunPy.
 Make final code improvements based on feedback from mentors. 
 Submit final code and documentation for review and evaluation.
-
 
 **GSoC Questions**
 Have you participated previously in GSoC? When? With which project?
