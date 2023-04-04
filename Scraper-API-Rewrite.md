@@ -1,4 +1,4 @@
-**#Scraper Rewrite**
+**# Scraper Rewrite**
 **## Contributor Information**
 Name: My Le
 University: Case Western Reserve University
