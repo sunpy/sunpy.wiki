@@ -1,5 +1,18 @@
 # Weekly Community Meetings Archive
 
+## 29 March 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* Any follow-ups from docs sprint last week
+    * Reorganization of the coordinates docs: https://github.com/sunpy/sunpy/pull/6881
+* Last minute thoughts on DASH proposal: https://hackmd.io/ZTx626O3RJ6wAG64gjXDcg
+* PR review
+    * GOES temperature functionality: https://github.com/sunpy/sunkit-instruments/pull/81
+
+### Notes
+
 ## 15 March 2023
 
 ### Agenda
