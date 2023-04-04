@@ -80,7 +80,7 @@ The API has been revised many times in the past, with modifications and suggesti
 
 **Timeline**
 
-**Community Bonding Period (May 4 - May 28) **
+**Community Bonding Period (May 4 - May 28)**
 
 Get to know the mentor and other members of the OpenAstronomy community
 
@@ -90,19 +90,19 @@ Setup a development environment.
 
 Discuss the project requirements and goals with the mentor and the API Design
 
-**Week 1 - 2 (May 29 - June 12) **
+**Week 1 - 2 (May 29 - June 12)**
 
 Get used to the functionalities of the current Scraper
 
 Come up with and implement a general outline of what the new Scraper class should look like, refining the user interface if needed 
 
-**Week 3 - 4 (June 13 - June 26) **
+**Week 3 - 4 (June 13 - June 26)**
 
 Figure out if we can use parse instead of python regex.
 
 Implement functionalities described above if suitable.
 
-**Week 5 - 6 (June 27 - July 10) **
+**Week 5 - 6 (June 27 - July 10)**
 
 Finish implementing functionalities, finish a functional scraper.
 
@@ -112,7 +112,7 @@ Testing and debugging.
 
 Partial skeleton of scraper written
 
-**Week 7 - 8 (July 14 – July 24) **
+**Week 7 - 8 (July 14 – July 24)**
 
 Clean up and refactor code as necessary, improve readability and maintainability.
 
@@ -120,7 +120,7 @@ Add any missing functionality, if applicable.
 
 Maximize performance.
 
-**Week 9 - 10 (July 25 - August 21) **
+**Week 9 - 10 (July 25 - August 21)**
 
 Continue improving performance metrics.
 
@@ -130,7 +130,7 @@ Finalizing last-minute changes.
 
 Submit code for review and feedback from mentors. 
 
-**Final Week (August 21 - August  28) **
+**Final Week (August 21 - August  28)**
 
 Functional replacement ready for review and merging into SunPy.
 
