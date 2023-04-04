@@ -1,12 +1,19 @@
 **Scraper Rewrite**
 
 **Contributor Information**
+
 Name: My Le
+
 University: Case Western Reserve University
+
 Year: Sophomore
+
 Email: mhl88@case.edu
+
 Slack: mhl88@case.edu
+
 Github: [StupidPork](https://github.com/StupidPork)
+
 PR link(s): [Updated Astro_Images.ipynb](https://github.com/OpenAstronomy/workshop_sunpy_astropy/compare/master...StupidPork:workshop_sunpy_astropy:master)
 
 **Background**
