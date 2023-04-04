@@ -67,17 +67,20 @@ If multiple machines are not available, I would suggest multithreading because s
 +) I will ensure privacy and security of the target website and its users, complying with current privacy laws and regulations. It should not cause any harm or damage to the website, its servers, or its users, ensuring the best user experience possible.
 
 **Why I chose this project**
+
 As mentioned above, I also have a strong passion for astronomy and would love to integrate my programming and astronomy interests through this project. Rewriting an API is also a challenging task that requires deep understanding of the API's functionality and the requirements of the new implementation, which allows me to hone my problem-solving skills and push myself to the limit. Coming up with new ways to improve the Scraper API gives me a chance to exercise my creativity and come up with new and innovative solutions to problems, and I believe that my understanding of code architecture and best practices will also be significantly enhanced. Rewriting an API is also a great way for me to learn new skills and technologies, as I explore new ways of implementing the same functionality. Lastly, rewriting an API can have a significant impact on the product or service that uses it, and I am excited to make a meaningful contribution to the team or organization through contributing to an open source project that will serve many users worldwide.
 
 **Why I think I am a good fit for this project**
+
 With my background in Python programming for artificial intelligence and machine learning, I believe that I possess the necessary technical skills and knowledge for this project. Additionally, my familiarity with the SunPy API would allow me to start contributing right away. I am also familiar with Git version control and have used it for multiple projects both in and outside of class before. However, I have not contributed to open source before. My pull request to the SunPy repository was my first experience with open source.
 
 **What other people have done on this idea**
+
 The API has been revised many times in the past, with modifications and suggestions such as using parse instead of regex for the scraper to improve versatility, redesigning Scraper due to persisting bugs and issues (for instance, to convert Astropy Time objects to normal calendar dates), extracting code to a higher level, and implementing parallel queries
 
 **Timeline**
 
-Community Bonding Period (May 4 - May 28) 
+**Community Bonding Period (May 4 - May 28) **
 
 Get to know the mentor and other members of the OpenAstronomy community
 
@@ -87,29 +90,29 @@ Setup a development environment.
 
 Discuss the project requirements and goals with the mentor and the API Design
 
-Week 1 - 2 (May 29 - June 12) 
+**Week 1 - 2 (May 29 - June 12) **
 
 Get used to the functionalities of the current Scraper
 
 Come up with and implement a general outline of what the new Scraper class should look like, refining the user interface if needed 
 
-Week 3 - 4 (June 13 - June 26) 
+**Week 3 - 4 (June 13 - June 26) **
 
 Figure out if we can use parse instead of python regex.
 
 Implement functionalities described above if suitable.
 
-Week 5 - 6 (June 27 - July 10) 
+**Week 5 - 6 (June 27 - July 10) **
 
 Finish implementing functionalities, finish a functional scraper.
 
 Testing and debugging.
 
-First Evaluation (July 11, 2023)
+**First Evaluation (July 11, 2023)**
 
 Partial skeleton of scraper written
 
-Week 7 - 8 (July 14 – July 24) 
+**Week 7 - 8 (July 14 – July 24) **
 
 Clean up and refactor code as necessary, improve readability and maintainability.
 
@@ -117,7 +120,7 @@ Add any missing functionality, if applicable.
 
 Maximize performance.
 
-Week 9 - 10 (July 25 - August 21) 
+**Week 9 - 10 (July 25 - August 21) **
 
 Continue improving performance metrics.
 
@@ -127,7 +130,7 @@ Finalizing last-minute changes.
 
 Submit code for review and feedback from mentors. 
 
-Final Week (August 21 - August  28) 
+**Final Week (August 21 - August  28) **
 
 Functional replacement ready for review and merging into SunPy.
 
