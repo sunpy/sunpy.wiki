@@ -17,14 +17,19 @@ Github: [StupidPork](https://github.com/StupidPork)
 PR link(s): [Updated Astro_Images.ipynb](https://github.com/OpenAstronomy/workshop_sunpy_astropy/compare/master...StupidPork:workshop_sunpy_astropy:master)
 
 **Background**
+
 I am a sophomore at Case Western Reserve University majoring in Computer Science and Computer Engineering. I have worked on multiple research projects using Python to implement machine learning models and have experience using PyTorch and data visualization libraries such as matplotlib and seaborn. As my primary concentration is Artificial Intelligence, I also have a solid mathematical foundation in linear algebra, convexity and optimization, and analysis, and a background in statistics and probability. In addition, I have a passion for astronomy and astrophysics, and have competed in the Science Olympiad in Astronomy in high school.
+
 I am also proficient in Java programming and am currently working on a few fullstack web and mobile development projects using HTML, CSS, Javascript, and MERN stack.
+
 I hope that joining GSoC 2023 would allow me to refine my programming skills, contribute to a codebase that serves users worldwide, and at the same time enjoy the process thanks to my joint passion for coding and astronomy.
 
 **Problem Statement**
+
 The documentation for the Scraper class is currently incomplete, lacks details and is not comprehensive, hence making it hard for developers to extract information from the API and use the methods. The algorithms are also not optimal for big data processing.
 
 **Project Implementation**
+
 Data extraction should be consistent and accurate, and the source code for the Scrapper class should be optimized and cleaned to boost readability and maintainability. In addition, there are a lot of different kinds of websites on the Internet, thus the data that the scraper might need to work with are extremely diverse. This can lead to a few problems:
 
 +) The formatting of the dates is also an issue because different countries in the world have different ways to format the dates, which leads to a higher data variance. In order to mitigate this, I will use the Python library dateutil to parse different date and time formats and convert them into a standardized format.
