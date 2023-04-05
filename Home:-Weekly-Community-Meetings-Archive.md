@@ -1,5 +1,44 @@
 # Weekly Community Meetings Archive
 
+## 5 April 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* Consensus on diátaxis reorganization
+    * https://github.com/sunpy/sunpy/pull/6881
+* SPD Prep
+    * Do we need money for anything else besides rooms, AV equipment? Food? Swag? SPD is offering.
+    * Work on demo, planning
+    * Solicit ideas from the community ahead of SPD? e.g. announcement in Solar News asking people what they want to know, what they are confused about
+* PR review
+    * Wrap up open PRs from tutorial sprint
+    * GOES temperature functionality: https://github.com/sunpy/sunkit-instruments/pull/81
+
+### Notes
+
+
+- diataxis discussion
+    - Clarified that the currently named "Guides" section is actually "explanation" (in the language of diataxis)
+    - Suggested renaming, either "Explanation" or "Topic Guides"
+    - So we have an "Explanation" section, but we do not have a "how-to guides" section
+    - Discussion around state of example gallery--so much useful content but an admixture of tutorial, how-to, explanation
+    - We need to assess the gallery in terms of this division
+    - Nashpy how-to was brought up as a good example of how-tos: https://nashpy.readthedocs.io/en/stable/how-to/index.html
+    - one issue with example gallery is that there should be an image with each entry--do not want our how-to guide beholden to that requirement and often not needed
+    - **Next step:** create a how-to guide based on what is in the existing example gallery
+        - Maybe restructure and simplify some of the gallery examples to be how-to guides--moving explanatory text to "explanation" and removing graphics if they are not needed
+        - Could also add a "how do I..." table a la `xarray`--useful for one-liners (e.g. `save`, `plot`)
+    - Focus of the 5.0 release should be docs revamp--we do not want this to be halfway done when we release
+- SPD plans
+    - Still need to do demo prep (next week)
+    - Money could be spent on food to attract people, especially during the lunch sessions
+    - Tentatively create a brief survey for people to fill out prior to SPD to find out what people are interested in hearing about, what kind of content do they want to see
+    - Alasdair mentioned that SolarMonitor user survey was really successful
+    - Laura pointed out that if we rerun survey, should be targeted in our questioning
+    - Too open-ended does not often elicit useful responses
+    - Brought up point about re-running the survey at some point--maybe pared down
+
 ## 29 March 2023
 
 ### Agenda
