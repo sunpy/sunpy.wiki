@@ -61,9 +61,8 @@ To enhance the Sunpy Scraper, I will conduct a thorough analysis of the current 
 ---
 ### Final Evaluation (August 21 - August 28)
 ---
-* The SunPy web scraper should function with no bugs and is well-documented in its docstrings, examples, and presentation to the team. All *
-* specifications for the project should be met according to the mentor instruction. A stable well-documented iOS application with the above feature 
-* implemented according to the specifications from the mentors. 
+* The SunPy web scraper should function with no bugs and is well-documented in its docstrings, examples, and presentation to the team.  
+* All specifications for the project should be met according to the mentor instruction. A stable well-documented iOS application with the above feature implemented according to the specifications from the mentors. 
 
 ## Other Commitments:
 I will be taking part in a tech startup internship this Summer which tentatively ends on August 31st. I believe taking part in an internship will not deter or take away any time that would be placed separately on the OpenAstronomy project. I have demonstrated time management skills and the passion to guarantee 20 hours a week dedicated to this open source project for the Summer semester. This web scraper program for an astronomy based project really emboldens my next steps as a developer and I can’t see myself engaging in an opportunity like this in the foreseeable future. I sincerely believe that given my passion in astronomy and open-source opportunities, and my strong fundamentals in python, then strong results by engaging in this project will follow.
