@@ -14,7 +14,7 @@ I am a second-year computer science student with experience in web scraping, Pyt
 
 I have also worked on mobile development projects using Flutter and Dart, and had experience in Android Development using Android Studio and also have experience in backend development, particularly in working with Node.js, Express.js, REST APIs, AWS Lambda, and Firebase. I am also proficient in various programming languages such as Java, Python, and C.
 
-I am excited to submit my proposal for the "Scraper Rewrite" project as part of the Google Summer of Code 2023 program. Working on this project would also provide an excellent opportunity for me to improve my skills in Python programming, web scraping, and data analysis, as well as to gain experience in the field of astronomy and astrophysics. 
+I am excited to submit my proposal for the "Scraper Rewrite" project as part of the Google Summer of Code 2023 program. Working on this project would also provide an excellent opportunity for me to improve my skills in Python programming, web scraping, and data analysis, as well as to gain experience in the field of astronomy and astrophysics.
 
 
 
@@ -24,11 +24,11 @@ The current Scraper used by Sunpy to gather information is outdated and ineffici
 
 ### How do you plan to implement the project?
 I will first analyze the current scraper code and identify areas for improvement. I will then develop a new scraper using Python and modern libraries, such that it is more efficient. The new scraper should be able to extract relevant information from the website(For e.g.: proba2.oma.be). Also use parse instead of regex to make it less confusing for clients to search. I will also develop tests to ensure the scraper is working correctly. Additionally, the scraper should be able to handle errors and edge cases gracefully, such as dealing with inconsistent formatting and handling timeouts.
-The new scraper should be well-documented and easily configurable so that it can be used by other members of the Sunpy community to gather information. The new scraper will require changes to the SunPy codebase, specifically to the code using the current scraper. 
+The new scraper should be well-documented and easily configurable so that it can be used by other members of the Sunpy community to gather information. The new scraper will require changes to the SunPy codebase, specifically to the code using the current scraper.
 
 ### What are your contributions to the SunPy Project so far?
-* [PR: 6796](https://github.com/sunpy/sunpy/pull/6796): Fixed the issue [Autoalign plotting of maps is off by half a pixel #6794](https://github.com/sunpy/sunpy/issues/6794) with the help of mentors [Albert Y. Shih](https://github.com/ayshih) and [Nabil Freij](https://github.com/nabobalis). It fixed the bug in the pcolormesh() function call to supply the pixel edges explicitly preventing the result from being misaligned by half a pixel.  
-* [PR: 6904](https://github.com/sunpy/sunpy/pull/6904): Fixing the issue [Add "imshow" as an option for autoalign plotting of maps #6812](https://github.com/sunpy/sunpy/issues/6812). It added the imshow() function as an option for autoalign parameter when plotting a map. 
+* [PR: 6796](https://github.com/sunpy/sunpy/pull/6796): Fixed the issue [Autoalign plotting of maps is off by half a pixel #6794](https://github.com/sunpy/sunpy/issues/6794) with the help of mentors [Albert Y. Shih](https://github.com/ayshih) and [Nabil Freij](https://github.com/nabobalis). It fixed the bug in the pcolormesh() function call to supply the pixel edges explicitly preventing the result from being misaligned by half a pixel.
+* [PR: 6904](https://github.com/sunpy/sunpy/pull/6904): Fixing the issue [Add "imshow" as an option for autoalign plotting of maps #6812](https://github.com/sunpy/sunpy/issues/6812). It added the imshow() function as an option for autoalign parameter when plotting a map.
 
 
 
@@ -52,37 +52,37 @@ Some of the issues and PRs are:-
 
 
 
-## Timeline 
-### Community Bonding Period (May 4 - May 28) 
+## Timeline
+### Community Bonding Period (May 4 - May 28)
 * Get to know the mentor and other members of the OpenAstronomy community
 * Get familiarized with the existing codebase and project documentation and tools used in the project
 * Discuss the project requirements and goals with the mentor and the API Design
 
-### Week 1 - 2 (May 29 - June 12) 
+### Week 1 - 2 (May 29 - June 12)
 * Experimenting with the current Scrapper and reviewing the current Class.
 * Implementing a basic version of the scraper using BeautifulSoup 4, requests.
 
-### Week 3 - 4 (June 13 - June 26) 
+### Week 3 - 4 (June 13 - June 26)
 * Figured out if we can use parse instead of python regex.
 * Functional scraper written
-### Week 5 - 6 (June 27 - July 10) 
+### Week 5 - 6 (June 27 - July 10)
 * Finished scraper implementation.
 * Testing and debugging.
 * First Evaluation (July 11, 2023)
 * Partial skeleton of scraper written
-### Week 7 - 8 (July 14 – July 24) 
+### Week 7 - 8 (July 14 – July 24)
 * Refactoring code as necessary.
 * Adding any missing functionality.
-* Implement performance improvements where possible. 
-### Week 9 - 10 (July 25 - August 21) 
-* Continue to work on performance improvements. 
+* Implement performance improvements where possible.
+### Week 9 - 10 (July 25 - August 21)
+* Continue to work on performance improvements.
 * Writing documentation and preparing for final evaluation.
-* Finalizing any last-minute changes. 
-* Submit code for review and feedback from mentors. 
-### Final Week (August 21 - August  28) 
+* Finalizing any last-minute changes.
+* Submit code for review and feedback from mentors.
+### Final Week (August 21 - August  28)
 * Functional replacement ready for review and merging into Sunpy.
-* Make final code improvements based on feedback from mentors. 
-* Submit final code and documentation for review and evaluation. 
+* Make final code improvements based on feedback from mentors.
+* Submit final code and documentation for review and evaluation.
 
 
 ### Have you participated previously in GSoC? When? With which project?
@@ -103,7 +103,7 @@ I have done a lot of Python projects which are based on Scraping using Beautiful
 
 
 ### What is your experience with open source software?
-I have contributed to a few open-source projects, including SunPy. My experience with open source software is limited, but I am excited to learn more about contributing to the SunPy Project. 
+I have contributed to a few open-source projects, including SunPy. My experience with open source software is limited, but I am excited to learn more about contributing to the SunPy Project.
 ### Have you ever used git or another version control system?
 I have worked on some personal projects where I have used Git for version control.
 ## References

@@ -34,15 +34,15 @@ Data extraction should be consistent and accurate, and the source code for the S
 
 +) The formatting of the dates is also an issue because different countries in the world have different ways to format the dates, which leads to a higher data variance. In order to mitigate this, I will use the Python library dateutil to parse different date and time formats and convert them into a standardized format.
 
-+) I will optimize data retrieval, using efficient data retrieval techniques, such as caching or pre-fetching, to reduce the time it takes to retrieve data. This would reduce the amount of network traffic and improve performance. Processing speed should be maximized without causing too much strain on the website's servers. 
++) I will optimize data retrieval, using efficient data retrieval techniques, such as caching or pre-fetching, to reduce the time it takes to retrieve data. This would reduce the amount of network traffic and improve performance. Processing speed should be maximized without causing too much strain on the website's servers.
 
-For caching, I would suggest using database caching with MongoDB, a NoSQL database. It is highly scalable, and provides features like replication and sharding to support high availability and performance. 
+For caching, I would suggest using database caching with MongoDB, a NoSQL database. It is highly scalable, and provides features like replication and sharding to support high availability and performance.
 
 For pre-fetching, I will use asynchronous programming. This can be done using the library asyncio in Python.
 
-+) The class should have good error-handling capabilities and continue the scraping process if possible instead of crashing or stopping at an error to ensure robustness. This could include catching and logging exceptions, or providing better error messages to the user. 
++) The class should have good error-handling capabilities and continue the scraping process if possible instead of crashing or stopping at an error to ensure robustness. This could include catching and logging exceptions, or providing better error messages to the user.
 
-+) Due to the large volume of data, algorithms used by the Scrapper class should be optimized for big data processing. 
++) Due to the large volume of data, algorithms used by the Scrapper class should be optimized for big data processing.
 
 I would use distributed processing for this project, because the scraper we are using is network-bound (limited by network bandwidth and latency) and requires a lot of memory due to the volume of data. In distributed processing, each node can have its own memory space, satisfying memory requirements. Distributed processing is also suitable for large-scale scaping, and it handles errors gracefully, ensuring robustness.
 
@@ -94,7 +94,7 @@ Discuss the project requirements and goals with the mentor and the API Design
 
 Get used to the functionalities of the current Scraper
 
-Come up with and implement a general outline of what the new Scraper class should look like, refining the user interface if needed 
+Come up with and implement a general outline of what the new Scraper class should look like, refining the user interface if needed
 
 **Week 3 - 4 (June 13 - June 26)**
 
@@ -128,13 +128,13 @@ Writing documentation and preparing for final evaluation.
 
 Finalizing last-minute changes.
 
-Submit code for review and feedback from mentors. 
+Submit code for review and feedback from mentors.
 
 **Final Week (August 21 - August  28)**
 
 Functional replacement ready for review and merging into SunPy.
 
-Make final code improvements based on feedback from mentors. 
+Make final code improvements based on feedback from mentors.
 
 Submit final code and documentation for review and evaluation.
 
@@ -154,5 +154,5 @@ I am
 
 How much time do you plan to invest in the project before, during, and after the Summer of Code?
 
-I can work on it for around 30 hours per week. I am doing undergraduate research at my school over the summer, but other than that, I am not taking 
+I can work on it for around 30 hours per week. I am doing undergraduate research at my school over the summer, but other than that, I am not taking
 classes or any other commitments.

@@ -1,9 +1,9 @@
 # [SunPy] Refactoring the Current OpenAstronomy Web Scraper to Reduce Bugs and Optimize Data Collection
 
 ## About Myself:
-My name is Suleiman Farah, I am a second year undergraduate student at the University of Toronto in the Computer Science Specialist Program. I have prior internship experience as a Mobile Applications Developer/Designer with an outstanding recommendation towards my coding performance, * ethics, and professionalism in the workplace on Linkedin. 
+My name is Suleiman Farah, I am a second year undergraduate student at the University of Toronto in the Computer Science Specialist Program. I have prior internship experience as a Mobile Applications Developer/Designer with an outstanding recommendation towards my coding performance, * ethics, and professionalism in the workplace on Linkedin.
 
-In the Mobile Applications Developer / Designer internship, I lead a notification project on an IOS campus app for a team of a dozen colleagues using the Agile Development Model. Across two sprints within 1.5 months, I contributed several hundred lines of code and the app UI design to successfully improve the livelihood of a community of 8000+ people by increasing accessibility to community services.  
+In the Mobile Applications Developer / Designer internship, I lead a notification project on an IOS campus app for a team of a dozen colleagues using the Agile Development Model. Across two sprints within 1.5 months, I contributed several hundred lines of code and the app UI design to successfully improve the livelihood of a community of 8000+ people by increasing accessibility to community services.
 
 I believe I have the skills to work in a fast paced high pressure setting for both large department-wide teams as well as smaller cohesive team environments. I was already preparing to create a web scraper project this summer and finding this opportunity to contribute to the field of astronomy as an open source project through the Google Summer of Code program allows me to contribute to my passion while building up my portfolio. Although I am new to open source, I can quickly adjust to the new conditions as I am already familiar with the usage of git pull request and professional interactions on Git by being involved in multiple team coding projects.
 
@@ -11,12 +11,12 @@ I also believe that I am perfect for this role because I have more than half a d
 
 Here are a few of my details as well as contact methods:
 * Email: farah.suly@gmail.com
-* Github: https://github.com/SuleimanFarah 
+* Github: https://github.com/SuleimanFarah
 * GSoC Name: Suleiman Farah
 * Time Zone: GMT -4:00
 
 ## Google Summer of Code Details:
-This is the first time I am applying for the Google Summer of Code program and I only intend to apply for this OpenAstronomy project as this is the only industry I want to make an impact in through an open source project. In addition, I feel the other ideas on the OpenAstronomy page require supplemental mathematical knowledge that I don’t have at the moment. 
+This is the first time I am applying for the Google Summer of Code program and I only intend to apply for this OpenAstronomy project as this is the only industry I want to make an impact in through an open source project. In addition, I feel the other ideas on the OpenAstronomy page require supplemental mathematical knowledge that I don’t have at the moment.
 
 For this medium size (~175 hr) project, I intend to dedicate 20 hours/week to ensure the project is finished on time with exemplary quality and documentation. I am also eligible to receive payments from Google.
 
@@ -30,11 +30,11 @@ To enhance the Sunpy Scraper, I will conduct a thorough analysis of the current 
 
 ### Project Timeline
 
-### Community Bonding Period (May 4 - May 28)	
+### Community Bonding Period (May 4 - May 28)
 * Become familiar with the mentors for this OpenAstronomy project and read over the SunPy program code and documentation.
 * Learn about the SunPy predefined API instructions.
 * Learn about the Sunpy predefined class structure.
-* Study the current implementation of the web scraper system, see what aspects will be refactored, and read the corresponding documentation to understand functionality. 
+* Study the current implementation of the web scraper system, see what aspects will be refactored, and read the corresponding documentation to understand functionality.
 
 ### Week 1 - Week 2 (May 29 - June 11)
 * Start Coding!
@@ -43,14 +43,14 @@ To enhance the Sunpy Scraper, I will conduct a thorough analysis of the current 
 
 ### Week 3 - Week 6 (June 13 - July 9)
 * A partial web scraper should be written and provides some functionality
-* Write brief documentation to describe each method and process 
+* Write brief documentation to describe each method and process
 * Ask the mentors and the open source group via GitHub for feedback on the project.
 - - -
 ### First Evaluation (July 11 - July 14)
 - - -
 ### Week 7 - Week 8 (July 14 - July 25)
 * Work on the feedback provided by the mentors to improve the function or documentation of the program
-* Attempt to implement the parse functionality on the scraper in replacement of Python Regex 
+* Attempt to implement the parse functionality on the scraper in replacement of Python Regex
 
 ### Week 9 - 11 (July 26 - August 21)
 * Draft final unit tests to test the functionality of the web scripting API
@@ -61,8 +61,8 @@ To enhance the Sunpy Scraper, I will conduct a thorough analysis of the current 
 ---
 ### Final Evaluation (August 21 - August 28)
 ---
-* The SunPy web scraper should function with no bugs and is well-documented in its docstrings, examples, and presentation to the team.  
-* All specifications for the project should be met according to the mentor instruction. A stable well-documented iOS application with the above feature implemented according to the specifications from the mentors. 
+* The SunPy web scraper should function with no bugs and is well-documented in its docstrings, examples, and presentation to the team.
+* All specifications for the project should be met according to the mentor instruction. A stable well-documented iOS application with the above feature implemented according to the specifications from the mentors.
 
 ## Other Commitments:
 I will be taking part in a tech startup internship this Summer which tentatively ends on August 31st. I believe taking part in an internship will not deter or take away any time that would be placed separately on the OpenAstronomy project. I have demonstrated time management skills and the passion to guarantee 20 hours a week dedicated to this open source project for the Summer semester. This web scraper program for an astronomy based project really emboldens my next steps as a developer and I can’t see myself engaging in an opportunity like this in the foreseeable future. I sincerely believe that given my passion in astronomy and open-source opportunities, and my strong fundamentals in python, then strong results by engaging in this project will follow.
