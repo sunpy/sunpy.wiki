@@ -76,6 +76,8 @@ To do this:
     There have been issues in the past with submissions right up at the deadline, so submit your application early.
 
     We also require that final applications are uploaded to this wiki, following this format: "GSoC-\<Year\>-\<Your Name\>".
+    This should be done **ASAP** after you have uploaded the final version to the GSoC website but at most you have two weeks.
+    If this is not done, we will not select you.
     If you apply for more than one project please add the project name at the end.
     Then you can link the page on the corresponding GSoC \<Year\> page.
     You can look at the older year page(s) to see how it works.
