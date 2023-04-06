@@ -156,7 +156,7 @@ matching and date extraction
 arise  
 ### Week 9-10 (July 25 – August 7)
 ● Refactor the _ftpfileslist and _localfilelist and extract_files_meta methods  
-to use parse instead of regex for URL pattern matching and date extraction
+to use parse instead of regex for URL pattern matching and date extraction  
 ● Update the method documentation to reflect the changes made  
 ● Test the modified methods using existing test cases and fix any issues that
 arise  
