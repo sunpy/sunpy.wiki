@@ -1,12 +1,12 @@
 # [SunPy] Refactoring and Improving the Maintainability of Sunpy’s Scraper Module
 ## Personal Details and Contact Information
 
-Name : SN Pradeep
-Email : pradeepsn606@gmail.com
-Github : [@gmrpr321](https://github.com/gmrpr321)
-College : Velammal College of Engineering and Technology, Madurai, TamilNadu,India.
-Element : @pradeepsn:matrix.org
-Timezone : Indian Standard Time (UTC +05:30)
+Name : SN Pradeep  
+Email : pradeepsn606@gmail.com  
+Github : [@gmrpr321](https://github.com/gmrpr321)  
+College : Velammal College of Engineering and Technology, Madurai, TamilNadu,India.  
+Element : @pradeepsn:matrix.org  
+Timezone : Indian Standard Time (UTC +05:30)  
 
 
 ***
@@ -115,73 +115,74 @@ Scraper module could be improved with proposed implementation.
 ## Deliverables
 ### Expected by Evaluation 1 :
 ● Write utility functions to extract datetime, calculating time range and to
-match given file paths with a specific date and time.
+match given file paths with a specific date and time.  
 ● To develop partial Scraper and to provide documentation for classes
-created thus far.
-● Create tests for all classes created thus far.
-### Expected by Evaluation 2 :
-● A fully functional Scraper written to support http and ftp protocols.
+created thus far.  
+● Create tests for all classes created thus far.  
+### Expected by Evaluation 2 :  
+● A fully functional Scraper written to support http and ftp protocols.  
 ● Provide adequate Examples and documentation for the entire refactored
-module
-● Implement performance improvements and create benchmarks
-● Integration of the updated Scraper class into the sunpy codebase
+module  
+● Implement performance improvements and create benchmarks  
+● Integration of the updated Scraper class into the sunpy codebase  
 
-## Timeline
-### Community Bonding Period (May 4 - May 28)
-● Approach the mentors to understand the structure of the current scraper
-● Read Documentation / Get familiar with sunpy library’s codebase
-### Week 1-2 (May 29 – June 12)
-● Implement parse-based URL pattern conversion
+## Timeline  
+### Community Bonding Period (May 4 - May 28)  
+● Approach the mentors to understand the structure of the current scraper  
+● Read Documentation / Get familiar with sunpy library’s codebase  
+### Week 1-2 (May 29 – June 12)  
+● Implement parse-based URL pattern conversion  
 ● Modify the Scraper class to use parse instead of regex for URL pattern
-conversion
-● Update the class documentation to reflect the changes made
+conversion  
+● Update the class documentation to reflect the changes made  
 ● Test the modified Scraper class using existing test cases and fix any issues
-that arise
+that arise  
 ### Week 3-4 (June 13 - June 26)
-● Refactor the matches method
-● Update the method documentation to reflect the changes made
+● Refactor the matches method  
+● Update the method documentation to reflect the changes made  
 ● Test the modified method using existing test cases and fix any issues that
-arise
+arise  
 ### Week 5-6 (June 27 - July 10)
-● Refactor the _URL_followsPattern and _extractDateURL methods to use
+● Refactor the _URL_followsPattern and _extractDateURL methods to use  
 parse instead of regex for URL pattern matching and date extraction
-● Update the method documentation to reflect the changes made
+● Update the method documentation to reflect the changes made  
 ● Test the modified methods using existing test cases and fix any issues that
-arise
+arise  
 ### Week 7-8 (July 11 - July 24)
-● Refactor the filelist method to use parser instead of regex for URL pattern
-matching and date extraction
-● Update the method documentation to reflect the changes made
+● Refactor the filelist method to use parser instead of regex for URL pattern  
+matching and date extraction  
+● Update the method documentation to reflect the changes made  
 ● Test the modified method using existing test cases and fix any issues that
-arise
+arise  
 ### Week 9-10 (July 25 – August 7)
-● Refactor the _ftpfileslist and _localfilelist and extract_files_meta methods
+● Refactor the _ftpfileslist and _localfilelist and extract_files_meta methods  
 to use parse instead of regex for URL pattern matching and date extraction
-● Update the method documentation to reflect the changes made
+● Update the method documentation to reflect the changes made  
 ● Test the modified methods using existing test cases and fix any issues that
-arise
+arise  
 ### Week 11-12 (August 8 – August 21)
 ● Finalize the documentation for the modified Scraper class, including any
-changes made to the method documentation
+changes made to the method documentation  
 ● Test the entire modified Scraper class using existing test cases and fix any
-remaining issues
-● Work on performance improvements
+remaining issues  
+● Work on performance improvements  
 ### Final Week(August 21 – August 28 )
-● Make final code and documentation improvements
-● Submit final code and documentation for review and evaluation
+● Make final code and documentation improvements  
+● Submit final code and documentation for review and evaluation  
 
 ## Contributions
-[#6895 Marks sunpy.io readers Private](https://github.com/sunpy/sunpy/pull/6895)
+[#6895 Marks sunpy.io readers Private](https://github.com/sunpy/sunpy/pull/6895)  
 
 
 ## Me and GSoC
 
-**Have you participated previously in GSoC? When? With which project?**
-No
-**Are you also applying to other projects?**
-No
-**Schedule availability**
-Due to final exams, I will not be available during May 15 – 31.
-Due to practical exams (May 1 - 6) , I could only spend a limited amount of
-Time(2-3 hrs)
-On other days, I can work for 5-6 hrs
+**Have you participated previously in GSoC? When? With which project?**  
+No  
+**Are you also applying to other projects?**  
+No  
+**Schedule availability**  
+Due to final exams, I will not be available during May 15 – 31.  
+Due to practical exams (May 1 - 6) , I could only spend a limited amount of  
+Time(2-3 hrs)  
+On other days, I can work for 5-6 hrs  
+
