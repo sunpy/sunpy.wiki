@@ -144,7 +144,7 @@ that arise
 arise  
 ### Week 5-6 (June 27 - July 10)
 ● Refactor the _URL_followsPattern and _extractDateURL methods to use  
-parse instead of regex for URL pattern matching and date extraction
+parse instead of regex for URL pattern matching and date extraction  
 ● Update the method documentation to reflect the changes made  
 ● Test the modified methods using existing test cases and fix any issues that
 arise  
