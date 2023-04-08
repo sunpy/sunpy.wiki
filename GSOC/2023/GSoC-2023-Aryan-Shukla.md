@@ -106,5 +106,3 @@ The optional task includes performance profiling of the current functions to fin
 ## GSoC
 
 I am a first-time applicant for the GSoC program. I am solely applying for the project 'sunkit-image and integration with sunpy'. I have no other commitments or vacation plans during the summer and am not concurrently participating in any internships. I am committed to dedicating at least 20 hours per week to this project. In case of any potential travel-related disruptions, I will inform my mentors in advance and take measures to compensate for the missed work. Additionally, I am eligible to receive payment from Google.
-
-

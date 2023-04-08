@@ -142,11 +142,11 @@ Submit final code and documentation for review and evaluation.
 
 Have you participated previously in GSoC? When? With which project?
 
-I haven’t
+I haven't
 
 Are you also applying to other projects?
 
-I’m not
+I'm not
 
 Are you eligible to receive payments from Google?
 

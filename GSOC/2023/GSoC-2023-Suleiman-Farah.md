@@ -16,7 +16,7 @@ Here are a few of my details as well as contact methods:
 * Time Zone: GMT -4:00
 
 ## Google Summer of Code Details:
-This is the first time I am applying for the Google Summer of Code program and I only intend to apply for this OpenAstronomy project as this is the only industry I want to make an impact in through an open source project. In addition, I feel the other ideas on the OpenAstronomy page require supplemental mathematical knowledge that I don’t have at the moment.
+This is the first time I am applying for the Google Summer of Code program and I only intend to apply for this OpenAstronomy project as this is the only industry I want to make an impact in through an open source project. In addition, I feel the other ideas on the OpenAstronomy page require supplemental mathematical knowledge that I don't have at the moment.
 
 For this medium size (~175 hr) project, I intend to dedicate 20 hours/week to ensure the project is finished on time with exemplary quality and documentation. I am also eligible to receive payments from Google.
 
@@ -65,4 +65,4 @@ To enhance the Sunpy Scraper, I will conduct a thorough analysis of the current 
 * All specifications for the project should be met according to the mentor instruction. A stable well-documented iOS application with the above feature implemented according to the specifications from the mentors.
 
 ## Other Commitments:
-I will be taking part in a tech startup internship this Summer which tentatively ends on August 31st. I believe taking part in an internship will not deter or take away any time that would be placed separately on the OpenAstronomy project. I have demonstrated time management skills and the passion to guarantee 20 hours a week dedicated to this open source project for the Summer semester. This web scraper program for an astronomy based project really emboldens my next steps as a developer and I can’t see myself engaging in an opportunity like this in the foreseeable future. I sincerely believe that given my passion in astronomy and open-source opportunities, and my strong fundamentals in python, then strong results by engaging in this project will follow.
+I will be taking part in a tech startup internship this Summer which tentatively ends on August 31st. I believe taking part in an internship will not deter or take away any time that would be placed separately on the OpenAstronomy project. I have demonstrated time management skills and the passion to guarantee 20 hours a week dedicated to this open source project for the Summer semester. This web scraper program for an astronomy based project really emboldens my next steps as a developer and I can't see myself engaging in an opportunity like this in the foreseeable future. I sincerely believe that given my passion in astronomy and open-source opportunities, and my strong fundamentals in python, then strong results by engaging in this project will follow.
