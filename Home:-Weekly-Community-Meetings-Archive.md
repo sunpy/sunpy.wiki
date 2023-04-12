@@ -1,5 +1,25 @@
 # Weekly Community Meetings Archive
 
+## 12 April 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* Fix https://github.com/conda-forge/sunraster-feedstock/pull/9
+* SPD Demo Prep
+* PR review
+
+### Notes
+
+- Issue with `sunraster` conda feedstock: https://github.com/sunpy/sunraster/issues/236
+- Good review for `ndcube` ApJ paper, close to the finish line
+- SPD Demo
+    - Created repo https://github.com/wtbarnes/spd-2023-sunpy-demo
+    - Before next meeting, start writing Fido queries to get the data we want from AIA+SolO
+- Will to create "How-to-Guide" section to start dumping things
+    - Next step is to comb through the gallery and start pruning examples that are better suited for how-to guides
+    - Fate of example gallery unclear...maybe try to convert these to tutorials? (this point not discussed, added by Will)
+
 ## 5 April 2023
 
 ### Agenda
