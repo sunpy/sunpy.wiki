@@ -8,7 +8,7 @@
 * Github: [Mihan786Chistie](https://github.com/Mihan786Chistie)
 * PR link(s):
 [fixed mapbase autoalign #6796 by Mihan786Chistie was merged on Feb 27](https://github.com/sunpy/sunpy/pull/6796)
-[adds ‘imshow' as an option for autoalign #6904 by Mihan786Chistie](https://github.com/sunpy/sunpy/pull/6904)
+[adds 'imshow' as an option for autoalign #6904 by Mihan786Chistie](https://github.com/sunpy/sunpy/pull/6904)
    ## Background
 I am a second-year computer science student with experience in web scraping, Python programming, and data visualization. I have a strong background in software development, particularly in web and mobile development, as well as experience in voice assistant development. As a Freelancer, I have experience working with Python libraries such as Scrapy and Beautiful Soup for web scraping, and I have also used data visualization tools such as Matplotlib for data analysis and exploration and am currently learning Seaborn.
 

@@ -105,7 +105,7 @@ In sequence, they go like this:
 
 Specifically speaking, after implementing Part 1, the database will be able to take queries like `Fido.search(attrs.Time("2012/1/1", "2012/1/2"), attrs.Instrument('lyra'))` and decide which client can best serve the query and automatically handle adding to database, downloading files etc.
 
-For example, currently we have to use specific queries like `vso.VSOClient().query(vso.attrs.Time('2001/1/1', '2001/1/2'), vso.attrs.Instrument('eit'))` for VSO and `hek.HEKClient().query(hek.attrs.Time('2011/08/09 07:23:56', '2011/08/09 12:40:29'),  hek.attrs.EventType(‘FL'))` for HEK.
+For example, currently we have to use specific queries like `vso.VSOClient().query(vso.attrs.Time('2001/1/1', '2001/1/2'), vso.attrs.Instrument('eit'))` for VSO and `hek.HEKClient().query(hek.attrs.Time('2011/08/09 07:23:56', '2011/08/09 12:40:29'),  hek.attrs.EventType('FL'))` for HEK.
 
 **Part 2**
 

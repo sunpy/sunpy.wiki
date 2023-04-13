@@ -102,7 +102,7 @@ The main idea here is to change the API of `parse_time` to be a thin wrapper aro
 
 Now, the structure of refactored `parse_time` can either first parse using  `astropy.time.Time` and then fall back upon the explicitly defined formats supported by `parse_time` or the other way round. I believe that it would be better the latter way because of ease in error handling. That is, if `parse_time` formats can't handle the string input, it will try  `astropy.time.Time` (for inputs such as '2018-03-20T00:00:00.000(UTC)') and if astropy can't handle it either, then a meaningful error will be thrown by the error handling machinery of  `astropy.time.Time`.
 
-After this, only the cases which are new for astropy Time (such as ‘now' or np.datetime64) would have to be explicitly parsed by `parse_time` and even they would be reduced to a bunch of object conversions to astropy time. This would also simplify much of regex parsing of `parse_time` as some part of it would be handled by astropy time.
+After this, only the cases which are new for astropy Time (such as 'now' or np.datetime64) would have to be explicitly parsed by `parse_time` and even they would be reduced to a bunch of object conversions to astropy time. This would also simplify much of regex parsing of `parse_time` as some part of it would be handled by astropy time.
 
 **2) Single Dispatch in `parse_time`**
 
@@ -114,7 +114,7 @@ Some things to note in this implementation
 
 * Whenever a new format is decided to be supported for time_string, we can easily extend this by registering a new function to convert_time. This will prevent the previous problem of complex nested conditionals.
 
-* Special care would have to be taken for cases such as tuple which can mean differently for `parse_time` and AstroPy time like in the case (2018,3,3) and (‘2018-03-03', ‘2018-03-04'). Similar cases might arise for string regex where discussion would be needed for deciding how the new `parse_time` should interpret the time string.
+* Special care would have to be taken for cases such as tuple which can mean differently for `parse_time` and AstroPy time like in the case (2018,3,3) and ('2018-03-03', '2018-03-04'). Similar cases might arise for string regex where discussion would be needed for deciding how the new `parse_time` should interpret the time string.
 
 * Another change here is that, time_format parameter is removed from parameters and instead, `format` parameter for AstroPy would be used as a more generic term for the  `astropy.time.Time` object created. The user can also specify Time scale, location, precision and all the parameters that the Time object supports which would be passed on from **kwargs of `parse_time` to  `astropy.time.Time` at object creation.
 

@@ -41,7 +41,7 @@ Currently, I use Debian Mint. I have previously used Ubuntu and Arch Linux as we
 
 ### Proposal Abstract
 
- I intend to work on the project - **sunkit-image**. The project aims at creating the foundation of a Sunpy affiliated package, ‘sunkit-image'. This package will contain image processing routines and functionalities specific to the analysis of solar physics data. As the project is about adding up a new package, the project aims at adding modules upon which this package can be built upon. They are:
+ I intend to work on the project - **sunkit-image**. The project aims at creating the foundation of a Sunpy affiliated package, 'sunkit-image'. This package will contain image processing routines and functionalities specific to the analysis of solar physics data. As the project is about adding up a new package, the project aims at adding modules upon which this package can be built upon. They are:
 
 1. _Porting the Multi-Scale Gaussian Normalisation code from [1899](https://github.com/sunpy/sunpy/pull/1899)_ : Multi-Scale Gaussian Normalisation for Solar Image Processing was presented by Huw Morgan and Miloslav Druckmüller([link](https://arxiv.org/abs/1403.6613)). A common approach of processing EUV images is simply to display the square root (or a gamma-curve transformation), or alternatively, the logarithm, of the original pixel values. MGN is a  very efficient process based on localised normalising of the data at many different spatial scales. The method reveals information at the finest scales whilst maintaining enough of the larger-scale information to provide context. It also intrinsically flattens noisy regions and can reveal structure in off-limb regions out to the edge of the field of view.
 

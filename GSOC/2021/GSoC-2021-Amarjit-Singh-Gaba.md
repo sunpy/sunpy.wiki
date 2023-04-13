@@ -29,7 +29,7 @@
 
 - Programming Language: Python, C++ (Basic Knowledge)
 
-- I have done summer research with School of Chemistry, Cardiff University. The topic of my project was [‘Developing Analytical Tools for Molecular Dynamics Simulations'](https://drive.google.com/file/d/1jRh4YQszBku2Y5_J0ezBUVXCnON9e_zW/view?usp=sharing), in this I developed a functionality for [ASE (Atomic Simulation Environment, Python)](https://wiki.fysik.dtu.dk/ase/) to plot diffusion coefficient for Molecular Dynamics Simulations.
+- I have done summer research with School of Chemistry, Cardiff University. The topic of my project was ['Developing Analytical Tools for Molecular Dynamics Simulations'](https://drive.google.com/file/d/1jRh4YQszBku2Y5_J0ezBUVXCnON9e_zW/view?usp=sharing), in this I developed a functionality for [ASE (Atomic Simulation Environment, Python)](https://wiki.fysik.dtu.dk/ase/) to plot diffusion coefficient for Molecular Dynamics Simulations.
 
 - I am currently developing a Python Package, [FractPy](https://github.com/asinghgaba/fractpy) which will be used for plotting Fractals, mainly focussing on using Newtons Method to generate it for a given function. I plan to upload it to PyPi by the end of April.
 
