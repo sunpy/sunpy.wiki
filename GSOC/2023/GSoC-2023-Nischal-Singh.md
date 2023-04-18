@@ -22,7 +22,7 @@ As a computer science junior, I have a strong interest in Python, image processi
 
 This encouraged me more and I continued to develop my skills in software development and participated in hackathons. In one such event, I built a university management system named Scheduler, which aimed to help universities handle various tasks such as lecture management, student attendance, schedules, and examination schedules. This project demonstrated my ability to develop comprehensive solutions to complex problems.
 
-Then I was introduced to the world of image processing, which further expanded my horizons. I became fascinated with the possibilities and built a licence plate detection system using OpenCV, which could mask out the region of the licence plate. 
+Then I was introduced to the world of image processing, which further expanded my horizons. I became fascinated with the possibilities and built a licence plate detection system using OpenCV, which could mask out the region of the licence plate.
 Now, I am looking to expand my skill set and contribute to the open-source community further. I believe that the Google Summer of Code (GSoC) program is the perfect opportunity for me to do so. With my background in Python, image processing, astronomy, and machine learning, I am excited to see where this journey takes me and what contributions I can make to the open-source community.
 
 ### Programming Experience
@@ -44,13 +44,13 @@ The aim of this project is to improve the efficiency, robustness, and maintainab
 
 ### How do you plan to implement the project?
 
-First, I will start with understanding the current API design, the current scraper class and all its methods, then I will start experimenting with the current scrapper class and try to find the bugs and issues we face with the current class, Some of the issues already known to us [#4493](https://github.com/sunpy/sunpy/issues/4493) which states that Scraper has issues handling specific url where date_part is none,one of the way we can solve this issue is by adding a group to the date_part and then adding a quantifier, so that if the date_part becomes it will be ignored and no error will be thrown but since our core motive in this project is replace the full regex with the parse, we will implement this using parse. 
-Then, one of the issue that's known to us already is [#4336](https://github.com/sunpy/sunpy/issues/4336) which states the limitation we are currently facing with scraper class. 
+First, I will start with understanding the current API design, the current scraper class and all its methods, then I will start experimenting with the current scrapper class and try to find the bugs and issues we face with the current class, Some of the issues already known to us [#4493](https://github.com/sunpy/sunpy/issues/4493) which states that Scraper has issues handling specific url where date_part is none,one of the way we can solve this issue is by adding a group to the date_part and then adding a quantifier, so that if the date_part becomes it will be ignored and no error will be thrown but since our core motive in this project is replace the full regex with the parse, we will implement this using parse.
+Then, one of the issue that's known to us already is [#4336](https://github.com/sunpy/sunpy/issues/4336) which states the limitation we are currently facing with scraper class.
 Some of the limitations such as, we cannot use kwargs and regex at the same time, Scraper generates all possible directories based on the timerange and pattern. But it can't do so if the directory contains a variable. These limitations can mostly be covered when I will rewrite the current scraper with parse method instead of regex. Then I will experiment with parse and understand its full functionalities, then I will start incorporating parse method in scraper class replacing regex by implementing the functionality of parse instead of regex, then after successful experimentation with the parse, I will create unit tests for each method in scraper class to verify the updated scraper and with all the methods. And look for any bugs that might have been created during the rewriting of the class, fix those and then create more tests. This will help us to create a rewritten scrapper class with keeping the current API intact and updating the current scraper class.
 
 ### What are your contributions to the SunPy Project so far?
 
-This Pull Request [Made the example Masking HMI based on the intensity values of AIA #6825](https://github.com/sunpy/sunpy/pull/6825) was my first contribution in Sunpy and in open source while completing this PR I learned a lot about how to use git, github and sphinx documentation and it was a great feeling when my first PR got merged. 
+This Pull Request [Made the example Masking HMI based on the intensity values of AIA #6825](https://github.com/sunpy/sunpy/pull/6825) was my first contribution in Sunpy and in open source while completing this PR I learned a lot about how to use git, github and sphinx documentation and it was a great feeling when my first PR got merged.
 Then I after this I created three more PRs:
 [Updated docstring in TimeSeries #6829](https://github.com/sunpy/sunpy/pull/6829) Merged
 [Adds suggestion in the example autoalign/reproject to use assume_spherical_screen() #6855](https://github.com/sunpy/sunpy/pull/6855) Merged
@@ -60,7 +60,7 @@ Then I after this I created three more PRs:
 
 This project is important for improving the efficiency, reliability, and maintainability of the scraper class and all its methods and reducing its complexity by using parse instead of regex. This is critical for users who rely on URL scraping to return metadata and data files to a user. Working on this open source project will be a privilege for me because during this period I will get the opportunity to work with experienced mentors and collaborate with other talented developers, leading to a valuable learning experience and professional growth. I have chosen this project because I have previously worked with re libraries and have gone through the parse and have understood what we are trying to implement in this project and how we can achieve this. I will give my all to complete this project.
 
-### Timeline 
+### Timeline
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-e1d7a4c2-7fff-5bb8-21be-22c8668255a1"><h2 dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;padding:6pt 0pt 0pt 0pt;"></h2><div dir="ltr" style="margin-left:0pt;" align="left">
 
