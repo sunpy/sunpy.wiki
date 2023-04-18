@@ -1,22 +1,22 @@
 # Rewriting the existing scraper code to improve its efficiency, robustness, and maintainability.
 
-### Student Information
-#### Personal Details
+## Student Information
+### Personal Details
 
-Name: Nischal Singh
-Email: nischal.singh38@gmail.com
-Time zone: UTC+05:3
-Matrix: nischalsingh:matrix.org
-Github: https://github.com/davnish
+* Name: Nischal Singh
+* Email: nischal.singh38@gmail.com
+* Time zone: UTC+05:3
+* Matrix: nischalsingh:matrix.org
+* Github: https://github.com/davnish
 
-#### Education
+### Education
 
-Institution: [Madhav Institute of Technology and Science, Gwalior](https://web.mitsgwalior.in/)
-Major: Computer Science and Engineering
-Current Academic Year: Junior (6th semester)
-Expected Graduation Year: 2024
+* Institution: [Madhav Institute of Technology and Science, Gwalior](https://web.mitsgwalior.in/)
+* Major: Computer Science and Engineering
+* Current Academic Year: Junior (6th semester)
+* Expected Graduation Year: 2024
 
-### Personal Background
+## Personal Background
 
 As a computer science junior, I have a strong interest in Python, image processing, astronomy, and machine learning. My journey with Python began during my freshman year, which coincided with the COVID-19 pandemic. With the sudden shift to online learning, I saw a need for a lecture management system and decided to build one using Python and Tkinter. This system used a JSON file as a storage for lectures, allowing professors to easily organise their course material and keep track of their progress.
 
@@ -25,17 +25,17 @@ This encouraged me more and I continued to develop my skills in software develop
 Then I was introduced to the world of image processing, which further expanded my horizons. I became fascinated with the possibilities and built a licence plate detection system using OpenCV, which could mask out the region of the licence plate.
 Now, I am looking to expand my skill set and contribute to the open-source community further. I believe that the Google Summer of Code (GSoC) program is the perfect opportunity for me to do so. With my background in Python, image processing, astronomy, and machine learning, I am excited to see where this journey takes me and what contributions I can make to the open-source community.
 
-### Programming Experience
+## Programming Experience
 
-#### What is your experience with programming?
+### What is your experience with programming?
 
 I have been programming since high school. The first programming language I was introduced to was Java with which I worked in a group project to build a library management system which connected to a MySQL database. Then in my freshmen year I got introduced to C, C++ and Python, and made some projects for my university such as the Bank Management system using C++ and [linker](https://github.com/davnish/linker) which was built using Python and tkinter. I have also made some small changes towards automation to automate small tasks. I have also worked with different libraries of python such as numpy, pandas, scikit, OpenCV, re, tkinter etc.
 
-#### What is your experience with open source software?
+### What is your experience with open source software?
 
 This was my first contribution towards open source and I learned a lot in this journey. If I get the opportunity to work for this project I will try to give my all towards this project and inturn learn a lot from this project. I have just started with open source but I am sure this lack of experience won't be a hindrance. Because of my lack of experience I will work hard towards this project to build myself as a programmer.
 
-### Project: Scraper Rewrite
+## Project: Scraper Rewrite
 Mentors: [Nabil Freji](https://github.com/nabobalis), [Shane Maloney](https://github.com/samaloney), [Laura Hayes](https://github.com/hayesla)
 
 ### Abstract
@@ -60,7 +60,7 @@ Then I after this I created three more PRs:
 
 This project is important for improving the efficiency, reliability, and maintainability of the scraper class and all its methods and reducing its complexity by using parse instead of regex. This is critical for users who rely on URL scraping to return metadata and data files to a user. Working on this open source project will be a privilege for me because during this period I will get the opportunity to work with experienced mentors and collaborate with other talented developers, leading to a valuable learning experience and professional growth. I have chosen this project because I have previously worked with re libraries and have gone through the parse and have understood what we are trying to implement in this project and how we can achieve this. I will give my all to complete this project.
 
-### Timeline
+## Timeline
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-e1d7a4c2-7fff-5bb8-21be-22c8668255a1"><h2 dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;padding:6pt 0pt 0pt 0pt;"></h2><div dir="ltr" style="margin-left:0pt;" align="left">
 
@@ -77,20 +77,20 @@ Final Week (August 21 - August 28) | Wrap up everything, make sure everything i
 
 </div><br /></b>
 
-### I and GSoC
+## I and GSoC
 
-#### Have you participated previously in GSoC? When? With which project?
+### Have you participated previously in GSoC? When? With which project?
 
 No, I have not previously participated in GSoC before.
 
-#### Are you also applying to other projects?
+### Are you also applying to other projects?
 
 No, I am not applying for other projects.
 
-#### Are you eligible to receive payments from Google?
+### Are you eligible to receive payments from Google?
 
 Yes, I am eligible to receive payments from google.
 
-#### How much time do you plan to invest in the project before, during, and after the Summer of Code?
+### How much time do you plan to invest in the project before, during, and after the Summer of Code?
 
 The only time I will be distracted away from the project is during the community bonding period as I have exams during that period. I will make up for this in upcoming weeks and the project will have my full attention after the community bonding period. I will work 6 hours per day for this project, and dedicate my full potential towards this project. And after Summer of Code I still plan to contribute towards open source as it's a great opportunity to meet with technology enthusiasts and great developers with whom I can collaborate and learn a lot.
