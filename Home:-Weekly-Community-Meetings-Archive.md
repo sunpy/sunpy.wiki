@@ -1,5 +1,32 @@
 # Weekly Community Meetings Archive
 
+## 19 April 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* Should we run CI on backport PRs before merging?
+* 5.0 feature freeze! :snowflake: 
+    * [Failing Helio tests](https://github.com/sunpy/sunpy/issues/6917)
+    * Increase parfive to 2.0 for 5.0
+    * Docs!!!
+* Presentation prep
+    * Scipy Presentation Prep
+    * SPD Demo Prep
+    * PyHC
+
+* PR review
+
+### Notes
+
+- Running CI on backport PRs
+    - Decided to let backport PR CI run by default, but can merge without waiting in special cases (like lots of backports at the same time that are fixing different tests)
+- Review GSOC application by 24 April to be submitted by 27 April
+- Need to follow up and find out who is in charge of Helio/HEC because it's not clear whether the service is still maintained/whether we should be maintaining a client
+    - David has posted to Helionauts
+- Next week we will actually talk presentations, specifically scipy demo
+    - If we do not end up having time, then Nabil/Will/Stuart/Jack will likely need a separate meeting
+
 ## 12 April 2023
 
 ### Agenda
