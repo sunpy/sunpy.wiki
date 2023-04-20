@@ -8,7 +8,7 @@
 
 ## Before release candidates
 
-- [Feature Freeze Checklist](https://github.com/sunpy/sunpy/wiki/Home%3A-Feature-Freeze-Checklist)
+- [Feature Freeze Checklist](https://github.com/sunpy/sunpy/wiki/Core%3A-Feature-Freeze-Checklist)
 
 **All of the following assumes that you are on the release branch and not main (`X.Y` e.g `1.0`)**
 
