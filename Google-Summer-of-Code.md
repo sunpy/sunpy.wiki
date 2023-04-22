@@ -35,6 +35,8 @@ We have a [[GSoC Application template | GSoC: Student Application Template]], it
 
 [Mixxx's Advice](https://github.com/mixxxdj/mixxx/wiki/gsocadvice#application_evaluation_criteria)
 
+[TARDIS's Advice](https://tardis-sn.github.io/gsoc_2023/gsoc_home/)
+
 ## Editions
 
 [[GSoC 2023]]
