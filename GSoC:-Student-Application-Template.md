@@ -17,6 +17,8 @@ You should include a lot of the following information in your application.
 
 Please use a succinct title that describes your proposal.
 Add [SunPy] to the start and to the upload on the GSoC website, it lets us filter during the review process.
+
+
 **Do not include the words "GSoC", "\<Year\>", or your name in the proposal title.**
 
 ## You the person
