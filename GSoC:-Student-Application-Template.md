@@ -29,6 +29,8 @@ Add [SunPy] to the start and to the upload on the GSoC website, it lets us filte
 
 * University / current enrollment
 
+* Time Zone
+
 * Short bio / overview of your background
 
 * How can we contact you (email, GitHub username, etc)?
