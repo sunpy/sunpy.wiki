@@ -1,12 +1,12 @@
 # GSoC Application Template
 
-## THIS TEMPLATE IS A GUIDE
+## THIS TEMPLATE IS NOT MEANT TO BE COPY AND PASTED
 
 When you submit an application to GSoC, it will be in a Google Docs format and an application should be **concise** and we suggest not exceeding ~5 pages.
 
 We also expect the final application to be hosted on our wiki.
 Please keep this in mind if you plan to use the fancier formatting features of Google Docs.
-You can do this after you have finalized the version on the GSoC website.
+You can do this after you have finalized the version on the GSoC website but please do it ASAP after.
 
 Any code you want to include should be in a gist but we recommend not writing empty pseudo code or just documentation strings.
 
@@ -16,6 +16,7 @@ You should include a lot of the following information in your application.
 ## Title
 
 Please use a succinct title that describes your proposal.
+Add [SunPy] to the start and to the upload on the GSoC website, it lets us filter during the review process.
 **Do not include the words "GSoC", "\<Year\>", or your name in the proposal title.**
 
 ## You the person
@@ -30,10 +31,11 @@ Please use a succinct title that describes your proposal.
 
 * How can we contact you (email, GitHub username, etc)?
 
-    This information will help us associate all of your various usernames with you.
-  * Email
-  * GitHub username
-  * Any other user name you want us to know about
+  This information will help us associate all of your various usernames with you.
+    * Email
+    * GitHub username
+    * Element.io username
+    * Any other username you want us to know about
 
 Also, please use your full real name in your GSoC portal profile, so that it appears in the proposal list.
 
@@ -41,9 +43,11 @@ Also, please use your full real name in your GSoC portal profile, so that it app
 
 ## You and GSoC
 
-* Have you participated previously in GSoC? When? With which project?
+* Have you previously participated successfully in GSoC? When? With which project?
 
 * Are you also applying to other projects?
+
+  Not applying to other projects does not give you a higher chance of selection for SunPy, we would like to know.
 
 * Are you eligible to receive payments from Google?
 
@@ -77,8 +81,6 @@ Many of our students start fresh on these topics and we will teach you what you 
     Pick what you think are your best pull requests.
 
 ## You and your project
-
-Answer the following questions in your proposal:
 
 * What do you want to achieve? What excites you about this project? Why did you choose it?
 
@@ -129,8 +131,6 @@ Answer the following questions in your proposal:
     **However, we strongly suggest you not just copy and paste large pieces of text and then add a reference, this is not ok.**
     All papers or references that you use or plan to use must also be cited.
     Put all this in a "References" section at the bottom of your application.
-
-You do not need to format your application as a question/answer format for the above questions, but we expect to see all of the above questions answered in your application somewhere.
 
 Below is a blank template of a timeline you can try to use to fill in for your GSoC application.
 You are free to use another or a different style but we want this level of breakdown, either week by week or two weeks at most.
