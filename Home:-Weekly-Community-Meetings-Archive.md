@@ -29,7 +29,7 @@
 
 ### Notes
 
-* Decided that it is worth holding up 5.0 until we are recently 
+* Decided that it is worth holding up 5.0 until we are recently
 * SciPy Presentation Prep
     * we need to motivate the problem
     * "why are we not just using xarrray?" "why NDCube?"
@@ -50,7 +50,7 @@
 
 * Welcome to Newcomers
 * Should we run CI on backport PRs before merging?
-* 5.0 feature freeze! :snowflake: 
+* 5.0 feature freeze! :snowflake:
     * [Failing Helio tests](https://github.com/sunpy/sunpy/issues/6917)
     * Increase parfive to 2.0 for 5.0
     * Docs!!!
