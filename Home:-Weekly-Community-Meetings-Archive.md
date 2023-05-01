@@ -1,5 +1,31 @@
 # Weekly Community Meetings Archive
 
+## 26 April 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* Scipy Presentation Prep
+* SPD Demo Prep
+* PR review
+
+### Notes
+
+* Decided that it is worth holding up 5.0 until we are recently 
+* SciPy Presentation Prep
+    * we need to motivate the problem
+    * "why are we not just using xarrray?" "why NDCube?"
+    * decide whether we do it live
+    * we want to work in the ecosystem that we have and we want that to scale
+    * we also want to illustrate the challenges of the data products we are using
+        * stacking many coordinate systems into a single coordinate system
+        * we don't just start with a 3D cube
+    * what are we going to show?
+        * analysis with multiple AIA images
+        * on heliocloud
+        * scalable data analysis with ndcube
+    * should also mention current efforts in uniting WCS and xarray: https://github.com/sunpy/ndcube/issues/222
+
 ## 19 April 2023
 
 ### Agenda
