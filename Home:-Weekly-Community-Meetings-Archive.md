@@ -1,5 +1,23 @@
 # Weekly Community Meetings Archive
 
+## 3 May 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* What's going on with APE 21: https://github.com/astropy/astropy-APEs/pull/82
+    *  Some details here https://groups.google.com/g/astropy-dev/c/QArGJfzPVeE
+* Talks at SciPy and SPD?
+* PR review
+
+### Notes
+
+- AW to make pr on rsun, combining "why does rsun matter in reproject" and https://github.com/sunpy/sunpy/pull/6954#discussion_r1182488810 perhaps a "Why the solar radius is important in solar coordinates"
+- Will to tackle timeseries tutorial refactor:
+- Milestoned a few very minor docfixes but the decision still stands that only tutorial improvmements will hold up 5.0
+    - Coordinates section still needs work, but in decent shape and we can always backport improvements
+- Re: scipy, Jack, Will, Nabil will work asynchronously to map out a plan in the next week and half and then meet the week of 15 May
+
 ## 26 April 2023
 
 ### Agenda
