@@ -85,13 +85,15 @@ Post to:
 
 ### Email
 
-- [ ] Send release announcement to mailing lists (sunpy@googlegroups.com and sunpy-dev@googlegroups.com)
-- [ ] For major releases, send release announcement to
+- [ ] Post release announcement to [OpenAstronomy discourse](https://community.openastronomy.org/c/sunpy/5)
+
+- [ ] For release candidates and major releases, also post to:
+  - [Helionauts forum](https://helionauts.org/)
+  - [Python in Heliophysics mailing list](https://heliopython.org/contact/)
+
+- [ ] For major releases, also post to:
   - [UKSP mailing list](https://www.uksolphys.org/news/newsletter-archive/)
   - [Solar news mailing list](https://solarnews.nso.edu/)
-  - [Helionauts forum](https://helionauts.org/)
-  - [OpenAstronomy discourse](https://community.openastronomy.org/c/sunpy/5)
-  - [Python in Heliophysics mailing list](https://heliopython.org/contact/)
 
 ```text
 Email Template
