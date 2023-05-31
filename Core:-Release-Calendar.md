@@ -9,7 +9,7 @@ In most cases, PRs which haven't been merged within a week of the release will b
 | Release             | Scheduled Date | Actual Date |
 | ------------------- | -------------- | ----------- |
 | v5.0 Release        |     2023-05-06 |             |
-| v5.0 Feature Freeze |     2023-04-22 |  2023-05-15 |
+| v5.0 Feature Freeze |     2023-04-22 |  2023-04-22 |
 | v4.1 Release        |     2022-11-04 |  2022-11-11 |
 | v4.1 Feature Freeze |     2022-10-21 |             |
 | v4.0 Release        |     2022-05-06 |  2022-05-06 |
