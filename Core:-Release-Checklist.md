@@ -76,6 +76,7 @@ This will (re)start the tag job on [GitHub Actions](https://github.com/sunpy/sun
 - [ ] Update the index.rst file in sunpy.org repo to point to the new what is new and update the version number.
 - [ ] Add the new release to the CRON CI at https://github.com/sunpy/sunpy/blob/main/.github/workflows/scheduled_builds.yml
 - [ ] Update the major version shown on https://sunpy.org/ in the [sunpy.org repo](https://github.com/sunpy/sunpy.org).
+- [ ] Add a new label called "backport x.y", and if releasing a x.0 version remove old backport labels.
 
 ## Announcements
 
