@@ -46,7 +46,7 @@ git push upstream X.Y
 
 If you need to fix anything do so on the branch and forward port to main as need be (to reduce the CI builds).
 
-- [ ] Tag on and push (tag should be full version number preceded by a `v`)
+- [ ] Tag on and push (the tag is the full version number preceded by a `v`)
 
 ```bash
 git checkout X.Y
@@ -56,9 +56,9 @@ git push --follow-tags upstream v$SUNPY_VERSION
 
 This triggers the GitHub Actions release pipeline which will build and test the wheels and dist then upload them to PyPi for you.
 
-If there is an issue at this step, the fix will be to update the config in the [github actions workflows repo](https://github.com/OpenAstronomy/github-actions-workflows), a patch to this repository should only happen if somehow the inputs to the template need to be changed.
-Since we use tags, you will to update the tag and force push it.
-This should (re)start the tag job on [GitHub Actions](https://github.com/sunpy/sunpy/actions)
+If there is an issue at this step, either fix in the main sunpy repo, or a fix to the [github actions workflows repo](https://github.com/OpenAstronomy/github-actions-workflows) may be needed.
+Since we use tags you will need to update the tag and force push it.
+This will (re)start the tag job on [GitHub Actions](https://github.com/sunpy/sunpy/actions)
 
 - [ ] Update the conda forge [sunpy-feedstock repo](https://github.com/conda-forge/sunpy-feedstock), the bot will do it (normally) but can be slow. **For release candidates** follow the [instructions for doing a pre-release on conda-forge](https://conda-forge.org/docs/maintainer/knowledge_base.html#pre-release-builds).
 
