@@ -75,6 +75,7 @@ This will (re)start the tag job on [GitHub Actions](https://github.com/sunpy/sun
 - [ ] Commit the final rendered changelog to main. (The fragments should have been removed at feature freeze time)
 - [ ] Update the index.rst file in sunpy.org repo to point to the new what is new and update the version number.
 - [ ] Add the new release to the CRON CI at https://github.com/sunpy/sunpy/blob/main/.github/workflows/scheduled_builds.yml
+- [ ] Update the major version shown on https://sunpy.org/ in the [sunpy.org repo](https://github.com/sunpy/sunpy.org).
 
 ## Announcements
 
