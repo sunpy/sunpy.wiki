@@ -1,5 +1,51 @@
 # Weekly Community Meetings Archive
 
+## 19 July 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* e-Calisto discussion
+* GSoC
+* NF Summit--need to decide who we will send
+* SciPy Postmortem
+    * Jack, Will, Nabil attended SciPy in Austin last week
+    * [Slides](https://wtbarnes.github.io/scipy-2023-talk/#/title-slide), [Repo](https://github.com/wtbarnes/scipy-2023-talk)
+    * NF CoC Discussion
+    * Cookbooks
+    * Array API
+    * xarray+WCS
+* SunPy Demo at SPD
+* PR review
+
+### Notes
+
+* e-Calisto discussion
+    * https://github.com/sunpy/radiospectra/issues/98
+    * https://github.com/i4Ds/ecallisto_ng
+    * e-Calisto client would be a REST API that would stream data, rather than having to download files
+    * similar to discussions about HAPI data
+    * currently no metadata in these files--what should go in here?
+* GSoC
+    * Nabil to finish up HEK changes, at least introduce units to HEK tables: 
+    * Continuing progress on ScraperClient
+* NF Summit
+    * Nabil, Laura, and (maybe?) Stuart will go
+    * need to make sure we actually follow up with NF ASAP about these plans
+* SciPy discussion
+    * coc changes, want numfocus to just tell us what coc should be
+        * probably more information at the summit
+        * better to have more guidance on how to manage coc violations
+        * 3rd party mediator is best
+    * cookbooks: https://projectpythia.org/
+        * maintenence is a worry, online data and bugfixing when ci jobs start failing
+        * making ipynb files anyway: why not share them.
+        * consensus seems to be that we should go in the Jupyter book direction
+        * biggest challenge will be maintaining it--we don't want it to just rot!
+        * Alasdair, Stuart brought up challenges of using data remotely
+        * TODO for Will is to just start trying this infrastructure / scope out what could go in here
+    * deferred xarray/array-api discussion to next week
+
 ## 3 May 2023
 
 ### Agenda
