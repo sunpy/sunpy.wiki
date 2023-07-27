@@ -1,5 +1,39 @@
 # Weekly Community Meetings Archive
 
+## 26 July 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* GSoC
+* NF Summit
+    * Laura going for sure
+    * have we confirmed Nabil and Stuart?
+* SciPy Postmortem
+    * Array API
+    * xarray+WCS
+* SunPy at SPD
+    * SunPy Nuggets--https://github.com/sunpy/sunpy.org/issues/328
+    * Will, Stuart, Nabil planning demo
+    * We want live feedback during the session--Slido?
+    * Hacking/help session planning
+* PR review
+
+### Notes
+
+- SolarMonitor alpha release: https://solmon.dias.ie/
+- `sunraster` JOSS paper (Danny)
+    - sample data for slit spectrographs
+    - there is slit spectrograph
+- downloading sample data
+    - should have a more readymade solution for affiliated packages
+    - right now each has to implement their own solution
+    - would be nice if this was part of some sort of package template, lived somewhere other than core
+- gsoc update
+    - current behavior: interval is closed
+    - behavior should remain same as main
+    - https://github.com/exitflynn/sunpy/blob/main/sunpy/net/tests/test_scraper.py#L325-L326
+
 ## 19 July 2023
 
 ### Agenda
