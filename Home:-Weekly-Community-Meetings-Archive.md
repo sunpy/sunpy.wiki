@@ -1,5 +1,62 @@
 # Weekly Community Meetings Archive
 
+## 2 August 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* GSoC
+* AGU abstract
+    * due today!!!!
+    * Will is going to submit a sunpy abstract, if you want to be on it, please add your name below by the end of this meeting, any/all feedback is welcome
+    * Session: https://agu.confex.com/agu/fm23/prelim.cgi/Session/191589
+    * Title: "Enabling Open Science with the SunPy Ecosystem"
+    * Authors:
+        * Will Barnes
+        * Albert Shih
+        * Nabil Freij
+        * Stuart Mumford
+        * Jack Ireland
+        * Laura Hayes
+        * ???
+* SunPy at SPD
+    * SunPy Nuggets--https://github.com/sunpy/sunpy.org/issues/328
+    * Will, Stuart, Nabil planning demo
+    * We want live feedback during the session--Slido?
+    * Hacking/help session planning
+* SciPy Postmortem
+    * Array API
+    * xarray+WCS
+* PR review
+
+### Notes
+
+- Will submitting AGU abstract today (by 18:00 UTC)
+    - please make edits by then
+    - add your name if you want to be a coauthor
+- SPD
+    - 
+- GSOC update
+- Array API
+    - https://data-apis.org/array-api/2022.12/
+    - we need to think about how ndcube, map will be compliant with this
+- xarray discussion
+    - nominal plan: work on putting together a demo of working with WCS/ndcube, Quantity, Time, SkyCoord to present to xarray devs
+    - depending on progress at SPD, schedule call with xarray devs some time in mid October
+
+#### AGU Abstract
+
+ The primary goal of the SunPy Project is to facilitate and promote the use and development of community-led, free and open-source solar data-analysis software based on the scientific Python environment.
+ To accomplish this goal, the SunPy Project maintains the `sunpy` package for downloading, loading, and transforming solar data, in addition to maintaining and supporting a set of affiliated packages for instrument- and analysis-specific tasks. 
+ Together these form the SunPy Ecosystem, a set of interoperable Python packages for solar physics research.
+ Packages within the SunPy Ecosystem heavily utilize and/or extend capabilities provided by the astropy package.
+ Additionally, many packages within the SunPy Ecosystem are also part of the Python in Heliophysics Community (PyHC), an effort to coordinate Python software development across heliophysics.
+ In this presentation, we show how the SunPy Project and Ecosystem promote and enable three aspects of Open Science: Open Software, Open Data and Open Results.
+ In particular, we show how open development practices lead to high-quality research software within the SunPy ecosystem and how such practices encourage community ownership of software.
+ Additionally, we discuss how the philosophy of Open Data in the solar physics community combined with the open development model of the SunPy Project allows users and developers to challenge the hidden assumptions in data and maximize its scientific potential.
+ Finally, we demonstrate that the adoption of software from the wider scientific Python community as well as the development of extensible tools by the SunPy Project lead to a more interoperable Python software ecosystem within astrophysics and heliophysics.
+
+
 ## 26 July 2023
 
 ### Agenda
