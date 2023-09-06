@@ -1,5 +1,38 @@
 # Weekly Community Meetings Archive
 
+## 23 August 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* GSoC
+* PR review
+
+### Notes
+
+- SPD
+    - overall, format of demo to larger audience + help session a few days later was effective
+    - informal feedback was overall positive
+    - we still did not get much feedback from the Slido that we ran during the demo...not clear why (maybe we need a longer-running survey similar to the 2020 one?)
+- `sunraster` discusssion
+    - fitting stuff could go in here
+    - question about where the SPICE reader could live long term
+- Coordination meeting planning
+    - consensus between Danny, Will, Nabil was that we don't necessarily need a meeting in the style of the last coordination meeting so soon
+    - more focused meeting on rewrite of Map on top of NDCube
+    - target core group of people that are needed to do this rewrite
+    - this would be in place of a more "traditional" coordination meeting
+    - Potential timeframe: Late spring/early summer
+        - post elcipse and post FOXSI launch
+        - Will's proposal: Late April / early May
+    - Possible location: ESTEC
+        - Laura: is this possible? cost? planning?
+    - Goal: come away with a solid work plan for rebasing Map, a better metadata framework, bonus: plan for spectral data support
+    - Meeting next week: pitch this idea to wider group, see if people are onboard, get something on the calendar ASAP
+- GSoC
+    - Reviews on the scraper PR
+    - Gilly's proposed ADAPT client would be a good test of this new API
+
 ## 2 August 2023
 
 ### Agenda
