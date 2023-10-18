@@ -1,5 +1,35 @@
 # Weekly Community Meetings Archive
 
+## 18 October 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* FF/Release discussion
+* PR review
+
+### Notes
+
+* SPICE/coordinates discussion
+    * https://github.com/sunpy/sunpy/pull/7237
+    * Debate about whether this should live in coordinates
+    * It could be useful to people outside of solar physics (e.g. planetary)
+    * Jack says there are kernels for JWST even
+    * Adding another affiliated package places a larger maintenance burden on us
+    * For now, consensus is to keep this in core
+    * If someone from outside solar comes along and wants it outside of sunpy, we can reassess
+* What is going to make it into 5.1?
+    * scraper (https://github.com/sunpy/sunpy/pull/7227)
+        * Depends on whether Nabil has time
+        * Could bump it, not a huge priority
+        * Needs reviews!
+    * download sample data depracation
+        * As it stands, would remove `parfive` as a core dependency for the sake of making sunpy installable with pyodide
+        * David to pull out sample data deprecation into separate PR, address the dependency issue separately
+    * Would be great to get coordinates PRs into this release, will reassess after FF whether this is reasonable
+    * We could possibly bump the scraper PR
+
+
 ## 23 August 2023
 
 ### Agenda
