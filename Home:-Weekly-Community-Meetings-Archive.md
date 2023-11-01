@@ -1,5 +1,76 @@
 # Weekly Community Meetings Archive
 
+# SunPy Community Meeting Minutes and Agenda
+
+This is a publicly and collaboratively editable document for the minutes and agenda items to be covered at the upcoming SunPy Community Meeting for this week.
+Community members should feel free to add agenda items for the upcoming meeting as they see fit.
+Following the meeting, the agend and minutes should be copied over to the wiki.
+The purpose of this document is only to provide a place to collaboratively and quickly record the minutes of the community meeting.
+
+**This document may change dramatically or be purged periodically.**
+
+## 1 November 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* The `aiapy` repo has officially moved, all development is now on GH: https://github.com/LM-SAL/aiapy
+    * Need to make announcements various places
+    * Migration still in progress
+* SunPy Poster at AGU (to be presented week of 12/11/23)
+    * Will would like help assembling this poster
+    * Abstract: *The primary goal of the SunPy Project is to facilitate and promote the use and development of community-led, free and open-source solar data-analysis software based on the scientific Python environment. To accomplish this goal, the SunPy Project maintains the `sunpy` package for downloading, loading, and transforming solar data, in addition to a set of affiliated packages for instrument- or analysis-specific tasks. Together these form the SunPy Ecosystem, a set of interoperable Python packages for solar physics research. In this talk, we will discuss how the SunPy Project and Ecosystem promote and enable three of the pillars of Open Science: Open Software, Open Data and Open Results. In particular, we will discuss how open development practices have led to high-quality research software within the SunPy ecosystem and how such practices encourage community ownership of software. Additionally, we will discuss how the philosophy of Open Data in the solar physics community combined with the open development model of the SunPy Project allows users and developers to challenge the hidden assumptions of data and maximize its  scientific potential. Finally, we will demonstrate how the adoption of software from the wider scientific Python community as well as the development of extensible tools by the SunPy Project has led to a more interoperable Python software ecosystem within astrophysics and heliophysics.*
+* Coordination Meeting 2024
+    * Focused meeting to refactor Map on top of NDCube
+    * Location: ESTEC, Leiden (???)
+    * Early to mid May (???)
+    * Will needs to send out a poll to find out what dates work for everyone
+* 5.1rc release is this Friday
+    * Review milestoned PRs: https://github.com/sunpy/sunpy/milestone/114
+
+### Notes
+
+- Map/NDCube refactor planning
+    - We need to scope out what work we are going to do ahead of time
+    - What's the division of labor
+    - Discussion of this at coordination meetings past:
+        - https://github.com/sunpy/sunpy/wiki/Coordination-Meeting-2020-Notes#map--ndcube
+        - https://github.com/sunpy/sunpy/wiki/Coordination-Meeting-2021-Notes#how-do-we-rebase-map-onto-ndcube-20---dan-ryanstuart-mumford
+        - https://github.com/sunpy/sunpy/wiki/Coordination-Meeting-2022-Notes#xarray-wcs--ndcube
+    - submap
+        - still a role for this and crop
+        - API is tuned for 2 celestial dims
+        - will become an API helper/wrapper of crop
+        - *could* deprecate using pixel units in favor of slicing API
+    - when you slice an NDCube, you aren't guaranteed a FITS-serializable WCS back
+        - Current PR to ndcube could fix this: https://github.com/sunpy/ndcube/pull/649
+    - First cut: just recreate Map with NDCube
+    - Come up with a proposal for a new map api based on ndcube
+    - open discussion of each point of this new api
+    - break up different tasks of implementing this api
+        - Divide up effort based on implementing different parts of this API
+        - Different methods on the object, everyone takes a method
+        - e.g. some work on `.plot`, some work on `.submap`
+        - Changes needed in Map factory
+        - Visualization
+        - Map sequence
+    - The first thing we do is come up with a proposal for what this will look like
+        - **Need** to do this beforehand
+        - Write an SEP for this before the meeting 
+        - Defines the new Map API as draft
+    - Start meeting with some discussion of this proposal
+        - **Limit this to only one day at the most**
+        - Edit SEP during this discussion and as we work throughout the week
+    - High-level breakdown (sorted by priority)
+        - Methods on map that alter the map
+        - I/O
+        - Visualization
+        - Factory
+        - Other non-mapbase things (map sequence, composite)
+    - Next steps after initially recreating map on top of ndcube
+        - Metadata (more esoteric...)
+    - Danny to start this SEP draft around the beginning of next year
+
 ## 18 October 2023
 
 ### Agenda
