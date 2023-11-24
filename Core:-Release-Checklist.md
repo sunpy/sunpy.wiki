@@ -113,17 +113,13 @@ The full changelog is:
 
 To update you can run these following commands:
 
-Pip users:
+pip users:
 
-pip install -U sunpy
+pip install --upgrade sunpy
 
 Conda Users:
 
 conda update sunpy
-
-GitHub Users:
-
-git pull <local upstream name> <version>
 
 Please enjoy,
 The SunPy Developers
