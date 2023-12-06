@@ -9,6 +9,33 @@ The purpose of this document is only to provide a place to collaboratively and q
 
 **This document may change dramatically or be purged periodically.**
 
+## 29 November 2023
+
+### Agenda
+
+* Welcome to Newcomers
+* 5.1 has been released. Thanks David! :tada: 
+* SunPy Poster at AGU (to be presented week of 12/11/23)
+    * Will would like help assembling this poster--recommendations for where to do this?
+    * Abstract: *The primary goal of the SunPy Project is to facilitate and promote the use and development of community-led, free and open-source solar data-analysis software based on the scientific Python environment. To accomplish this goal, the SunPy Project maintains the `sunpy` package for downloading, loading, and transforming solar data, in addition to a set of affiliated packages for instrument- or analysis-specific tasks. Together these form the SunPy Ecosystem, a set of interoperable Python packages for solar physics research. In this talk, we will discuss how the SunPy Project and Ecosystem promote and enable three of the pillars of Open Science: Open Software, Open Data and Open Results. In particular, we will discuss how open development practices have led to high-quality research software within the SunPy ecosystem and how such practices encourage community ownership of software. Additionally, we will discuss how the philosophy of Open Data in the solar physics community combined with the open development model of the SunPy Project allows users and developers to challenge the hidden assumptions of data and maximize its  scientific potential. Finally, we will demonstrate how the adoption of software from the wider scientific Python community as well as the development of extensible tools by the SunPy Project has led to a more interoperable Python software ecosystem within astrophysics and heliophysics.*
+
+### Notes
+
+- Will to send out poll re: coordination meeting
+    - Leiden should work
+    - likely no cost associated with it, maybe for coffee
+    - This will be done before Christmas (hopefully!)
+    - Likely timeframe will be some time in the last few weeks of May
+    - Focus: NDCube/Map refactor
+- PyOpenSci review is more or less done (Thanks David and Nabil!)
+- All packages have seen maintenance releases since 5.1
+    - Except radiospectra (ongoing maintenance problem)
+- radiospectra
+    - Radio data annoying because locations move around, formats change
+    - Would be great to use with astropy units, but support lacking
+    - Only precedent is the pint units plugin for xarray--could you model an astropy units plugin after this?
+    - Need a "crop by units coordinates"
+
 ## 1 November 2023
 
 ### Agenda
