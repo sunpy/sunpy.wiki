@@ -9,6 +9,55 @@ The purpose of this document is only to provide a place to collaboratively and q
 
 **This document may change dramatically or be purged periodically.**
 
+## 10 January 2024
+
+### Agenda
+
+* Welcome to Newcomers
+* Coordination Meeting Planning
+    * https://app.rallly.co/invite/nLRlV97pwYPq
+    * 22 April and 13 May are clear winners
+    * Week of 20 May is the PyHC summer school in Boulder which might complicate things...
+* Presence at meetings this year (where is the link to the spreadsheet?) 
+    * https://docs.google.com/spreadsheets/d/1muxbnL2h_pJgUVdEX_1ncrliKQeZzRiTV2BxQtJ_QtY/edit#gid=0
+    * TESS
+    * Solar Orbiter/DKIST Meeting
+    * SPHERE
+    * ESPD summer school
+    * ESPM (European Solar Physics Meeting) ?
+* GSOC PROJECTS
+* REVIEW THE DAMN PRS FOR OPENSCI OTHERWISE I WILL DELETE SUNPY
+* PR Review
+
+### Notes
+
+- Ask NF about booth at AGU
+- Preparation for meetings
+- Preparation for the eclipse
+    - Good opportunity for attracting new contributors (!)
+        - from outside of solar
+        - make use of this window in time where there is a large public focus on solar physics
+    - Revive the old eclipse processing repo: https://github.com/sunpy/solar-eclipse
+    - Update this to current sunpy
+    - Show example using the 2017 eclipse: https://github.com/sunpy/solar-eclipse/blob/master/eclipse/sample_photos/total_solar_eclipse2017.jpg
+        - 400 mm lens
+    - Advertise this ahead of the 2024 eclipse in Solar News
+    - After eclipse, follow up post with photograph from 2024
+    - Also, maybe other posts ahead of time, e.g. eclipse amount example for the eclipse amount
+    - Steve also suggested recreating the eclipse path map where a shadow is projected onto a map of the earth to show the path of totality.
+    - Action items:
+        - [ ] Blog post using the eclipse amount tool for the 2024 eclipse
+        - [ ] Revive old eclipse repo
+        - [ ] Blog post using the eclipse repo on the 2017 eclipse photo
+        - [ ] Advertise blog post (e.g. via NF, SolarNews)
+        - [ ] Blog post follow-up with a 2024 eclipse photo after the eclipse
+- GSoC Projects
+    - Eclipse processing (Steve)
+- PR Review
+    - https://github.com/sunpy/sunpy/pull/7271
+        - SOLARNET FITS validation
+        - Overall consensus is that this is a good idea, but need to work out details
+
 ## 29 November 2023
 
 ### Agenda
