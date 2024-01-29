@@ -31,7 +31,7 @@ To do this:
 
 * Try using `sunpy`.
 
-  To get an understanding of `sunpy`, browse through our [documentation and the user guide](https://docs.sunpy.org/en/stable/guide/index.html).
+  To get an understanding of `sunpy`, browse through our [documentation and the user guide](https://docs.sunpy.org/en/stable/).
   You can also check all the [different posters we have done](https://figshare.com/search?q=sunpy&quick=1).
 
 * Find something in `sunpy` that doesn't work or needs improvement.
