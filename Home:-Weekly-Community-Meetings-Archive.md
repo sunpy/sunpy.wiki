@@ -9,6 +9,43 @@ The purpose of this document is only to provide a place to collaboratively and q
 
 **This document may change dramatically or be purged periodically.**
 
+## 7 February 2024
+
+### Agenda
+
+* Welcome to Newcomers
+* pfsspy successor discussion
+* PR Review
+
+### Notes
+
+- pfsspy discussion
+    - expected time commitment: 1-2 hours a week at the most
+    - roadmap for pfsspy development:
+        - decide on name
+        - review documentation
+        - review streamtracer documentation
+            - rust versus fortran
+            - per Sam, rust version is single-threaded and so slower (by a factor of 3 or 4)
+            - Fortran version has been completely removed as of v2
+            - seems to overall be an appetite for NOT maintaining the Fortran code
+            - Rust is easier, though not immediately claer how to do the parallelism
+        - licensing
+            - both pfsspy and streamtracer are GPL because they are based on code that was under a GPL license
+            - per Stuart, should not be an issue since these are separate packages
+            - reach out to David and ask for streamtracer to be relicensed
+        - Name?
+            - In general, we want to use the format "sunkit-{noun}"
+            - Some possiblities: sunkit-extrapolation, sunkit-extrapolate, sunkit-extrapolator, sunkit-mag, sunkit-fields
+            - The plan is to gather some input from others and then vote on a name at the community meeting next week
+        - TODOs
+            - [x] Ask David about keys to streamtracer package (transferred to Stuart)
+            - [ ] Decide on a name 
+            - [ ] Template repository
+            - [ ] Migrate existing pfsspy code to new repository
+            - [ ] Add Sam and Jan as maintainers
+
+
 ## 10 January 2024
 
 ### Agenda
