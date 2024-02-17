@@ -9,6 +9,33 @@ The purpose of this document is only to provide a place to collaboratively and q
 
 **This document may change dramatically or be purged periodically.**
 
+## 14 February 2024
+
+### Agenda
+
+* Welcome to Newcomers
+* pfsspy successor discussion
+    * [Notes from last week](https://github.com/sunpy/sunpy/wiki/Home:-Weekly-Community-Meetings-Archive#7-february-2024)
+* Coordination meeting planning
+* PR Review
+
+### Notes
+
+- Decision made: package called `sunkit-magex` :tada: 
+    - Sam Bennet to run package template on `pfsspy` 
+    - Stuart to perform git foo to bring over git history to new repository
+    - Want to make sure that we also bring over issue history
+        - Looks like we need to do this manually
+        - Can filter by date and label
+        - Not many issues so this shouldn't be too onerous
+- Coordination meeting discussion
+    - Advice: stay in Leiden, bus to ESTEC
+    - Planning session ahead of time (maybe middle of March?)
+    - Devote one afternoon to overview talk, stream publicly
+    - ESA People that we should be coordinating with?
+- PR Reviews
+    - 
+
 ## 7 February 2024
 
 ### Agenda
