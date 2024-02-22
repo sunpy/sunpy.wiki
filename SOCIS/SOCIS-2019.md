@@ -20,7 +20,7 @@ Don't forget that you have also to do a contribution to SunPy before the deadlin
 * [[Student A | SOCIS 2019 Student A]] - Title of submission.
 * [[Swapnil Sharma | SOCIS 2019 Swapnil Sharma]] - Space Weather Forecasting using Machine Learning
 * [[Ayoob Nazeem | SOCIS 2019 Ayoob Nazeem]] - Space Weather Forecasting using Machine Learning
-* [[Manuel Rey Area | SOCIS 2019 Manuel Rey Area]] - Space Weather Forecasting using Machine Learning
+* [[Manual Rey Area | SOCIS 2019 Manual Rey Area]] - Space Weather Forecasting using Machine Learning
 * [[Shanmukh Alle | SOCIS 2019 Shanmukh Alle]] - Space Weather Forecasting using Machine Learning
 * [[Mina Sami | SOCIS-2019-Mina-Sami]] - Space Weather Forecasting using Machine Learning
 * [[Bartłomiej Kos | SOCIS-2019-Bartłomiej-Kos]] - Space Weather Forecasting using Machine Learning

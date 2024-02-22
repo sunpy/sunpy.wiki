@@ -563,7 +563,7 @@ So, ndcube 2.0 yeah, go for it, heheh, at the end of the notes there's a link to
     * peek
       * Intentions behind peek? quick way to see the plot without writing a lot of commands. Another intention: A class or object that includes a lot of details (like a graphical analog of print). Albert want to make it as the later. An inspection command.
       * It can have a basic visualisation, intentionally not using a colour map,... facilitating inspection but not science.
-      * Keep a clear distintion of `peek` as for `plot` where many think that it's the best it can be done. They do the same thing, but `peek` is looking a bit better.
+      * Keep a clear distinction of `peek` as for `plot` where many think that it's the best it can be done. They do the same thing, but `peek` is looking a bit better.
       * Not really thought on NDCube how to visualise.
       * We need to be really careful to what we remove as `peek` is now a visual wrapup. But since it looks like a better version of `plot` why will the users care more?
       * Other names like `inspect`, `report` or something else may help people to separate the understanding of what that does.
@@ -640,7 +640,7 @@ Here is a link to a google doc for future drafts and gathering comments.
   * Progress slow due to money not being passed on to the people that need it. Overall:
     * SunPy 1.1 now contains Geocentric Solar Ecliptic (GSE) and Mean Geocentric Earth Equatorial (GEI) coordinate frames
     * Bridge to SpacePy coordinate systems (how we code things and how spacepy codes things)
-    * Lots of dicussion on spectral object but no final design but we should *not make perfect enemy of the good*
+    * Lots of discussion on spectral object but no final design but we should *not make perfect enemy of the good*
       * Maybe the extent should just be a reader such different files could be read and returns a specutils object?
     * No new examples made to date. Something like learn.astropy.org would be great
     * Proposal suggests using pytest-cov, codecov, python-api-inspect - are there any other tools we should be using? flake-8
@@ -693,7 +693,7 @@ Here is a link to a google doc for future drafts and gathering comments.
   * More developer effort required.
   * Albert's proposal: When new LTS released (e.g. 2.0) support 1.0 for a couple more months but drop support for old non-LTS releases, e.g. 1.1.
   * **Consensus: Add a month's overlap support for previous LTS releases**
-* All effort will be amde to provide at least one LTS of deprecation warnings.
+* All effort will be made to provide at least one LTS of deprecation warnings.
   * "All effort" allows for subset of cases where this isn't possible.
 * Proposal: Should we be more like Django in how we lay out our user & developer docs, i.e. easy access to docs for old/unsupported versions.
   * Nabil champions this model.  Stuart agrees.

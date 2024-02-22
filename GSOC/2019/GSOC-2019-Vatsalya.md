@@ -100,7 +100,7 @@ The optional tasks are:
 |     10 June - 23 June<br>(2 week)        | <ul><li>Write the initial version of the OCCULT-2 algorithm.</li></ul>    |
 |       24 June - 26 June      | Phase 1 Evaluation     |
 |       24 June - 30 June<br>(1 weeks)  | <ul><li>Complete the OCCULT-2 implementation.</li><li>Finish the testing and documentation of the algorithm.</li></ul>       |
-| 1 July - 21  July <br> (3 weeks)   |  <ul><li>Implement the soft morphological transform.</li><li>Test it thorughly along with documentation and examples.</li></ul>|
+| 1 July - 21  July <br> (3 weeks)   |  <ul><li>Implement the soft morphological transform.</li><li>Test it thoroughly along with documentation and examples.</li></ul>|
 |    22 July - 26 July <br> (5 days) | Phase 2 Evaluation and **Review Period** <br><ul><li>These five days are as a backup if things don't go according to the plan.</li><li>Complete the remaining tasks which may not be completed till now.</li><li>Make sure all the primary tasks are taken care of.</li></ul>|
 |  27 July - 9 August<br>(2 weeks)|<ul><li>Write a python wrapper for the FLCT code.</li></ul> |
 |10 August - 16 August <br>(1 week)| <ul><li>Implement image alignment using feature detection and tracking.</li></ul>|

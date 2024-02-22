@@ -223,7 +223,7 @@ How do we rebase map onto ndcube 2.0? - Dan Ryan/Stuart Mumford
             *`.submap` vs `.crop` or `crop_by_values` (just a rename but functionality exists)
             * access real world coords of all pixels
         *Non-equivalent functionalities
-            * `.uncertainty` (NDCube does but Map currently doesn't (but it kinda does as it inherents from NDData but its not supported in Map)), `.axis_array_physical_types` (list of tupes of strings describing axes), `.peek` (in Map not in NDCube)
+            * `.uncertainty` (NDCube does but Map currently doesn't (but it kinda does as it inherents from NDData but its not supported in Map)), `.axis_array_physical_types` (list of tuples of strings describing axes), `.peek` (in Map not in NDCube)
             *slicing
             * superpixel in Map not yet in NDCube (resample/reproject in development)
 

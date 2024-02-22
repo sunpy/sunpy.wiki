@@ -88,7 +88,7 @@ We did a round of introductions (these names were updated throughout the day):
     - In `sunpy.net` added support for searching `CDAWeb`
     - Not a `sunpy` feature, but `parfive` (the package `sunpy` uses to download data) had a 2.0 release that
         - Deletes files from disk if the download files
-        - Can resume from an iterrupted download
+        - Can resume from an interrupted download
     - In `sunpy.map`, new `.reproject_to` method to reproject maps to different world coordinate systems
     - In `sunpy.map`, arithmetic operations (e.g. adding a quantity to map data)
     - In `sunpy.map`, updates to date/time handling to expose FITS 4 date metadata
@@ -321,7 +321,7 @@ TODO: Add github login to matrix.
 | 9:45 | Metadata Object API | Dan Ryan | | Will Barnes | Have a draft API sketched out |
 | 11:00 | Communication Review | Nabil Freij | | Will Barnes | Plan for refactoring the help page in our docs |
 | 14:00 | Governance | Stuart Mumford | Will Barnes | Shane Maloney | Draft of an SEP describing the new governance structure |
-| 16:00 | Data Providers | Jack Ireland | Will Barnes | | Plan for liasing with data providers that we do not have a line of communication with already |
+| 16:00 | Data Providers | Jack Ireland | Will Barnes | | Plan for liaising with data providers that we do not have a line of communication with already |
 
 ### Notes
 

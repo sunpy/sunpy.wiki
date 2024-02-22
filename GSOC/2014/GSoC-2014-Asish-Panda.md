@@ -19,7 +19,7 @@ This project aims to re-implement the current wcs as `sunpy.coordinates` using t
 
 1. Creation of classes for coordinate representation(Cartesian, Spherical, cylindrical) . These classes would inherit from a common base class to avoid code duplication. Also the various methods for transformation between the representation would be present here.
 
-2. Creating coordinate frame class(helio projective,  helio-centric and helio graphic). These will be subclasses of a parent coordinate frame class. Much of the transformation algorithm between them would be re-usable from the existing `sunpy.wcs`.
+2. Creating coordinate frame class(helio projective,  helio-centric and helio graphic). These will be subclasses of a parent coordinate frame class. Much of the transformation algorithm between them would be reusable from the existing `sunpy.wcs`.
 
 ### Deliveries
 1. Fully implemented and usable Representation Classes.
@@ -38,7 +38,7 @@ This project aims to re-implement the current wcs as `sunpy.coordinates` using t
 
 ###### 19th May - 26th May (1 week)
 Define the parent class of coordinate representation class. Much of this should
-be re-usable from what is already present in   `astropy.coordinates.coordsystems.py`   .
+be reusable from what is already present in   `astropy.coordinates.coordsystems.py`   .
 
 ###### 27th May - 10th June (2 weeks)
 Define  the sub-classes of coordinate representation classes. Further, they would also contain the methods necessary to transform between various representation, and a single method for invoking them.

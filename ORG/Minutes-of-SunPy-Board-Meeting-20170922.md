@@ -20,7 +20,7 @@
   * 2.0 would indicate another significant change
 
 * Versioning control system (VCS)?
-  * Symantic VCS option
+  * Semantic VCS option
     * Major numbers incremented with API changes
     * Stuart's preference
   * Steven proponent of using "1.0" to define "feature complete"

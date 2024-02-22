@@ -131,7 +131,7 @@ I'm already looking into [David P.S. 's](https://github.com/dpshelio) implementa
 
 ```
 DavidPS: Do you foresee any difficulty that you will have to overcome
-         in these 4 weeks? Viusalisation is normally easy to do, but
+         in these 4 weeks? Visualisation is normally easy to do, but
          hard to make it look perfect. Think on things that makes you
          dedicate 4 weeks for this task and not just 4 days and tell
          us about it.

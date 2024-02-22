@@ -21,8 +21,8 @@ The purpose of this document is only to provide a place to collaboratively and q
 
 ### Notes
 
-- Decision made: package called `sunkit-magex` :tada: 
-    - Sam Bennet to run package template on `pfsspy` 
+- Decision made: package called `sunkit-magex` :tada:
+    - Sam Bennet to run package template on `pfsspy`
     - Stuart to perform git foo to bring over git history to new repository
     - Want to make sure that we also bring over issue history
         - Looks like we need to do this manually
@@ -34,7 +34,7 @@ The purpose of this document is only to provide a place to collaboratively and q
     - Devote one afternoon to overview talk, stream publicly
     - ESA People that we should be coordinating with?
 - PR Reviews
-    - 
+    -
 
 ## 7 February 2024
 
@@ -56,18 +56,18 @@ The purpose of this document is only to provide a place to collaboratively and q
             - per Sam, rust version is single-threaded and so slower (by a factor of 3 or 4)
             - Fortran version has been completely removed as of v2
             - seems to overall be an appetite for NOT maintaining the Fortran code
-            - Rust is easier, though not immediately claer how to do the parallelism
+            - Rust is easier, though not immediately clear how to do the parallelism
         - licensing
             - both pfsspy and streamtracer are GPL because they are based on code that was under a GPL license
             - per Stuart, should not be an issue since these are separate packages
             - reach out to David and ask for streamtracer to be relicensed
         - Name?
             - In general, we want to use the format "sunkit-{noun}"
-            - Some possiblities: sunkit-extrapolation, sunkit-extrapolate, sunkit-extrapolator, sunkit-mag, sunkit-fields
+            - Some possibilities: sunkit-extrapolation, sunkit-extrapolate, sunkit-extrapolator, sunkit-mag, sunkit-fields
             - The plan is to gather some input from others and then vote on a name at the community meeting next week
         - TODOs
             - [x] Ask David about keys to streamtracer package (transferred to Stuart)
-            - [ ] Decide on a name 
+            - [ ] Decide on a name
             - [ ] Template repository
             - [ ] Migrate existing pfsspy code to new repository
             - [ ] Add Sam and Jan as maintainers
@@ -82,7 +82,7 @@ The purpose of this document is only to provide a place to collaboratively and q
     * https://app.rallly.co/invite/nLRlV97pwYPq
     * 22 April and 13 May are clear winners
     * Week of 20 May is the PyHC summer school in Boulder which might complicate things...
-* Presence at meetings this year (where is the link to the spreadsheet?) 
+* Presence at meetings this year (where is the link to the spreadsheet?)
     * https://docs.google.com/spreadsheets/d/1muxbnL2h_pJgUVdEX_1ncrliKQeZzRiTV2BxQtJ_QtY/edit#gid=0
     * TESS
     * Solar Orbiter/DKIST Meeting
@@ -127,7 +127,7 @@ The purpose of this document is only to provide a place to collaboratively and q
 ### Agenda
 
 * Welcome to Newcomers
-* 5.1 has been released. Thanks David! :tada: 
+* 5.1 has been released. Thanks David! :tada:
 * SunPy Poster at AGU (to be presented week of 12/11/23)
     * Will would like help assembling this poster--recommendations for where to do this?
     * Abstract: *The primary goal of the SunPy Project is to facilitate and promote the use and development of community-led, free and open-source solar data-analysis software based on the scientific Python environment. To accomplish this goal, the SunPy Project maintains the `sunpy` package for downloading, loading, and transforming solar data, in addition to a set of affiliated packages for instrument- or analysis-specific tasks. Together these form the SunPy Ecosystem, a set of interoperable Python packages for solar physics research. In this talk, we will discuss how the SunPy Project and Ecosystem promote and enable three of the pillars of Open Science: Open Software, Open Data and Open Results. In particular, we will discuss how open development practices have led to high-quality research software within the SunPy ecosystem and how such practices encourage community ownership of software. Additionally, we will discuss how the philosophy of Open Data in the solar physics community combined with the open development model of the SunPy Project allows users and developers to challenge the hidden assumptions of data and maximize its  scientific potential. Finally, we will demonstrate how the adoption of software from the wider scientific Python community as well as the development of extensible tools by the SunPy Project has led to a more interoperable Python software ecosystem within astrophysics and heliophysics.*
@@ -196,7 +196,7 @@ The purpose of this document is only to provide a place to collaboratively and q
         - Map sequence
     - The first thing we do is come up with a proposal for what this will look like
         - **Need** to do this beforehand
-        - Write an SEP for this before the meeting 
+        - Write an SEP for this before the meeting
         - Defines the new Map API as draft
     - Start meeting with some discussion of this proposal
         - **Limit this to only one day at the most**
@@ -234,7 +234,7 @@ The purpose of this document is only to provide a place to collaboratively and q
         * Depends on whether Nabil has time
         * Could bump it, not a huge priority
         * Needs reviews!
-    * download sample data depracation
+    * download sample data deprecation
         * As it stands, would remove `parfive` as a core dependency for the sake of making sunpy installable with pyodide
         * David to pull out sample data deprecation into separate PR, address the dependency issue separately
     * Would be great to get coordinates PRs into this release, will reassess after FF whether this is reasonable
@@ -309,7 +309,7 @@ The purpose of this document is only to provide a place to collaboratively and q
     - please make edits by then
     - add your name if you want to be a coauthor
 - SPD
-    - 
+    -
 - GSOC update
 - Array API
     - https://data-apis.org/array-api/2022.12/
@@ -321,7 +321,7 @@ The purpose of this document is only to provide a place to collaboratively and q
 #### AGU Abstract
 
  The primary goal of the SunPy Project is to facilitate and promote the use and development of community-led, free and open-source solar data-analysis software based on the scientific Python environment.
- To accomplish this goal, the SunPy Project maintains the `sunpy` package for downloading, loading, and transforming solar data, in addition to maintaining and supporting a set of affiliated packages for instrument- and analysis-specific tasks. 
+ To accomplish this goal, the SunPy Project maintains the `sunpy` package for downloading, loading, and transforming solar data, in addition to maintaining and supporting a set of affiliated packages for instrument- and analysis-specific tasks.
  Together these form the SunPy Ecosystem, a set of interoperable Python packages for solar physics research.
  Packages within the SunPy Ecosystem heavily utilize and/or extend capabilities provided by the astropy package.
  Additionally, many packages within the SunPy Ecosystem are also part of the Python in Heliophysics Community (PyHC), an effort to coordinate Python software development across heliophysics.
@@ -392,7 +392,7 @@ The purpose of this document is only to provide a place to collaboratively and q
     * similar to discussions about HAPI data
     * currently no metadata in these files--what should go in here?
 * GSoC
-    * Nabil to finish up HEK changes, at least introduce units to HEK tables: 
+    * Nabil to finish up HEK changes, at least introduce units to HEK tables:
     * Continuing progress on ScraperClient
 * NF Summit
     * Nabil, Laura, and (maybe?) Stuart will go
@@ -403,7 +403,7 @@ The purpose of this document is only to provide a place to collaboratively and q
         * better to have more guidance on how to manage coc violations
         * 3rd party mediator is best
     * cookbooks: https://projectpythia.org/
-        * maintenence is a worry, online data and bugfixing when ci jobs start failing
+        * maintenance is a worry, online data and bugfixing when ci jobs start failing
         * making ipynb files anyway: why not share them.
         * consensus seems to be that we should go in the Jupyter book direction
         * biggest challenge will be maintaining it--we don't want it to just rot!
@@ -1663,7 +1663,7 @@ Stuart: xarray brings massive interoperability with sci python, docs, api etc ar
 * Frontiers abstract (https://www.frontiersin.org/research-topics/33555/snakes-on-a-spaceship-an-overview-of-python-in-space-physics)
     * Outline the difference between the package and project
     * Say what is in core, what are the primary capabilities (coordinates, data download, data structures)
-    * Summarize the current affiliated package landscape (new ones! aiapy, pfsspy) as well as possilby new affiliated packages? (e.g. sunxspex, fiasco, ....)
+    * Summarize the current affiliated package landscape (new ones! aiapy, pfsspy) as well as possibly new affiliated packages? (e.g. sunxspex, fiasco, ....)
         * Probably worth summarizing our affiliated package review process as this is new post our 1.0 paper...
     * what is our vision for the future (e.g. standardizing on NDCube)
     * Better support for reprojection
@@ -1673,7 +1673,7 @@ Stuart: xarray brings massive interoperability with sci python, docs, api etc ar
 
 ### Agenda
 
-* Adopting sunpy-soar: Maintenance promises and precidents.
+* Adopting sunpy-soar: Maintenance promises and precedents.
     * Will got a response back from the help desk re: SOAR query errors--open up line of communication this way? or better for those closer to SolO (i.e. Laura/Shane) to make this contact
 * Presence at TESS
     * SunPy after-hours tutorial per usual?
@@ -1685,7 +1685,7 @@ Stuart: xarray brings massive interoperability with sci python, docs, api etc ar
         * Do a live PR submission and review cycle
         * Rather than demoing how to use sunpy, how to contribute to sunpy
         * Emphasis on contributions that are not just code too!
-        * Can we resonably do this in a few hours?
+        * Can we reasonably do this in a few hours?
 * PR Review
 
 ### Notes
@@ -2041,7 +2041,7 @@ Dan Ryan presented a notebook showing a comparison between `Map` and `NDCube` 2.
     * Polynomial distortion algo needs to be worked into (interfaced with) SunPy's `map` module
     * Can use Astropy `wcs.WCS` to handle the projection
     * (Thanks so Solar-Probe)
-    * SunPy map objects - represents meta tranlator / standardizer (for the conversion between coordinate systems)
+    * SunPy map objects - represents meta translator / standardizer (for the conversion between coordinate systems)
     * Aiming for APE 14 compliance
     * I/O issues as observed by Matt (exporting/importing after transformation), cannot be regenerated with SunPy currently without a patch
     * Stuart: A valid FITS header conforming to APE 14 standard should allow such I/O issues to be resolved
@@ -2105,8 +2105,8 @@ Dan Ryan presented a notebook showing a comparison between `Map` and `NDCube` 2.
   * Stuart working on Azure configs for CI/CD checks (in "Stages")
   * Stuart: API breaking stuff should be one thing we should be avoid doing
   * (Maybe a warning to the console should be in order?)
-  * Dan: Depracation could be a solution
-  * Stuart: pending depracation warnings to the console (so as not to yell at people at their face figuratively)
+  * Dan: Deprecation could be a solution
+  * Stuart: pending deprecation warnings to the console (so as not to yell at people at their face figuratively)
   * Laura: many people complains about SunPy morphing / evoling too fast
   * Stuart: warning fatigue observed
   * Albert: Should encourage adoption and usage of WCS for it to gain traction

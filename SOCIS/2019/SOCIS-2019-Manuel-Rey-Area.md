@@ -1,6 +1,6 @@
 # Space Weather Forecasting using Machine Learning
 ## Personal Info
-- Name: Manuel Rey Area
+- Name: Manual Rey Area
 - University: Autonomous University of Barcelona
 - Email: mreyarea@gmail.com
 - Github: [@manurare](https://github.com/manurare)
