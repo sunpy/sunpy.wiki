@@ -24,12 +24,12 @@ This page lists the names of these who have work for SunPy via summer of code or
 #### 2020
 
 - [Metadata searches using Fido](https://summerofcode.withgoogle.com/archive/2020/projects/6373058639560704/) by [Abhijeet Manhas](https://github.com/abhijeetmanhas)
-- [glue-solar](https://summerofcode.withgoogle.com/archive/2020/projects/6025721211781120/) by [Kris Stern](https://github.com/akirahirohito)
+- [glue-solar](https://summerofcode.withgoogle.com/archive/2020/projects/6025721211781120/) by Kris Stern
 
 #### 2019
 
 - [Remote Data for SunPy](https://summerofcode.withgoogle.com/archive/2019/projects/5709992840134656/) by [Vishnunarayan K I](https://github.com/vn-ki/)
-- [Add Time-dependent Instrument Response Function to IRISpy](https://summerofcode.withgoogle.com/archive/2019/projects/6094580905148416/) by [Kris Stern](https://github.com/akirahirohito)
+- [Add Time-dependent Instrument Response Function to IRISpy](https://summerofcode.withgoogle.com/archive/2019/projects/6094580905148416/) by Kris Stern
 - [Sunkit-Image](https://summerofcode.withgoogle.com/archive/2019/projects/6683198925307904/) by [Vatsalya Chaubey](https://github.com/vatch123)
 - [Supporting APE14 in NDCube](https://summerofcode.withgoogle.com/archive/2019/projects/5877302938828800/) by [yashrsharma44](https://github.com/yashrsharma44)
 
@@ -41,7 +41,7 @@ This page lists the names of these who have work for SunPy via summer of code or
 
 - [[IRIS Data class|GSOC-2017-abit2]] by [Ankit Baruah](https://github.com/abit2) - package [ndcube](https://github.com/sunpy/ndcube) and [irispy](https://github.com/sunpy/irispy)
 - [[Drms module for JSOC Downloads|GSOC-2017-nitinkgp23]] by [Nitin Choudhary](https://github.com/nitinkgp23)
-- Sunpy Website Improvements by [Duygu Keşkek](DuyguKeskek) - package [sunpy-sphinx-theme](https://github.com/sunpy/sunpy-sphinx-theme)
+- Sunpy Website Improvements by Duygu Keşkek - package [sunpy-sphinx-theme](https://github.com/sunpy/sunpy-sphinx-theme)
 - [[Sun, Right now!|GSOC-2017-itachi_uchiha]] by [Punyaslok Pattnaik](https://github.com/Punyaslok)
 
 #### 2016

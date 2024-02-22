@@ -1,4 +1,4 @@
-![SunPy](https://raw.githubusercontent.com/sunpy/sunpy-sphinx-theme/main/src/sunpy_sphinx_theme/sunpy/static/img/favicon-32.ico)
+![SunPy](https://raw.githubusercontent.com/sunpy/sunpy-sphinx-theme/main/src/sunpy_sphinx_theme/theme/sunpy/static/img/favicon-32.ico)
 
 - [Home](./Home)
   - [Organization Information](./Home%3A-Organization-Information)
@@ -14,7 +14,6 @@
   - [Advice for Students](./GSoC%3A-Advice-for-Students)
   - [Mentors and Accepted Students](./GSoC%3A-Mentors-and-Accepted-Students)
   - [Student Application Template](./GSoC%3A-Student-Application-Template)
-  - [WIP Ideas](./GSoC%3A-WIP-Ideas)
 - [GSoD](./Google-Summer-of-Documentation)
 - [SOCIS](./ESA-Summer-of-code-in-Space)
 - [Wall of Fame](./Wall-of-Fame)

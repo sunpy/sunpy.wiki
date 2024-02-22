@@ -51,7 +51,7 @@ You'll establish a personal rhythm with your mentors, but please bear the follow
 
 - Videoconferencing
 
-  Every week on a wednesday at 16:00 UTC or 17:00 UTC (depending on daylight saving), [we have a developer meeting](https://sunpy.org/jitsi).
+  Every week on a wednesday at 16:00 UTC or 17:00 UTC (depending on daylight saving), [we have a community meeting](https://sunpy.org/meeting).
   We expect all students to show up for these meetings (barring any issues) to discuss what they have done since the last meeting.
   You might have smaller meetings with your mentors often throughout the project life cycle.
 

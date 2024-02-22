@@ -210,7 +210,8 @@ The two main parts of the project Differential Rotation and Occult-2 algorithm's
     ***
 
     A list of `CoronalLoop` objects
-    ```
+
+    ````
 
         This function will call a number of internal functions such as:
 
@@ -285,6 +286,7 @@ The two main parts of the project Differential Rotation and Occult-2 algorithm's
         [![Screenshot from 2017-03-07 04-06-38.png][13]][14] [![Screenshot from 2017-03-07 04-06-58.png][15]][16]
 
         A few modifications to the already implemented OCCULT-2 algorithm, will come in handy in a larger parameter space and a variety of images. Though, the algorithm is self sufficient and can work fairly using only 3 control parameters, a few modifications in other parameters can help in better detection of loops.
+    ````
 
 ## Timeline and Deliverables
 

@@ -91,7 +91,7 @@ Communications update
 - Discourse update from Stuart:
   - Discourse is a forum website
   - astropy have paid for a hosted openastronomy discourse
-  - There is a sunpy sub-forum within the openastronomy site  <https://community.openastronomy.org/c/sunpy/5>
+  - There is a sunpy sub-forum within the openastronomy site (https://community.openastronomy.org/c/sunpy/5)
   - General discussion was had about how to structure the discourse in relation to sunpy/openastronomy
 - If anyone is interested in doing communications in the future for the project, please drop Stuart a line!
 - We are separating our docs and gallery into many packages, we should combine them somehow.
