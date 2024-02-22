@@ -1,20 +1,21 @@
 # Rewriting the existing scraper code to improve its efficiency, robustness, and maintainability.
 
 ## Student Information
+
 ### Personal Details
 
-* Name: Nischal Singh
-* Email: nischal.singh38@gmail.com
-* Time zone: UTC+05:3
-* Matrix: nischalsingh:matrix.org
-* Github: https://github.com/davnish
+- Name: Nischal Singh
+- Email: nischal.singh38@gmail.com
+- Time zone: UTC+05:3
+- Matrix: nischalsingh:matrix.org
+- Github: https://github.com/davnish
 
 ### Education
 
-* Institution: [Madhav Institute of Technology and Science, Gwalior](https://web.mitsgwalior.in/)
-* Major: Computer Science and Engineering
-* Current Academic Year: Junior (6th semester)
-* Expected Graduation Year: 2024
+- Institution: [Madhav Institute of Technology and Science, Gwalior](https://web.mitsgwalior.in/)
+- Major: Computer Science and Engineering
+- Current Academic Year: Junior (6th semester)
+- Expected Graduation Year: 2024
 
 ## Personal Background
 
@@ -36,6 +37,7 @@ I have been programming since high school. The first programming language I was 
 This was my first contribution towards open source and I learned a lot in this journey. If I get the opportunity to work for this project I will try to give my all towards this project and inturn learn a lot from this project. I have just started with open source but I am sure this lack of experience won't be a hindrance. Because of my lack of experience I will work hard towards this project to build myself as a programmer.
 
 ## Project: Scraper Rewrite
+
 Mentors: [Nabil Freji](https://github.com/nabobalis), [Shane Maloney](https://github.com/samaloney), [Laura Hayes](https://github.com/hayesla)
 
 ### Abstract
@@ -64,16 +66,16 @@ This project is important for improving the efficiency, reliability, and maintai
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-e1d7a4c2-7fff-5bb8-21be-22c8668255a1"><h2 dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;padding:6pt 0pt 0pt 0pt;"></h2><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Time Period | My Work Plan
--- | --
-Community Bonding Period (May 4 - May 28) | During the Bonding Period, I will get myself more familiarise with the project and with the functionalities by reading documentation again.Will get to know mentors and other members of OpenAstronomy.Discuss any future discrepancy which can be caused during the working for the projects.Clearing all my doubts.
-Week 1 - 2 (May 29 - June 12) | Understanding and experimenting with the current scrapper classes and all the methods used by the class.Develop pseudocode for the primary tasks.
-Week 3 - 4(June 13 - June 26) | Understanding the Scope of the current Scraper class.Rewriting the current scraper class with keeping the current API intact using parse instead of regex.Rewriting all the methods in Scraper class with the functionalities of parse instead of regex.
-Week 5 - 6 (June 27 - June 10) | Writing unit test for the updated Scraper class and for all its methods.
-First Evaluation (July 11) | Submitting the rewritten Scraper class for the midterm evaluation.
-Week 7 - 8 (July 14 - July 24) | Further working on the project and going through all the classes which use Scraper class and make the changes accordingly to these classes.Looking for any bugs and debuggingCleaning the code.
-Week 9 - 10 (August 21 - August 28) | Working on any optional goal which may arise during the completion of the project.Finalising the changes and writing the documentation for the changes done during the current project.
-Final Week (August 21 - August 28) | Wrap up everything, make sure everything is working.Submitting the final code for the evaluation.
+| Time Period                               | My Work Plan                                                                                                                                                                                                                                                                                                          |
+| ----------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Community Bonding Period (May 4 - May 28) | During the Bonding Period, I will get myself more familiarise with the project and with the functionalities by reading documentation again.Will get to know mentors and other members of OpenAstronomy.Discuss any future discrepancy which can be caused during the working for the projects.Clearing all my doubts. |
+| Week 1 - 2 (May 29 - June 12)             | Understanding and experimenting with the current scrapper classes and all the methods used by the class.Develop pseudocode for the primary tasks.                                                                                                                                                                     |
+| Week 3 - 4(June 13 - June 26)             | Understanding the Scope of the current Scraper class.Rewriting the current scraper class with keeping the current API intact using parse instead of regex.Rewriting all the methods in Scraper class with the functionalities of parse instead of regex.                                                              |
+| Week 5 - 6 (June 27 - June 10)            | Writing unit test for the updated Scraper class and for all its methods.                                                                                                                                                                                                                                              |
+| First Evaluation (July 11)                | Submitting the rewritten Scraper class for the midterm evaluation.                                                                                                                                                                                                                                                    |
+| Week 7 - 8 (July 14 - July 24)            | Further working on the project and going through all the classes which use Scraper class and make the changes accordingly to these classes.Looking for any bugs and debuggingCleaning the code.                                                                                                                       |
+| Week 9 - 10 (August 21 - August 28)       | Working on any optional goal which may arise during the completion of the project.Finalising the changes and writing the documentation for the changes done during the current project.                                                                                                                               |
+| Final Week (August 21 - August 28)        | Wrap up everything, make sure everything is working.Submitting the final code for the evaluation.                                                                                                                                                                                                                     |
 
 </div><br /></b>
 

@@ -16,11 +16,13 @@
 ### Minutes of Meeting
 
 - **Discussion on whether SunPy should join NumFOCUS**:
+
   - **Background**: SunPy is considering whether to join NumFOCUS, which is a charitable organisation that aims to promote the development of open-source code. Other similar projects are part of NumFOCUS, e.g. NumPy, SciPy, AstroPy, Pandas. SunPy currently has no vehicle to accept funds or donations, or to make payments or purchases. This means that many things are taken care of on an individual basis. For example, the SunPy domain is currently paid for out of pocket by **Steven**. NumFOCUS provides the capability to accept and manage funds in exchange for a small overhead (10%).
   - **Advantages**:
     - Gives us a legal vehicle to accept donations/funds, and access to bank account. Also charity tax rules apply.
     - Also improves visibility of SunPy, and potential for marketing. Will be alongside other groups, e.g. NumPy, iPython, Jupyter, pandas, AstroPy. NumFOCUS has a big presence at conferences.
   - **Concerns**
+
     - Cede some rights to NumFOCUS. Ownership of assets would technically transfer to NumFOCUS.
     - Requires a Steering Committee, which is not the same as the SunPy Board. Relationship with and control of this committee is ambiguous and not entirely under SunPy Board control - i.e., NumFOCUS can remove Steering Committee members.
     - Leaving NumFOCUS. Were SunPy to decide in the future to leave NumFOCUS, assets would be for NumFOCUS to dispose of as they see fit.

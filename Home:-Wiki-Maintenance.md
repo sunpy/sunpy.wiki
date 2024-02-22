@@ -21,14 +21,14 @@ We add grants here as required and link them on the main level `Grant-Applicatio
 In the main GSoC folder, there is a year dated file that links to any project ideas or applications.
 Then there are folders for each year and in each one of those are the files for applications or ideas.
 
-* GSoC
-  * 2013
-    * Individual student applications
-  * 2014
-    * Individual student applications
-  * 2015
-    * Individual student applications
-  * repeat
+- GSoC
+  - 2013
+    - Individual student applications
+  - 2014
+    - Individual student applications
+  - 2015
+    - Individual student applications
+  - repeat
 
 ### ORG
 

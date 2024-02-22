@@ -6,55 +6,55 @@
 
 #### **Student Information**
 
-* Name: Prateek Chanda
+- Name: Prateek Chanda
 
-* Time Zone : +05:30 GMT
+- Time Zone : +05:30 GMT
 
-* IRC Handle : prateekiiest
+- IRC Handle : prateekiiest
 
-* Github ID: [prateekiiest](https://github.com/prateekiiest)
+- Github ID: [prateekiiest](https://github.com/prateekiiest)
 
-* Blog - [Prateek Chanda @Medium](https://medium.com/@prateekkol21)
+- Blog - [Prateek Chanda @Medium](https://medium.com/@prateekkol21)
 
-* LinkedIn : [My LinkedIn Profile](https://www.linkedin.com/in/prateek-chanda-iiest/)
+- LinkedIn : [My LinkedIn Profile](https://www.linkedin.com/in/prateek-chanda-iiest/)
 
-* Website : [CodeFolio](https://prateekiiest.github.io/)
+- Website : [CodeFolio](https://prateekiiest.github.io/)
 
-* Mail : prateekkol21@gmail.com or prateek.dd2015@cs.iiests.ac.in
+- Mail : prateekkol21@gmail.com or prateek.dd2015@cs.iiests.ac.in
 
-* * *
+---
 
 #### **University Information**
 
-* University: Indian Institute of Engineering Science and Technology, Shibpur
+- University: Indian Institute of Engineering Science and Technology, Shibpur
 
-* Major: Computer Science and Engineering
+- Major: Computer Science and Engineering
 
-* Current Academic Year : Third Year
+- Current Academic Year : Third Year
 
-* Graduate Year: 2019
+- Graduate Year: 2019
 
-* * *
+---
 
 #### **Experience In Programming**
 
-* I have been involved in open source for the past 2 years and been contributing to different open source projects including Algorithms based and Python based Desktop Applications.
+- I have been involved in open source for the past 2 years and been contributing to different open source projects including Algorithms based and Python based Desktop Applications.
 
-* I did two major projects on Machine Learning in Python which majorly uses statistical analysis (pandas, numpy) and the use of Jupyter Notebook. These were project works for Udacity Machine Learning Nanodegree: [Titanic Survival Exploration,](https://github.com/prateekiiest/titanic_survival_exploration)[Boston Housing.](https://github.com/prateekiiest/boston_housing)
+- I did two major projects on Machine Learning in Python which majorly uses statistical analysis (pandas, numpy) and the use of Jupyter Notebook. These were project works for Udacity Machine Learning Nanodegree: [Titanic Survival Exploration,](https://github.com/prateekiiest/titanic_survival_exploration)[Boston Housing.](https://github.com/prateekiiest/boston_housing)
 
-* I worked recently on one of my personal projects based in python which saw many active participation from different communities. The project being called [Code Sleep Python](https://github.com/prateekiiest/Code-Sleep-Python). It is a project based in python for building desktop applications and games in python.
+- I worked recently on one of my personal projects based in python which saw many active participation from different communities. The project being called [Code Sleep Python](https://github.com/prateekiiest/Code-Sleep-Python). It is a project based in python for building desktop applications and games in python.
 
 #### **Open Source experience**
 
-* Contributing to Organizations like FOSSASIA and other small organisations: I had been contributing to some open source organizations and repositories for the past two years. I have currently total 163 Pull Requests done so far and 72 issues being worked so far.
+- Contributing to Organizations like FOSSASIA and other small organisations: I had been contributing to some open source organizations and repositories for the past two years. I have currently total 163 Pull Requests done so far and 72 issues being worked so far.
 
-* Mentored students under different Open Source events like Hacktoberfest , Kharagpur Winter of Code and 24 Pull Requests on some of my own personal projects primarily written in Python.
+- Mentored students under different Open Source events like Hacktoberfest , Kharagpur Winter of Code and 24 Pull Requests on some of my own personal projects primarily written in Python.
 
-* Got the opportunity to speak at different Open Source Summits. Got invited to different developer conferences like RISE Hong Kong 2017, FOSSASIA Open Tech , Google Developers Solve for India among others.
+- Got the opportunity to speak at different Open Source Summits. Got invited to different developer conferences like RISE Hong Kong 2017, FOSSASIA Open Tech , Google Developers Solve for India among others.
 
-* Currently I am the GitHub Campus Expert of my college and along with direct support from GitHub I am helping to grow my community in campus, involving more people in Open Source and coding.
+- Currently I am the GitHub Campus Expert of my college and along with direct support from GitHub I am helping to grow my community in campus, involving more people in Open Source and coding.
 
-* * *
+---
 
 #### **Interest In OpenAstronomy**
 
@@ -184,21 +184,21 @@ Contribution to SunPy Website
 
 #### Mentors : @Cadair, @Nabobalis, @Punyaslok
 
- During analysis of solar data, precision at the observation time is one of the fundamental factors in deciding the accuracy of the data collected. Hence we need to be as much as precise as possible with respect to time of observation while collecting data from solar observatories.
+During analysis of solar data, precision at the observation time is one of the fundamental factors in deciding the accuracy of the data collected. Hence we need to be as much as precise as possible with respect to time of observation while collecting data from solar observatories.
 
- Majority of SunPy uses the datetime.datetime object as its representation of time. However using only datetime.datetime has demerits including less precision as opposed to astropy.time which supports much higher precision representations of time such as leap seconds. astropy.time also supports time formats e.g. TAI time which can not be done using datetime.datetime. Hence switching to astropy.time is required in order to support such additional features.
+Majority of SunPy uses the datetime.datetime object as its representation of time. However using only datetime.datetime has demerits including less precision as opposed to astropy.time which supports much higher precision representations of time such as leap seconds. astropy.time also supports time formats e.g. TAI time which can not be done using datetime.datetime. Hence switching to astropy.time is required in order to support such additional features.
 
 ### Milestones
 
 ### The project will involve the following parts
 
-* Transition of every part of the SunPy code base to astropy.Time instead of using datetime.datetime for representation of time.
+- Transition of every part of the SunPy code base to astropy.Time instead of using datetime.datetime for representation of time.
 
-* Redesigning of the sunpy.time.parse_time to return astropy.Time object upon parsing any time like inputs. Also in addition the function should have a better API design as opposed to the present situation.
+- Redesigning of the sunpy.time.parse_time to return astropy.Time object upon parsing any time like inputs. Also in addition the function should have a better API design as opposed to the present situation.
 
-* Updating the modules under sunpy.net to use the modified version of parse_time.
+- Updating the modules under sunpy.net to use the modified version of parse_time.
 
-* Including tests for the newly designed parse_time along with proper documentation. Also some of the documentation needs to be updated or created wherever any SunPy module will be using astropy.Time instead of datetime.
+- Including tests for the newly designed parse_time along with proper documentation. Also some of the documentation needs to be updated or created wherever any SunPy module will be using astropy.Time instead of datetime.
 
 ### Detailed Description
 
@@ -235,17 +235,19 @@ The current [issue](https://github.com/sunpy/sunpy/issues/993) also discusses ab
 
 **Which modules under sunpy are currently using `datetime ?**
 
-* Most of the program files under `sunpy.net` use `datetime`
-  * `sunpy/net/tests/strategies.py`
-  * `sunpy/net/dataretriever/sources/goes.py`
-  * `sunpy/net/hek2vso/hek2vso.py`
+- Most of the program files under `sunpy.net` use `datetime`
 
-* Modules like `sunpy.time` and `sunpy.spectra`
-  * `sunpy/time/timerange.py`
-  * `sunpy/spectra/tests/test_callisto.py`
+  - `sunpy/net/tests/strategies.py`
+  - `sunpy/net/dataretriever/sources/goes.py`
+  - `sunpy/net/hek2vso/hek2vso.py`
 
-* Other modules like `sunpy.io`, `sunpy.instr` , `sunpy.coordinates` and many more  under SunPy
-* Also affiliated packages under SunPy like `solarbextrapolation` and `Irispy` use `datetime` in their operations
+- Modules like `sunpy.time` and `sunpy.spectra`
+
+  - `sunpy/time/timerange.py`
+  - `sunpy/spectra/tests/test_callisto.py`
+
+- Other modules like `sunpy.io`, `sunpy.instr` , `sunpy.coordinates` and many more under SunPy
+- Also affiliated packages under SunPy like `solarbextrapolation` and `Irispy` use `datetime` in their operations
 
 **What my work will include as part of the transition**
 
@@ -255,7 +257,7 @@ Secondly, tests for functions operating on datetime objects needs to be updated 
 
 Also documentation for all such modules under the sunpy codebase needs to be updated since they will now be handling `Time` objects.
 
-### **Redesign of ****sunpy.time.parse_time**** function**
+### **Redesign of \*\***sunpy.time.parse_time\***\* function**
 
 **Why we need a redesign ?**
 
@@ -263,17 +265,17 @@ The `parse_time` function residing under `sunpy.time` module gets used for parsi
 
 **Which modules under `sunpy` use `parse_time`?**
 
-* Currently most of the time related operations under SunPy is based on sunpy.time.parse_time function.There are currently 342 files that use parse_time, 231 from net, 10 from physics. Most modules under sunpy.net like vso , jsoc and helio also use sunpy.time.parse_time.
+- Currently most of the time related operations under SunPy is based on sunpy.time.parse_time function.There are currently 342 files that use parse_time, 231 from net, 10 from physics. Most modules under sunpy.net like vso , jsoc and helio also use sunpy.time.parse_time.
 
 **What changes are required in the function ?**
 
-* The main change that will involve is to make the sunpy.time.parse_time return astropy.Time object instead of returning datetime objects as of now.
+- The main change that will involve is to make the sunpy.time.parse_time return astropy.Time object instead of returning datetime objects as of now.
 
-* Secondly, the sunpy.time.parse_time needs to have a more robust API and provide extra features as discussed below.
+- Secondly, the sunpy.time.parse_time needs to have a more robust API and provide extra features as discussed below.
 
-* Making the current function more modular.
+- Making the current function more modular.
 
---------------------------------------------------
+---
 
 ## Proposed Solution
 
@@ -283,13 +285,13 @@ There are many instances of datetime throughout the whole of the sunpy modules. 
 
 This is a proposed solution to replace the common datetime operations with corresponding astropy.Time operations.
 
-| Datetime operations| Under  which modules in sunpy | Astropy.Time operations|
-|:---------------:|:-----------------:|:-------------:|
-|`datetime.timedelta`| `sunpy.net`, `sunpy.time`, `sunpy.util`, `sunpy.lightcurve` , `sunpy.timeseries`|`datetime.timedelta` supports additional formats like hours, milliseconds, weeks as opposed to `Timedelta` which only supports `jd` and `sec`. See discussion below|
-|For `datetime(year, month, day)` `tx = (year, month, day)` |`sunpy.time.tests`|`t.Time('{}-{}-{}'.format(*tx))`|
-|`datetime.isoformat`|`sunpy.roi`, `sunpy.lightcurve`, `sunpy.timeseries`,`sunpy.instr`|`t.Time(time_string).isot`|
+|                    Datetime operations                     |                           Under which modules in sunpy                           |                                                                       Astropy.Time operations                                                                       |
+| :--------------------------------------------------------: | :------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|                    `datetime.timedelta`                    | `sunpy.net`, `sunpy.time`, `sunpy.util`, `sunpy.lightcurve` , `sunpy.timeseries` | `datetime.timedelta` supports additional formats like hours, milliseconds, weeks as opposed to `Timedelta` which only supports `jd` and `sec`. See discussion below |
+| For `datetime(year, month, day)` `tx = (year, month, day)` |                                `sunpy.time.tests`                                |                                                                  `t.Time('{}-{}-{}'.format(*tx))`                                                                   |
+|                    `datetime.isoformat`                    |        `sunpy.roi`, `sunpy.lightcurve`, `sunpy.timeseries`,`sunpy.instr`         |                                                                     `t.Time(time_string).isot`                                                                      |
 
------------------------------------------------------------------
+---
 
 ### Proposed Solution for Redesign of sunpy.time.parse_time function
 
@@ -301,7 +303,7 @@ The following table will show the input time instances that parse_time support c
 
 This can be seen [here](https://gist.github.com/prateekiiest/5ee9b91c42f9a896316970536d4553bb)
 
------------------------------------------------------
+---
 
 **What extra time strings will `parse_time` support if it returns `astropy.Time`**
 
@@ -345,10 +347,10 @@ Separate functions that we can implement will include some of the following
 
 **Extra features in parse_time**
 
-* First of all, provision for handling FITs file formats should be made for `parse_time`.
-* Secondly I would discuss with mentors what other time instances they would like as input for `parse_time` apart from the current ones. I would thus proceed accordingly to work on such proposed time instances.
-* `parse_time` should be made to use the single dispatch module, since SunPy will moving over to Python 3 under 0.9 version. [This issue](https://github.com/sunpy/sunpy/issues/2383) discusses about this.
-* I plan to import some functions for setting the scale and formats of the Time objects which will let the user some freedom to set the scales and formats of the time_strings accordingly. Although this is subject to change as per reviews from mentors.
+- First of all, provision for handling FITs file formats should be made for `parse_time`.
+- Secondly I would discuss with mentors what other time instances they would like as input for `parse_time` apart from the current ones. I would thus proceed accordingly to work on such proposed time instances.
+- `parse_time` should be made to use the single dispatch module, since SunPy will moving over to Python 3 under 0.9 version. [This issue](https://github.com/sunpy/sunpy/issues/2383) discusses about this.
+- I plan to import some functions for setting the scale and formats of the Time objects which will let the user some freedom to set the scales and formats of the time_strings accordingly. Although this is subject to change as per reviews from mentors.
 
 **Updating functions using `parse_time`**
 
@@ -412,21 +414,21 @@ Are you also applying to other projects?
 
 No. This is the only project and SunPy under OpenAstronomy is the only organization that I have applied for.
 
-* * *
+---
 
 ### **Commitment**
 
-* I don't have any other internships or work for the summer. I don't have any plans to go on vacation either.
+- I don't have any other internships or work for the summer. I don't have any plans to go on vacation either.
 
-* My classes for the new semester will begin around August 2nd, but I would still be able to give sufficient time for the project as academic load is very less during the initial few weeks of the semester. Hence it will not be much of a problem during the final week. I will be able to spare 35-40 hours for the project per week easily.
+- My classes for the new semester will begin around August 2nd, but I would still be able to give sufficient time for the project as academic load is very less during the initial few weeks of the semester. Hence it will not be much of a problem during the final week. I will be able to spare 35-40 hours for the project per week easily.
 
-* Also, because my summer vacation starts on May 7, I will start working on the project early so that I can try to complete the project well before the deadline ( around 1-2 weeks before the deadline ).
+- Also, because my summer vacation starts on May 7, I will start working on the project early so that I can try to complete the project well before the deadline ( around 1-2 weeks before the deadline ).
 
-* I have my semester exams from around 22nd of April to 1 May. So I will not be able to contribute much time to the project work during this time. Still I will try to devote 2-3 hours during the weekdays to do my work.
+- I have my semester exams from around 22nd of April to 1 May. So I will not be able to contribute much time to the project work during this time. Still I will try to devote 2-3 hours during the weekdays to do my work.
 
-* SunPy is the only organization and I am applying for another project in SunPy.
+- SunPy is the only organization and I am applying for another project in SunPy.
 
-* * *
+---
 
 ## **Eligibility**
 

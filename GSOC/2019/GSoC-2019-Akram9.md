@@ -2,7 +2,7 @@
 
 ## Sub-organization: SunPy
 
-***
+---
 
 # Feature and Event Objects in SunPy
 
@@ -25,7 +25,8 @@ Course: Mechanical Engineering
 Year in course: 3rd
 
 Time zone: UTC +0530
-***
+
+---
 
 ## Background
 
@@ -34,7 +35,8 @@ A third-year mechanical engineering student, I grudgingly came across programmin
 As for astronomy, I am more interested in physics than engineering, and actually plan to turn my career towards it eventually. Taking my shift to physics seriously, I came across SunPy and PlasmaPy, and chose SunPy to start with. This is the first time I have contributed to an open source project, apart from just reporting issues. In SunPy, I find an opportunity to use and increase my abilities, which I believe will be quite helpful for me in the long run, while also contributing to a community project that impacts many people worldwide.
 
 I go for a swim occasionally; I like analog watches, Mazda and Alistair MacLean.
-***
+
+---
 
 ## Experience
 
@@ -42,12 +44,12 @@ Although I am not new to programming, and I have a basic idea of C++, C and FORT
 
 It has been about a month and a half since I started contributing to SunPy. The PRs I have opened yet:
 
-* [#3000](https://github.com/sunpy/sunpy/pull/3000): Tests for animator class
-* [#2986](https://github.com/sunpy/sunpy/pull/2986): Improve scaling of animator and adding aspect keyword to lineanimator
-* [#3010](https://github.com/sunpy/sunpy/pull/3010): Fixed missing positional argument while calling function
-* [#2938](https://github.com/sunpy/sunpy/pull/2938): Modified /sunpy/instr/goes.py so that 'hek' is imported only in the function that uses it
+- [#3000](https://github.com/sunpy/sunpy/pull/3000): Tests for animator class
+- [#2986](https://github.com/sunpy/sunpy/pull/2986): Improve scaling of animator and adding aspect keyword to lineanimator
+- [#3010](https://github.com/sunpy/sunpy/pull/3010): Fixed missing positional argument while calling function
+- [#2938](https://github.com/sunpy/sunpy/pull/2938): Modified /sunpy/instr/goes.py so that 'hek' is imported only in the function that uses it
 
-***
+---
 
 ## Abstract
 
@@ -73,7 +75,8 @@ The data may be, as required, modified per any algorithm – like normalization,
 As per the type of input, the modified data can be discriminated for an appropriate output – as an astropy table, as a plot, as an animation, a timeseries, etc. The discrimination can be done by the F/E class or may be specified by the user.
 
 From the user's point of view, the F/E object should be able to take input of the qualities of the data and the type of output, and give an output that may be further used by SunPy objects – like an overplotted sunpy Map object can be yet modified for visualization, or saved to create an animation with other pictures.
-***
+
+---
 
 ## Project Timeline
 
@@ -94,7 +97,8 @@ Decide on an API structure and start its implementation.
 Start writing tests for the code developed up to this point.
 
 **Phase 1 Evaluation – June 24 to June 28**
-***
+
+---
 
 **Week 5/6 – June 25 to July 8**
 Implement the API, add methods to the F/E object, implement the desired mathematical operations in the object (if any)– normalization, standardization, etc.
@@ -104,7 +108,8 @@ A working model of the F/E object is to be created and implemented.
 Finish with adding methods to object and continue writing tests for the F/E object.
 
 **Phase 2 Evaluation – July 22 to July 26**
-***
+
+---
 
 **Week 9/10 – July 23 to August 5**
 Finish with tests for the object and modify the code (as required).
@@ -115,13 +120,14 @@ Examples and documentation to be completed in this time.
 I will be off for two days again.
 
 **Final submission week – August 19 to August 26**
-***
+
+---
 
 ## GSoC
 
-* I have never participated in GSoC before.
-* I am not applying for any other project. In SunPy, this is the only project I am applying for.
-* I am eligible to receive payments and stuff from Google.
+- I have never participated in GSoC before.
+- I am not applying for any other project. In SunPy, this is the only project I am applying for.
+- I am eligible to receive payments and stuff from Google.
 
 ### Commitments
 

@@ -22,7 +22,7 @@ Steven Christe, Jack Ireland, David Perez-Suarez, Stuart Mumford, Russ Hewitt, A
 - need a SEP that defines how we deal with optional dependencies
 - add an SEP todo list in the wiki for the SEP repo
 - Decided that board meetings should be private (4 in favour, 2 against, 1 abstention) but people can be invited or can ask to observe (should generally say yes). Meeting minutes will be public (unanimous vote)
-- **Andrew Inglis**  is confirmed as Secretary (unanimous vote)
+- **Andrew Inglis** is confirmed as Secretary (unanimous vote)
 - **Stuart Mumford** is confirmed as Executive Director (unanimous vote)
 - **Steven Christe** is confirmed as Chair of the Board (unanimous vote)
 - **David Perez-Suarez** is confirmed as Vice-Chair of the Board (unanimous vote)

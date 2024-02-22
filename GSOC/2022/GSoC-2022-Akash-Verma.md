@@ -2,17 +2,17 @@
 
 ## Personal Details and Contact Information
 
-* Name: Akash Verma
+- Name: Akash Verma
 
-* Email: [akashzsh08@gmail.com](mailto:akashzsh08@gmail.com)
+- Email: [akashzsh08@gmail.com](mailto:akashzsh08@gmail.com)
 
-* Github: [@akash5100](https://github.com/akash5100)
+- Github: [@akash5100](https://github.com/akash5100)
 
-* University: Shri Shankaracharya Institute of Professional Management and Technology, Raipur, Chhattisgarh, India.
+- University: Shri Shankaracharya Institute of Professional Management and Technology, Raipur, Chhattisgarh, India.
 
-* Timezone: Indian Standard Time (UTC+05:30).
+- Timezone: Indian Standard Time (UTC+05:30).
 
-* [Resume](https://docs.google.com/document/d/1iqOQ1Cc5LfY3E92EodiKU9qQHVNyoGzieibwHxTa7oQ/edit?usp=sharing), [website](https://akashverma.vercel.app/).
+- [Resume](https://docs.google.com/document/d/1iqOQ1Cc5LfY3E92EodiKU9qQHVNyoGzieibwHxTa7oQ/edit?usp=sharing), [website](https://akashverma.vercel.app/).
 
 I, Akash Verma, am pursuing a B.Tech in Computer Science from India. I aspire to be a vivid backend programmer. I also have various other interests such as physics, mathematics, and astronomy. I also enjoy reading science and biography books about inventors and physicists.
 
@@ -22,15 +22,15 @@ The **[Helioviewer](https://helioviewer.org/)** project is developing a suite of
 
 The current HelioviewerClient in sunpy does not offer full access to the Helioviewer API and is limited to these five endpoints:
 
-* **GET** /v2/getJP2Image/
+- **GET** /v2/getJP2Image/
 
-* **GET** /v2/takeScreenshot/
+- **GET** /v2/takeScreenshot/
 
-* **GET** /v2/getClosestImage/
+- **GET** /v2/getClosestImage/
 
-* **GET** /v2/getDataSources/
+- **GET** /v2/getDataSources/
 
-* **GET** /v2/getJP2Header/
+- **GET** /v2/getJP2Header/
 
 But the Helioviewer API has a huge number of endpoints that provide different functionality.
 
@@ -125,13 +125,13 @@ A more complex solution would be to making subclasses, putting them in an "endpo
 
 When we call a method, the following stuff happens:
 
-* Create a dictionary of parameters.
+- Create a dictionary of parameters.
 
-* Make an HTTP request, and get the response object.
+- Make an HTTP request, and get the response object.
 
-* Parse the response object and create a result.
+- Parse the response object and create a result.
 
-* Return the result.
+- Return the result.
 
 After the implementation of **request** and **response** parts, a finishing touch by the implementation of exceptions for the bad/illegal argument combinations, for example when a user **calls** a method **without arguments**, instead of popping an error like
 
@@ -163,6 +163,7 @@ TypeError: Invalid argument: 'SOURCE_ID' must be 'INTEGER' not 'STRING'
 ```
 
 #### The Package in use
+
 The usage of the client will be simple and straightforward, the user creates an instance of the endpoint, and then it will be used to make queries against the API using the same parameters one would use to make a web request.
 
 The usage of already implemented endpoint methods will not change in the new implementation, so the old user will stay familiar with the usage, although it may be decided while implementation.
@@ -182,9 +183,9 @@ self.request("getJP2Header", params)
 
 Writing tests for an API wrapper or a program that interacts with an external database is slightly more complicated. The challenges we going to face:
 
-* The changes in the data from API will make the test unpredictable.
+- The changes in the data from API will make the test unpredictable.
 
-* Latency due to connection will slow down the test.
+- Latency due to connection will slow down the test.
 
 **The Solution**
 
@@ -196,17 +197,17 @@ Setting the implementation of the API endpoint methods as the priority, I decide
 
 Here's a list of all the API endpoint classes that will be implemented, in this project:
 
-* **JPEG2000** [5 endpoints]
+- **JPEG2000** [5 endpoints]
 
-* **Movies** [5 endpoints]
+- **Movies** [5 endpoints]
 
-* **Screenshots** [2 endpoints]
+- **Screenshots** [2 endpoints]
 
-* **Official Clients** [4 endpoints]
+- **Official Clients** [4 endpoints]
 
-* **Youtube** [4 endpoints]
+- **Youtube** [4 endpoints]
 
-* **Web Site** [1 endpoint]
+- **Web Site** [1 endpoint]
 
 ### **2. The Fido Client**
 
@@ -216,15 +217,15 @@ Talking to **[Daniel Garcia Briseno](https://github.com/dgarciabriseno)**, I fou
 
 The scraper client uses the URL scraper to find files on the remote server. The three components that are needed to make the Scraper client are
 
-* Attribute **Base Url**: [https://api.helioviewer.org/jp2/](https://api.helioviewer.org/jp2/)
+- Attribute **Base Url**: [https://api.helioviewer.org/jp2/](https://api.helioviewer.org/jp2/)
 
-* Attribute **Pattern**: This is a template that is used to extract the metadata from URLs matched by **Base Url**.
+- Attribute **Pattern**: This is a template that is used to extract the metadata from URLs matched by **Base Url**.
 
 For example, **[https://api.helioviewer.org/jp2/AIA/335/2012/01/29/](https://api.helioviewer.org/jp2/AIA/335/2012/01/29/)** this URL can be used to make a request, breaking it down we have this template
 
 ![Screenshot from 2022-05-22 13-09-09](https://user-images.githubusercontent.com/53405133/169684263-21f06e76-47f2-43c6-b602-1400549602bf.png)
 
-* Define a method **register_value()** which registers **attributes** supported by the client. The attrs returned by this method are used to match the client search attrs.
+- Define a method **register_value()** which registers **attributes** supported by the client. The attrs returned by this method are used to match the client search attrs.
 
 ## Deliverables
 
@@ -234,35 +235,35 @@ Expected by Evaluation 1
 
 **Wrapper**
 
-* **Parent class** wrapping the HTTP methods, URL, and parameters and its unit tests.
+- **Parent class** wrapping the HTTP methods, URL, and parameters and its unit tests.
 
-* **Five** endpoint classes for the API group **JPEG2000** and their unit tests.
+- **Five** endpoint classes for the API group **JPEG2000** and their unit tests.
 
-* **Five** endpoint classes for the API group **Movies** and their unit tests.
+- **Five** endpoint classes for the API group **Movies** and their unit tests.
 
-* **Two** endpoint classes for the API group **Screenshots** and their unit tests.
+- **Two** endpoint classes for the API group **Screenshots** and their unit tests.
 
-* Documentation for all the Classes built so far. Add example requests and responses for the API endpoint class with their functionality.
+- Documentation for all the Classes built so far. Add example requests and responses for the API endpoint class with their functionality.
 
 #### Deliverable 2
 
 Expected by Evaluation 2, end of the coding period
 
-* **Four** endpoint classes for the API group **Official Clients** and their unit tests.
+- **Four** endpoint classes for the API group **Official Clients** and their unit tests.
 
-* **Four** endpoint classes for the API group **Youtube** and their unit tests.
+- **Four** endpoint classes for the API group **Youtube** and their unit tests.
 
-* **One** endpoint class for the API group **Web Site** and their unit tests.
+- **One** endpoint class for the API group **Web Site** and their unit tests.
 
-* Documentation for all the Classes built so far. Add example requests and responses for the API endpoint class with their functionality.
+- Documentation for all the Classes built so far. Add example requests and responses for the API endpoint class with their functionality.
 
 **Extending Fido Client**
 
-* Helioviewer Client and test cases.
+- Helioviewer Client and test cases.
 
-* Corresponding documentation.
+- Corresponding documentation.
 
-* Remove the current code from the SunPy.
+- Remove the current code from the SunPy.
 
 ## Timeline
 
@@ -274,27 +275,27 @@ Expected by Evaluation 2, end of the coding period
 
 **Week 1 [May 20 - May 26]**
 
-* Meet with mentors and request which part of the proposal needs the most work.
+- Meet with mentors and request which part of the proposal needs the most work.
 
-* Investigate and research the part of the project which requires the most work.
+- Investigate and research the part of the project which requires the most work.
 
-* Ask mentors and understand the structure of Wrapper.
+- Ask mentors and understand the structure of Wrapper.
 
 **Week 2 [May 27 - June 2]**
 
-* Study **mock requests** and get comfortable with testing.
+- Study **mock requests** and get comfortable with testing.
 
-* Finalize the architecture of the **wrapper** and present them to the mentors.
+- Finalize the architecture of the **wrapper** and present them to the mentors.
 
 **Week 3 [June 3 - June 12]**
 
-* Ask for implementation details on **Fido** Client, and research them.
+- Ask for implementation details on **Fido** Client, and research them.
 
-* Present a final architecture of Fido Client to the mentors and apply required changes to them.
+- Present a final architecture of Fido Client to the mentors and apply required changes to them.
 
-* Research and plan about missing details, show my **Kanban Board** for the summer to my mentors and ask for their advice.
+- Research and plan about missing details, show my **Kanban Board** for the summer to my mentors and ask for their advice.
 
-* Getting familiar with the new python package setup and ready to start the new adventure.
+- Getting familiar with the new python package setup and ready to start the new adventure.
 
 ---
 
@@ -304,27 +305,27 @@ Expected by Evaluation 2, end of the coding period
 
 **Week 4 and week 5 [June 13 - June 26]**
 
-* Implement the HTTP **parent class**.
+- Implement the HTTP **parent class**.
 
-* Subclass for **JPEG 2000** API group endpoints (4 endpoint classes).
+- Subclass for **JPEG 2000** API group endpoints (4 endpoint classes).
 
-* Write tests and documentation for the same.
+- Write tests and documentation for the same.
 
 **Week 6 and Week 7 [June 27 -July 10]**
 
-* Complete the **getStatus** endpoint subclass of the **JPEG 2000** API group.
+- Complete the **getStatus** endpoint subclass of the **JPEG 2000** API group.
 
-* Implement subclass for **Movies** API group endpoints (3 endpoint classes).
+- Implement subclass for **Movies** API group endpoints (3 endpoint classes).
 
-* Write tests and documentation for the same.
+- Write tests and documentation for the same.
 
 **Week 8 and Week 9 [July 11 - July 24]**
 
-* Implement the **downloadMovie,** **playMovie** endpoint subclass of the **Movies** API group.
+- Implement the **downloadMovie,** **playMovie** endpoint subclass of the **Movies** API group.
 
-* Implement the **takeScreenshot** and **downloadScreenshot** endpoint subclass of the **Screenshots** API group endpoints.
+- Implement the **takeScreenshot** and **downloadScreenshot** endpoint subclass of the **Screenshots** API group endpoints.
 
-* Write tests and documentation for the same.
+- Write tests and documentation for the same.
 
 ---
 
@@ -338,27 +339,27 @@ Expected by Evaluation 2, end of the coding period
 
 **Week 10 and Week 11 [July 26 - August 8]**
 
-* Implement the **getClosestImage**, **getDataSources, getTile, and shortenURL** endpoint subclass of the **Official Clients** API group.
+- Implement the **getClosestImage**, **getDataSources, getTile, and shortenURL** endpoint subclass of the **Official Clients** API group.
 
-* Write tests and documentation for the same.
+- Write tests and documentation for the same.
 
 **Week 12 and Week 13 [August 9 - August 22]**
 
-* Complete the **youtube** API group endpoint subclass with tests and documentation.
+- Complete the **youtube** API group endpoint subclass with tests and documentation.
 
 **Week 14 [August 23 - August 29]**
 
-* Implement the **getNewsFeed** API group endpoint subclass with tests and documentation.
+- Implement the **getNewsFeed** API group endpoint subclass with tests and documentation.
 
-* Implement the Helioviewer **genericClient** for the Fido client.
+- Implement the Helioviewer **genericClient** for the Fido client.
 
 **Week 15 [August 30 - September 4]**
 
-* Complete the Implementation of the Fido client.
+- Complete the Implementation of the Fido client.
 
-* Write testing for the Fido client.
+- Write testing for the Fido client.
 
-* Write documentation of the Fido client.
+- Write documentation of the Fido client.
 
 ---
 
@@ -382,27 +383,27 @@ I was fortunate to be mentored by **[Audrey Roy Greenfeld](https://github.com/au
 
 ## Open source experience
 
-* For an NGO called **[MHF](https://www.margaritahumanitarian.org/)**, I started a python project called **[helpmespeak](https://github.com/margaritahumanitarian/helpmespeak)** which later became the backend of the **Voice-helper** project mentioned above.
+- For an NGO called **[MHF](https://www.margaritahumanitarian.org/)**, I started a python project called **[helpmespeak](https://github.com/margaritahumanitarian/helpmespeak)** which later became the backend of the **Voice-helper** project mentioned above.
 
-* My other contributions to open source are at [Learning Equality/Kolibri](https://github.com/learningequality/kolibri/pulls?q=is%3Apr+is%3Aclosed+author%3Aakash5100), [MHF/FingerTips](https://github.com/margaritahumanitarian/FingerTips/pulls?q=is%3Apr+is%3Aclosed+author%3Aakash5100), and [Greenstand/tree tracker-web-map-client](https://github.com/Greenstand/treetracker-web-map-client/pulls?q=is%3Apr+is%3Aclosed+author%3Aakash5100).
+- My other contributions to open source are at [Learning Equality/Kolibri](https://github.com/learningequality/kolibri/pulls?q=is%3Apr+is%3Aclosed+author%3Aakash5100), [MHF/FingerTips](https://github.com/margaritahumanitarian/FingerTips/pulls?q=is%3Apr+is%3Aclosed+author%3Aakash5100), and [Greenstand/tree tracker-web-map-client](https://github.com/Greenstand/treetracker-web-map-client/pulls?q=is%3Apr+is%3Aclosed+author%3Aakash5100).
 
 ## What contributions have I made to Sunpy so far?
 
-* In PR [#5980](https://github.com/sunpy/sunpy/pull/5980) (coding) and [#6024](https://github.com/sunpy/sunpy/pull/6024) (updating docs), I wrote a test case for **timeseriesbase** so that you can pass in a numpy array.
+- In PR [#5980](https://github.com/sunpy/sunpy/pull/5980) (coding) and [#6024](https://github.com/sunpy/sunpy/pull/6024) (updating docs), I wrote a test case for **timeseriesbase** so that you can pass in a numpy array.
 
-* PR [#5961](https://github.com/sunpy/sunpy/pull/5961), Adds an example to show "how to reproject a map to a map projection with a custom origin".
+- PR [#5961](https://github.com/sunpy/sunpy/pull/5961), Adds an example to show "how to reproject a map to a map projection with a custom origin".
 
 My plans after submitting the proposal **[April 19 - May 19]**
 
-* Keep in touch with the mentors, I decided to work on these issues
+- Keep in touch with the mentors, I decided to work on these issues
 
-* [Test for memory mapping](https://github.com/sunpy/sunpy/issues/1774). (sunpy/sunpy)
+- [Test for memory mapping](https://github.com/sunpy/sunpy/issues/1774). (sunpy/sunpy)
 
-* [Upstream longitude equality helper to astropy](https://github.com/sunpy/sunpy/issues/3821). (sunpy/sunpy)
+- [Upstream longitude equality helper to astropy](https://github.com/sunpy/sunpy/issues/3821). (sunpy/sunpy)
 
-* [Content overlaps side nav bar as screen width decreases](https://github.com/sunpy/sunpy-sphinx-theme/issues/136). (sunpy/sunpy-sphinx-theme)
+- [Content overlaps side nav bar as screen width decreases](https://github.com/sunpy/sunpy-sphinx-theme/issues/136). (sunpy/sunpy-sphinx-theme)
 
-* Along with solving the above-mentioned issues, I will continue to study unittest and pytest, research the mock request, and learn more about **decorators** in Python.
+- Along with solving the above-mentioned issues, I will continue to study unittest and pytest, research the mock request, and learn more about **decorators** in Python.
 
 ## Why This Project?
 

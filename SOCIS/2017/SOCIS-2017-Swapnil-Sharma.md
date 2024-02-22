@@ -8,7 +8,7 @@
 
 **Github:** [swapsha96](https://www.github.com/swapsha96)
 
-**Time Zone:**  IST (UTC+5:30)
+**Time Zone:** IST (UTC+5:30)
 
 ## Education
 
@@ -46,10 +46,10 @@ X-ray VIsibility Synthesis ImagiNg or Xray-VISION
 
 X-ray synthesis imaging is dependent upon deconvolution algorithms to counteract the sparse sampling in Fourier space. Synthesis imaging is often associated with large radio interferometric arrays but has also been used in X-rays. Specifically in the solar context in the past with Yohkoh/HXT, currently with RHESSI and in the future with Solar Orbiter/STIX. Numerous algorithms with different methodologies have been developed to solve this problem. The objective of this project is to create an affiliated package which will provide high-level access to generalised algorithms such as but not limited to:
 
-* CLEAN
-* Multiscale CLEAN
-* MEM
-* PIXON 1, 2.
+- CLEAN
+- Multiscale CLEAN
+- MEM
+- PIXON 1, 2.
 
 This could be accomplished by creating pure python implementations (preferred), creating wrappers around existing implementations or a combination of both. This would facilitate the comparison of the existing methods as well as any new methods, it would also allow for ensemble reconstructions in the future.
 
@@ -67,13 +67,13 @@ Currently, I have enrolled in course "IC 260 - Signals and Systems" (3 credits) 
 
 ## Benefits to the community
 
-* This will enable _anyone_ to analyse solar and heliospheric data with minimum knowledge in programming.
-* It helps to solve problems in synthesis imaging by providing algorithms like CLEAN in Python which is emerging as popular and powerful language.
-* I can be found helpful for future missions like STIX (Solar Orbiter) which enables them to achieve mail science goals by providing free software with well documented reconstruction algorithms in Python.
+- This will enable _anyone_ to analyse solar and heliospheric data with minimum knowledge in programming.
+- It helps to solve problems in synthesis imaging by providing algorithms like CLEAN in Python which is emerging as popular and powerful language.
+- I can be found helpful for future missions like STIX (Solar Orbiter) which enables them to achieve mail science goals by providing free software with well documented reconstruction algorithms in Python.
 
 ![STIX Instrument](http://stix.i4ds.ch/uploads/RTEmagicC_stix_mechanical_drawing.gif.gif)
 
-* This is an outstanding contributing for SunPy community by developing open source package extending features available.
+- This is an outstanding contributing for SunPy community by developing open source package extending features available.
 
 ## Deliverables
 
@@ -90,43 +90,43 @@ The final submission will also include complete documentation of image reconstru
 
 ### Week 1-2
 
-* Focus on theoretical aspect of the project and algorithms used.
-* Familiarize myself with `SunPy.Map` through [documentation](http://docs.sunpy.org/en/stable/code_ref/map.html).
-* Update timeline and execution plan with the help feedback from the mentor.
-* To study testing, documentation (Docstring Convention) and coding standards that SunPy follows.
+- Focus on theoretical aspect of the project and algorithms used.
+- Familiarize myself with `SunPy.Map` through [documentation](http://docs.sunpy.org/en/stable/code_ref/map.html).
+- Update timeline and execution plan with the help feedback from the mentor.
+- To study testing, documentation (Docstring Convention) and coding standards that SunPy follows.
 
 ## Week 3-4
 
-* Outline the implementation of various functions needed.
-* Begin implementing CLEAN in Python.
-* Begin to create suitable representation for generalised visibilities.
+- Outline the implementation of various functions needed.
+- Begin implementing CLEAN in Python.
+- Begin to create suitable representation for generalised visibilities.
 
 ## Week 5-6
 
-* Continue coding.
-* Begin writing relevant documentation and unit tests.
-* Start familiarizing with SunPy with the help of documentation.
-* Get continuous reviews and feedback from the mentor.
+- Continue coding.
+- Begin writing relevant documentation and unit tests.
+- Start familiarizing with SunPy with the help of documentation.
+- Get continuous reviews and feedback from the mentor.
 
 ## Week 7-8
 
-* Midterm review.
-* Continue coding.
-* Start working with `sunpy.map.Map` object and outline the integration.
-* Begin cleanup and continue debugging.
+- Midterm review.
+- Continue coding.
+- Start working with `sunpy.map.Map` object and outline the integration.
+- Begin cleanup and continue debugging.
 
 ## Week 9-10
 
-* Continue integration with `sunpy.map.Map` object.
-* Work on implementation of other advanced algorithms.
-* Finalize the features and code developed.
-* Document and test new features added.
+- Continue integration with `sunpy.map.Map` object.
+- Work on implementation of other advanced algorithms.
+- Finalize the features and code developed.
+- Document and test new features added.
 
 ## Week 11-12
 
-* Clean up and optimize code.
-* Finish documentation, testing and debugging.
-* Write examples to facilitate understanding of implementation.
+- Clean up and optimize code.
+- Finish documentation, testing and debugging.
+- Write examples to facilitate understanding of implementation.
 
 ## Beyond the project
 
@@ -138,18 +138,18 @@ At all stages, I keep maintaining documentation and tests for every feature adde
 
 **Preferred working hours: (Indian Standard Time)**
 
-  5PM to 3AM : Before June 10
+5PM to 3AM : Before June 10
 
-  10AM to 11PM : June 10 - August 10
+10AM to 11PM : June 10 - August 10
 
-  5PM to 3AM : After August 10
+5PM to 3AM : After August 10
 
 **Other commitments:**
 
-  Before June 02 : College will take 15 hours per week
+Before June 02 : College will take 15 hours per week
 
-  June 02 - June 09 : Final semester examination
+June 02 - June 09 : Final semester examination
 
-  June 10 - August 10 : Summer break and no other commitments
+June 10 - August 10 : Summer break and no other commitments
 
-  After August 10 : College will take 15 hours per week
+After August 10 : College will take 15 hours per week

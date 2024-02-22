@@ -6,105 +6,105 @@
 
 ## **Student Information**
 
-* **Name:** Yudhik Agrawal
+- **Name:** Yudhik Agrawal
 
-* **Time Zone:** +05:30 GMT
+- **Time Zone:** +05:30 GMT
 
-* **IRC Handle:** yudhik
+- **IRC Handle:** yudhik
 
-* **Github ID:** [yudhik11](https://github.com/yudhik11)
+- **Github ID:** [yudhik11](https://github.com/yudhik11)
 
-* **Instant Messaging:** Google Hangout: [yudhik100@gmail.com](mailto:yudhik100@gmail.com)
+- **Instant Messaging:** Google Hangout: [yudhik100@gmail.com](mailto:yudhik100@gmail.com)
 
 ## **University Information**
 
-* **University:** [International Institute of Information Technology, Hyderabad](https://www.iiit.ac.in)
+- **University:** [International Institute of Information Technology, Hyderabad](https://www.iiit.ac.in)
 
-* **Major:** Computer Science and Engineering
+- **Major:** Computer Science and Engineering
 
-* **Current Year:** Second Year (4th semester ongoing)
+- **Current Year:** Second Year (4th semester ongoing)
 
-* **Expected Graduation Date:** 2021
+- **Expected Graduation Date:** 2021
 
-* **Programme:** Bachelor of Technology (B.Tech) and Master of Science in Computer Science and Engineering by Research (Dual degree)
+- **Programme:** Bachelor of Technology (B.Tech) and Master of Science in Computer Science and Engineering by Research (Dual degree)
 
 ## **Work and Open Source Experience**
 
-* Hackathons -- [megathon](https://github.com/Kanav-7/Megathon-17) (inter-college) and [amazon alexa hackathon](https://developer.amazon.com/alexa/console/ask/build/custom/amzn1.ask.skill.6da8f5a1-439d-4b04-bdc7-1833ab7312c3/development/en_US/dashboard)(going at present)
+- Hackathons -- [megathon](https://github.com/Kanav-7/Megathon-17) (inter-college) and [amazon alexa hackathon](https://developer.amazon.com/alexa/console/ask/build/custom/amzn1.ask.skill.6da8f5a1-439d-4b04-bdc7-1833ab7312c3/development/en_US/dashboard)(going at present)
 
-* Currently a core member of IIIT-Coding Club
+- Currently a core member of IIIT-Coding Club
 
-* Made a [2D game](https://github.com/yudhik11/OpenGL-PacmanKiller) and [3D game](https://github.com/yudhik11/OpenGL-LOZ) in OpenGL
+- Made a [2D game](https://github.com/yudhik11/OpenGL-PacmanKiller) and [3D game](https://github.com/yudhik11/OpenGL-LOZ) in OpenGL
 
-* Made an AI [tic-tac-toe bot](https://github.com/yudhik11/tic-tac-toe)
+- Made an AI [tic-tac-toe bot](https://github.com/yudhik11/tic-tac-toe)
 
-* Contributed in [scilab](https://www.scilab.org/en)
+- Contributed in [scilab](https://www.scilab.org/en)
 
-* [Js13k game](https://github.com/yudhik11/js13kgame) (JavaScript coding competition)
+- [Js13k game](https://github.com/yudhik11/js13kgame) (JavaScript coding competition)
 
-* **Operating System:** I use Ubuntu and Windows. Apart from the above projects, I am also proficient in C/C++ and I also love to participate in competitive programming.
+- **Operating System:** I use Ubuntu and Windows. Apart from the above projects, I am also proficient in C/C++ and I also love to participate in competitive programming.
 
 ## **PR links**
 
-* Sunpy:
+- Sunpy:
 
-  * Region of Interest Object
+  - Region of Interest Object
 
-    * (WIP) [https://github.com/sunpy/sunpy/issues/164](https://github.com/sunpy/sunpy/issues/164)
+    - (WIP) [https://github.com/sunpy/sunpy/issues/164](https://github.com/sunpy/sunpy/issues/164)
 
-  * Functionality of concatenation of two Unified Responses from fido.fetch
+  - Functionality of concatenation of two Unified Responses from fido.fetch
 
-    * (Open) [Overrode `+` operator for UnifiedResponse object](https://github.com/sunpy/sunpy/pull/2466)
+    - (Open) [Overrode `+` operator for UnifiedResponse object](https://github.com/sunpy/sunpy/pull/2466)
 
-  * The simple extension to Map Stonyhurst grid plotting.
+  - The simple extension to Map Stonyhurst grid plotting.
 
-    * (Merged) [Fixed Padding values in some of the documentation pages](https://github.com/sunpy/sunpy/pull/2497)
+    - (Merged) [Fixed Padding values in some of the documentation pages](https://github.com/sunpy/sunpy/pull/2497)
 
-  * importing lightcurve and net under Python 2 ends the world
+  - importing lightcurve and net under Python 2 ends the world
 
-    * (WIP) [https://github.com/sunpy/sunpy/issues/2122](https://github.com/sunpy/sunpy/issues/2122)
+    - (WIP) [https://github.com/sunpy/sunpy/issues/2122](https://github.com/sunpy/sunpy/issues/2122)
 
-  * Solved instant disappearing of timeseries plot
+  - Solved instant disappearing of timeseries plot
 
-    * (Contributed in) [https://github.com/sunpy/sunpy/pull/2467](https://github.com/sunpy/sunpy/pull/2467)
+    - (Contributed in) [https://github.com/sunpy/sunpy/pull/2467](https://github.com/sunpy/sunpy/pull/2467)
 
-* Scilab:
+- Scilab:
 
-  * Arguments passed to the function in wrong order
+  - Arguments passed to the function in wrong order
 
-    * (Merged) [Arguments in wrong order](https://codereview.scilab.org/#/c/19689/)
+    - (Merged) [Arguments in wrong order](https://codereview.scilab.org/#/c/19689/)
 
-  * Typecasting wrong data type
+  - Typecasting wrong data type
 
-    * (Merged) [Sizeof not portable](https://codereview.scilab.org/#/c/19660/)
+    - (Merged) [Sizeof not portable](https://codereview.scilab.org/#/c/19660/)
 
-  * Data Race condition
+  - Data Race condition
 
-    * (WIP) [Data Race condition](https://codereview.scilab.org/#/c/19691/)
+    - (WIP) [Data Race condition](https://codereview.scilab.org/#/c/19691/)
 
-  * Storing a long number in int
+  - Storing a long number in int
 
-    * (WIP) [Bad bit shift operation](https://codereview.scilab.org/#/c/19690/)
+    - (WIP) [Bad bit shift operation](https://codereview.scilab.org/#/c/19690/)
 
-  * Division or modulo by zero
+  - Division or modulo by zero
 
-    * (WIP) [Division or modulo by zero](https://codereview.scilab.org/#/c/19693/)
+    - (WIP) [Division or modulo by zero](https://codereview.scilab.org/#/c/19693/)
 
-  * Pointer value was not freed before returning
+  - Pointer value was not freed before returning
 
-    * (WIP) [Resource Leak](https://codereview.scilab.org/#/c/19662/)
+    - (WIP) [Resource Leak](https://codereview.scilab.org/#/c/19662/)
 
-  * Null value being accessed
+  - Null value being accessed
 
-    * (WIP) [Explicit null dereferenced](https://codereview.scilab.org/#/c/19686/)
+    - (WIP) [Explicit null dereferenced](https://codereview.scilab.org/#/c/19686/)
 
-  * Useless call being made/ Dead code
+  - Useless call being made/ Dead code
 
-    * (WIP) [Useless call](https://codereview.scilab.org/#/c/19658/)
+    - (WIP) [Useless call](https://codereview.scilab.org/#/c/19658/)
 
 ## **Project Proposal Information**
 
-**Project**: ***Region of Interest***
+**Project**: **_Region of Interest_**
 
 **Mentors :** [dpshelio](https://github.com/dpshelio) ,[wafels](https://github.com/wafels)
 
@@ -120,24 +120,24 @@ We will start it by using ROI on images and then extend it to use timeseries as 
 
 ### **Project Goals :**
 
-* Design the object to accommodate basic geometric shapes ( square, rectangle, circle, polygon, ..etc) as ROI.
-* Interaction with other data types (overplot on maps, time ranges on timeseries,...).
-* Overlaying Multiple ROI.
-* Extract information from the interaction (overlay a sunspot detection on a corona image and extract the information related to ROI .e.g total area of that region or the date at which it was observed).
-* Handling invalid user inputs.
+- Design the object to accommodate basic geometric shapes ( square, rectangle, circle, polygon, ..etc) as ROI.
+- Interaction with other data types (overplot on maps, time ranges on timeseries,...).
+- Overlaying Multiple ROI.
+- Extract information from the interaction (overlay a sunspot detection on a corona image and extract the information related to ROI .e.g total area of that region or the date at which it was observed).
+- Handling invalid user inputs.
   ​
 
 ### **Deliverables:**
 
-* Making a fully functional ROI object which will be capable of interacting with multiple data types of the sunpy and return a spatial area or temporal range for the queries.
+- Making a fully functional ROI object which will be capable of interacting with multiple data types of the sunpy and return a spatial area or temporal range for the queries.
 
-* ROI module will be capable of returning particular area in the Sun at a particular moment in time, with the extent of area, contour, when it was observed etc.
+- ROI module will be capable of returning particular area in the Sun at a particular moment in time, with the extent of area, contour, when it was observed etc.
 
-* ROI will also be capable of returning list of events for a specified time range for a HEK query and for HELIO (hfc is not accessible from sunpy in an easy way so it depends on how the module is modified during these months, so the feature will be implemented as guided by the mentors).
+- ROI will also be capable of returning list of events for a specified time range for a HEK query and for HELIO (hfc is not accessible from sunpy in an easy way so it depends on how the module is modified during these months, so the feature will be implemented as guided by the mentors).
 
-* User will be able to overlay multiple ROI at the same time eg: `aia.show(overlay = [roi1, roi2, ...]`.
+- User will be able to overlay multiple ROI at the same time eg: `aia.show(overlay = [roi1, roi2, ...]`.
 
-* Make future addition of similar objects easier to integrate.
+- Make future addition of similar objects easier to integrate.
 
 **Detailed Description:**
 
@@ -174,14 +174,14 @@ Class roi(object):
 
 **Parameters:**
 
-* **Object** – type of object.
-* **timeseries** – will contain sample data and source.
-* **Response** - (ndarray) - array of responses.
-* **Methods** - args that will define ROI attributes and properties.
+- **Object** – type of object.
+- **timeseries** – will contain sample data and source.
+- **Response** - (ndarray) - array of responses.
+- **Methods** - args that will define ROI attributes and properties.
 
 **Returns:**
 
-* **Returns**  – A final ROI response which can be overlaid on an image.
+- **Returns** – A final ROI response which can be overlaid on an image.
 
 **Actual Image of AIA_171**
 
@@ -358,8 +358,8 @@ As mentioned in the issue: [2498](https://github.com/sunpy/sunpy/issues/2498)
 
 **Proposed solution:**
 
-* Returning each wrong argument can be cumbersome so an error message can be returned describing the method and args which are expected and the specific order.
-* Rest of the handling can be done in accordance with the proposed solution that we come up along with the mentors.
+- Returning each wrong argument can be cumbersome so an error message can be returned describing the method and args which are expected and the specific order.
+- Rest of the handling can be done in accordance with the proposed solution that we come up along with the mentors.
 
 <u>Hence the following are the **main tasks** of the project</u> :
 
@@ -461,6 +461,7 @@ region.date() # tells me when that was observed
 <td><ul><li><b>Overplotting ROI</b> on the map. </li><li>Accepting <b>multiple overlays</b> which will be plotted layerwise. Eg.
 
 `aia.show(overlays = rois) rois = [ roi1, roi2, ....]`
+
 </li></ul></td>
 
 </tr>
@@ -546,10 +547,10 @@ I have been contributing to SunPy from the beginning of the February. I will dis
 
 I spent a lot of time going through SunPy documentations and also through several references provided to me other than that. I also worked on some pseudo codes and got to know about its functionalities and figured out the way to design a solution.
 
-* I will push to my pull requests regularly to keep my mentors updated on my work.
-* I will be updating the documentation parallelly with functionalities and methods I implement.
-* I will update my blogs regularly.
-* I will be available all the time for reviews and answer questions regarding my implementation.
+- I will push to my pull requests regularly to keep my mentors updated on my work.
+- I will be updating the documentation parallelly with functionalities and methods I implement.
+- I will update my blogs regularly.
+- I will be available all the time for reviews and answer questions regarding my implementation.
 
 ## **GSoC**
 

@@ -33,6 +33,7 @@
 - **Discussion of SEP-0003**, regarding the **Lightcurve Factory** postponed until a future meeting.
 
 - The issue of **proxy voting** is raised. Currently no procedure for this within SunPy.
+
   - As SunPy becomes more international, this will become a more important issue, as Board members will inevitably be absent.
   - One possibility would be to arrange offline votes. The system would involve specifying a specific time window (e.g. 1 day) for Board members to cast their vote (e.g. by email, doodle poll).
 

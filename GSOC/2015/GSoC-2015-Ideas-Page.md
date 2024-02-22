@@ -1,12 +1,12 @@
 ### Improvements to the SunPy Database
 
-*Suggested Mentor(s):* [Stuart Mumford](http://github.com/Cadair), [Steven Christe](http://github.com/ehsteve)
+_Suggested Mentor(s):_ [Stuart Mumford](http://github.com/Cadair), [Steven Christe](http://github.com/ehsteve)
 
-*Difficulty:* Beginner
+_Difficulty:_ Beginner
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python, some database knowledge would be helpful, but not required.
+_Programming skills:_ Python, some database knowledge would be helpful, but not required.
 
 #### Description
 
@@ -24,13 +24,13 @@ There are various other maintenance tasks which need undertaking (<https://githu
 
 ### Integrating ChiantiPy and SunPy
 
-*Suggested Mentor(s):* [Dan Ryan](https://github.com/DanRyanIrish), [Ken Dere](http://sourceforge.net/u/kdere/profile/)
+_Suggested Mentor(s):_ [Dan Ryan](https://github.com/DanRyanIrish), [Ken Dere](http://sourceforge.net/u/kdere/profile/)
 
-*Difficulty:* Beginner
+_Difficulty:_ Beginner
 
-*Astronomy knowledge needed:* Some knowledge of spectra.
+_Astronomy knowledge needed:_ Some knowledge of spectra.
 
-*Programming skills:* Python.
+_Programming skills:_ Python.
 
 #### Description
 
@@ -45,17 +45,17 @@ Other potential application of ChiantiPy in SunPy include:
 1. Calculation of AIA temperature response functions from ChiantiPy
    contribution functions.
 
-**Expected Outcomes**: This project would facilitate SunPy becoming independent from Solar SoftWare (SSW) in producing and maintaining files required by the sunpy.instr.goes module for determining the thermodynamic properties of the emitting plasma observed by GOES.  It would also allow SunPy users to calculate spectra and exclusively through Python without relying on SSW.
+**Expected Outcomes**: This project would facilitate SunPy becoming independent from Solar SoftWare (SSW) in producing and maintaining files required by the sunpy.instr.goes module for determining the thermodynamic properties of the emitting plasma observed by GOES. It would also allow SunPy users to calculate spectra and exclusively through Python without relying on SSW.
 
 ### Support for analysis of Solar Energetic Particles
 
-*Suggested Mentor(s):* [David Pérez-Suárez](http://github.com/dpshelio), Timo Laitinen (University of Central Lancashire)
+_Suggested Mentor(s):_ [David Pérez-Suárez](http://github.com/dpshelio), Timo Laitinen (University of Central Lancashire)
 
-*Difficulty:* Beginner
+_Difficulty:_ Beginner
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python.
+_Programming skills:_ Python.
 
 #### Description
 
@@ -82,13 +82,13 @@ lightcurve object and allow to perform the basic operations used when the data i
 These basic operations include:
 
 - Visualisation as time series, including changing the time or energy resolution.
-The SEP observations often suffer from low count-rates, and averaging over
-energy or time is needed.
+  The SEP observations often suffer from low count-rates, and averaging over
+  energy or time is needed.
 - Visualisation as energy spectrum. Combination of energies and integration over
-time is important also in this case.
+  time is important also in this case.
 - Visualisation of intensity ratios of different particle species.
-These ratios and their energy- and time-dependence is important for understanding
-the mechanisms behind the SEP acceleration for different SEP events.
+  These ratios and their energy- and time-dependence is important for understanding
+  the mechanisms behind the SEP acceleration for different SEP events.
 
 Ability of comparing the SEP observations with other light-curve type data,
 such as X-ray and in-situ observations (magnetic field and solar wind propecties
@@ -98,13 +98,13 @@ Read more about the data format, archive and visualisation examples in [[the pro
 
 ### Lightcurve Refactor
 
-*Suggested Mentor(s):* [Stuart Mumford](http://github.com/Cadair), [Dan Ryan](https://github.com/DanRyanIrish), [Andrew Inglis](https://github.com/aringlis), [Jack Ireland](https://github.com/wafels)
+_Suggested Mentor(s):_ [Stuart Mumford](http://github.com/Cadair), [Dan Ryan](https://github.com/DanRyanIrish), [Andrew Inglis](https://github.com/aringlis), [Jack Ireland](https://github.com/wafels)
 
-*Difficulty:* Intermediate
+_Difficulty:_ Intermediate
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python
+_Programming skills:_ Python
 
 #### Description
 
@@ -136,13 +136,13 @@ Someone under taking this project will complete the following tasks:
 
 ### IRIS, 4D Cubes and GUI
 
-*Suggested Mentors:* [Steven Christe](http://github.com/ehsteve) (NASA GSFC, SunPy), [Nabil Freij](https://github.com/nabobalis) (Sheffield University)
+_Suggested Mentors:_ [Steven Christe](http://github.com/ehsteve) (NASA GSFC, SunPy), [Nabil Freij](https://github.com/nabobalis) (Sheffield University)
 
-*Difficulty:* Intermediate to Expert
+_Difficulty:_ Intermediate to Expert
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python and basic knowledge of GUI design.
+_Programming skills:_ Python and basic knowledge of GUI design.
 
 #### Description
 
@@ -184,54 +184,54 @@ Sunpy Feature:
 
 ### GUI Spectral Explorer
 
-*Suggested Mentor(s):* [Ken Dere](http://sourceforge.net/u/kdere/profile/)
+_Suggested Mentor(s):_ [Ken Dere](http://sourceforge.net/u/kdere/profile/)
 
-*Difficulty:* Intermediate
+_Difficulty:_ Intermediate
 
-*Astronomy knowledge needed:* A basic understand of astrophysical spectroscopy
+_Astronomy knowledge needed:_ A basic understand of astrophysical spectroscopy
 
-*Programming skills:* Python
+_Programming skills:_ Python
 
 #### Description
 
 The goal of this project is to provide a graphical user interface to
 enable a user to explore observed spectra and compare it with
-theoretical spectra.  The basis for the theoretical spectra is the
+theoretical spectra. The basis for the theoretical spectra is the
 CHIANTI atomic database for astrophysical spectroscopy that was
-first released in 1997.  Programmatic access to the database, which
+first released in 1997. Programmatic access to the database, which
 is freely available, is provided by the ChiantiPy package -- a pure
-python package.  It is highly object oriented with each ion, such as
-Fe XVII, being the basic object.  Higher level objects are often
+python package. It is highly object oriented with each ion, such as
+Fe XVII, being the basic object. Higher level objects are often
 assembled from a collection of ions, such as when calculating a
-spectrum.  ChiantiPy uses the CHIANTI database to calculate line and
+spectrum. ChiantiPy uses the CHIANTI database to calculate line and
 continuum intensities as a function of temperature, electron
 density. This can be done for a set of elemental abundances in
-CHIANTI or for a user provided set of elemental abundances.  At
+CHIANTI or for a user provided set of elemental abundances. At
 present, if a user wants to compare CHIANTI theoretical spectra it
-must be done on a case-by-case basis.  A GUI explorer, written in
+must be done on a case-by-case basis. A GUI explorer, written in
 Python and preferably PyQt or Wx based, will provide an integrated
 tool to import observed spectra and plot them alongside theoretical
-spectra.  It will further allow the user to understand what spectra
+spectra. It will further allow the user to understand what spectra
 lines contribute to various spectral line profile, how the predicted
 spectra vary as a function of temperature and density.
 
 It will be necessary to develop techniques to import observed
-spectra from a variety sources.  Typical sources are in FITS files,
-HDF5 files, or csv files.  It will also be important to allow users
+spectra from a variety sources. Typical sources are in FITS files,
+HDF5 files, or csv files. It will also be important to allow users
 import their data through modules of their own.
 
 ## GUI to use LCT tools
 
-*Suggested Mentor(s):* [Jose Iván Campos Rozo](https://github.com/Hypnus1803) (National Astronomical Observatory, National University of Colombia), Santiago Vargas Domínguez (National Astronomical Observatory, National University of Colombia), [David Pérez Suárez](https://github.com/dpshelio).
+_Suggested Mentor(s):_ [Jose Iván Campos Rozo](https://github.com/Hypnus1803) (National Astronomical Observatory, National University of Colombia), Santiago Vargas Domínguez (National Astronomical Observatory, National University of Colombia), [David Pérez Suárez](https://github.com/dpshelio).
 
-*Difficulty:* Intermediate
+_Difficulty:_ Intermediate
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python, basic knowledge of qt4, pyqt4, qt designer
+_Programming skills:_ Python, basic knowledge of qt4, pyqt4, qt designer
 
 ### Description
 
-The Local Correlation Tracking (LCT, November & Simon, 1988) technique is a robust method used to study the dynamics of structures in a time series of images. By tracking pixel displacements, using a correlation window, LCT can determine proper motions and generate flow maps of horizontal velocities. This procedure is used to study the dynamics of plasma in the solar photosphere at different spatial scales, e.g the analysis of granular and supergranular convective cells, meridional flows, etc. A widget implemented in Python was developed. It generates a user-friendly graphical user interface (GUI) to control various parameters for the process of calculating flow maps of proper motions for a series of filtergrams (data cube). Our purpose is to implement this tool in Sunpy using its structure and to improve it with some more options, i.e. masks, statistics, histograms, contours and multi-plots. Although an initial version is already developed, our proposal is to focus on the efficient integration of the code in the  SunPy libraries. The code (without widget files yet) is <https://github.com/Hypnus1803/flow_maps>
+The Local Correlation Tracking (LCT, November & Simon, 1988) technique is a robust method used to study the dynamics of structures in a time series of images. By tracking pixel displacements, using a correlation window, LCT can determine proper motions and generate flow maps of horizontal velocities. This procedure is used to study the dynamics of plasma in the solar photosphere at different spatial scales, e.g the analysis of granular and supergranular convective cells, meridional flows, etc. A widget implemented in Python was developed. It generates a user-friendly graphical user interface (GUI) to control various parameters for the process of calculating flow maps of proper motions for a series of filtergrams (data cube). Our purpose is to implement this tool in Sunpy using its structure and to improve it with some more options, i.e. masks, statistics, histograms, contours and multi-plots. Although an initial version is already developed, our proposal is to focus on the efficient integration of the code in the SunPy libraries. The code (without widget files yet) is <https://github.com/Hypnus1803/flow_maps>
 
-*Expected Outcomes:* To integrate efficiently the code in SunPy libraries.
+_Expected Outcomes:_ To integrate efficiently the code in SunPy libraries.

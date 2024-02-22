@@ -68,7 +68,7 @@ I have always been interested in visualising data, seeing information instead of
 
 - What have other people done on this idea?
 
- A demo code has been written in [PR #4591](https://github.com/sunpy/sunpy/pull/4591), which is essentially the base structure of how the package is going to be like. What the code does is take a `sunny.map.Map` object and converts its coordinates (in whatever frame) to cartesian system, and then makes a `pyvista` mesh, which can then be easily plotted.
+A demo code has been written in [PR #4591](https://github.com/sunpy/sunpy/pull/4591), which is essentially the base structure of how the package is going to be like. What the code does is take a `sunny.map.Map` object and converts its coordinates (in whatever frame) to cartesian system, and then makes a `pyvista` mesh, which can then be easily plotted.
 
 ### **Synopsis**
 
@@ -119,23 +119,23 @@ I will spend this time to get to know the community and interact with the mentor
 
 - **Phase 1 (June 7, 2021 - July 16, 2021)**
 
-  - *June 7, 2021 - June 14, 2021*
+  - _June 7, 2021 - June 14, 2021_
 
-    Write the code for transforming coordinate system to cartesian form. I will be start with the `Map`  object first. I will be using the structure from PR #4591.
+    Write the code for transforming coordinate system to cartesian form. I will be start with the `Map` object first. I will be using the structure from PR #4591.
 
-  - *June 15, 2021 - June 18, 2021*
+  - _June 15, 2021 - June 18, 2021_
 
     I will be trying different python libraries for 3D plotting. I will however, start with PyVista.
 
-  - *June 19, 2021 - June 29, 2021*
+  - _June 19, 2021 - June 29, 2021_
 
     I will write the tests and documentation (in the above mentioned format) for the API.
 
-  - *June 29, 2021 - July 7, 2021*
+  - _June 29, 2021 - July 7, 2021_
 
     My sister is getting married, so I won't be available during this time period. (I understand the time period is long, but brown weddings aren't a one day event lol!)
 
-  - *July 8, 2021 - July 12, 2021*
+  - _July 8, 2021 - July 12, 2021_
 
     I will be testing the API, and make sure that it works perfectly with the `Map` datasets. I will also be writing tests and documentation if left any.
 
@@ -147,28 +147,30 @@ I will spend this time to get to know the community and interact with the mentor
 
 - **Phase 2 (July 17, 2021 - August 23, 2021)**
 
-  - *July 17, 2021 - July 31, 2021*
+  - _July 17, 2021 - July 31, 2021_
 
     I will be working on to develop the code to support more datasets, starting with magnetic lines, and AstroPy coordinates. Moreover, the functionality to plot multiple objects.
 
-  - *August 1, 2021 - August 5, 2021*
+  - _August 1, 2021 - August 5, 2021_
 
     I plan to prepare the API for the first pre-release by writing any more tests (if left any) and documentation (you can never have too much documentation!), also I would be experimenting with the API for finding bugs.
 
-  - *August 5, 2021 - August 16, 2021*
+  - _August 5, 2021 - August 16, 2021_
 
-    I plan to keep this period for slack, in case some problem comes up and  also for adding final touches to the API.
+    I plan to keep this period for slack, in case some problem comes up and also for adding final touches to the API.
 
 ---
 
 **Final Evaluation (August 16, 2021 - August 23, 2021)**
 
 ---
+
 <br>
 
 ### **Availability**
 
 ---
+
 As stated above, there are 2 occasions when I might not be available, on my exams, and on my sister's wedding, but other than that I am available full time.
 I won't be doing any Summer Internship neither going for any trip, so can commit easily around ~18 hours per week, but if more needed I am more than happy to do that.
 After my exams on June 9, 2021, my academic semester would be officially over and won't start until September.

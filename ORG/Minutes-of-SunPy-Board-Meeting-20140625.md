@@ -21,9 +21,11 @@
 - **Steven** initiated a **discussion** of the nature of SunPy. Whether we should consider it as it's own 'environment', or whether it is more of a package that exists within the wider Python 'environment'. This was linked to the issue of whether, within SunPy, it is philosophically acceptable to deviate from what is considered 'Pythonic' in order to provide a different 'environment' for users. Different points of view were raised, without a clear consensus.
 
 - A related **discussion** was raised regarding becoming compatible with Python 3.x. Currently dropping SunPy support for Python 2.6 is imminent. It was agreed that SunPy Developers need to become more familiar with Python 3.x for future development. **Decision made** to write an SEP for the transition between 2.x to 3.x
+
   - A timeline for transitioning to Python 3 is also present in the SunPy roadmap, and may need updating.
 
 - **Discussion** of the role of affiliated packages and what constitutes one. This discussion was motivated by a proposed TEBBS package (Daniel Ryan) and a DEM calculation package (Drew Leonard).
+
   - It was generally agreed that the main SunPy repository should contain data calibration routines, such as AIA_PREP etc, and instrument response information.
   - It is less clear clear whether packages that are not calibration based, such as science tools like TEBBS or DEM calculation packages, should be contained within the SunPy package or should be affiliated.
   - Some **advantages** of including such packages in the main repository that were mentioned:
@@ -31,6 +33,7 @@
     - Helps the community to agree on standard utilities instead of re-inventing them
     - Allows the SunPy team to more easily assist in the package development
   - some **disadvantages** of including such packages in the main repository that were mentioned:
+
     - may obscure credit from the original author of the package
     - if the original developer departs or moves on, then the SunPy team must maintain the code
     - may give the impression that there is one standard procedure when there may be many.

@@ -9,7 +9,7 @@
 
 ### Attendance
 
-**Present**: Steven Christe (Chair), Andrew Inglis (Secretary), Albert Shih, Stuart Mumford, Thomas Robitaille, Russel Hewett,  Juan Carlos Martinez Oliveros, Jack Ireland (late)
+**Present**: Steven Christe (Chair), Andrew Inglis (Secretary), Albert Shih, Stuart Mumford, Thomas Robitaille, Russel Hewett, Juan Carlos Martinez Oliveros, Jack Ireland (late)
 
 **Absent:** David Perez-Suarez (Vice-chair
 
@@ -18,6 +18,7 @@
 - **Stuart** gave a brief report covering latest SunPy updates. Google summer of code has concluded and was very successful. SIPwork also resulted in a lot of interest in and positive feedback about SunPy.
 
 - Discussion of SEP 0005 - Coordinates.
+
   - Possible that the SkyCoord class may be tweaked by AstroPy in the future, but the rest of the package should be relatively stable. **Steven** suggested that the name SkyCoord may be misleading.
   - Transformation of the observer (e.g. from STEREO to SDO point of view) is not implemented yet, but should be possible in the current framework. This will be crucial for upcoming solar missions, like Solar Orbiter and Solar Probe Plus. According to **Thomas** there are also plans in Astropy for dealing with this by defining an Observer Location class. Some discussion of what the Observer class must contain.
 

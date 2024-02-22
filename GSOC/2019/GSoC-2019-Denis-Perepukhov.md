@@ -6,13 +6,13 @@ Organisation: sunpy
 
 ## 1.1. Personal data
 
-* Name - Denis Perepukhov
-* Age - 19
-* City - Moscow, Russia (GMT+3)
-* Contact info:
-github - [kaif2100](https://github.com/kaif2100);
-riot - kaif2100;
-* Sample code - [server & client](https://github.com/kaif2100/health/tree/server) (see 1.4)
+- Name - Denis Perepukhov
+- Age - 19
+- City - Moscow, Russia (GMT+3)
+- Contact info:
+  github - [kaif2100](https://github.com/kaif2100);
+  riot - kaif2100;
+- Sample code - [server & client](https://github.com/kaif2100/health/tree/server) (see 1.4)
 
 ## 1.2. Education
 

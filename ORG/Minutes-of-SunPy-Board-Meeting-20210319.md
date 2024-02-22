@@ -10,11 +10,11 @@
 
 **Agenda:**
 
-* Board member renewals ([current status](https://github.com/sunpy/sunpy-SEP/blob/master/SEP-0006.md)) / new members
-* SPD/AAS Plans
-* SunPy Coordination Meeting
-* Sunpy Management Structure Proposal ([PR](https://github.com/sunpy/sunpy-SEP/pull/54))
-* Other
+- Board member renewals ([current status](https://github.com/sunpy/sunpy-SEP/blob/master/SEP-0006.md)) / new members
+- SPD/AAS Plans
+- SunPy Coordination Meeting
+- Sunpy Management Structure Proposal ([PR](https://github.com/sunpy/sunpy-SEP/pull/54))
+- Other
 
 ## Meeting Notes
 

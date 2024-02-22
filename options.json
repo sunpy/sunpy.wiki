@@ -6,9 +6,7 @@
   },
   "rules": {
     "exclude": [],
-    "order": [
-      "Home.md"
-    ]
+    "order": ["Home.md"]
   },
   "separator": ":-",
   "linkTemplate": "./%s",

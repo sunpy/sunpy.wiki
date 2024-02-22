@@ -19,7 +19,7 @@ data analysis.
 We envision it as an alternate choice to the ''de facto'' standard library
 [SolarSoft](http://www.mssl.ucl.ac.uk/surf/sswdoc/solarsoft/) (SSW) that is widely
 used within the solar community.
-SSW is based on the  [Interactive Data Language](http://www.ittvis.com/language/en-us/productsservices/idl.aspx) (IDL)
+SSW is based on the [Interactive Data Language](http://www.ittvis.com/language/en-us/productsservices/idl.aspx) (IDL)
 programming environment, which is propriety software, with costly recurring licensing fees.
 Since SSW is built with IDL, it limits the access to solar data analysis to those
 people and institutions who can afford the license fees and makes it difficult for
@@ -145,7 +145,7 @@ before, during and after SOCIS? How are you going to ensure your students' conti
 involvement with the project after SOCIS concludes?_
 
 During the program, the students will be encouraged to actively participate in
-community discussions through our mail list and/or forum.  We will also require
+community discussions through our mail list and/or forum. We will also require
 students to write weekly posts on his/her own blog and feature articles in the
 project's [blog](http://www.sunpy.org/blog/) describing the status of their work.
 This will give visibility to their work to all members of the project, and
@@ -164,8 +164,7 @@ a useful and well-used tool.
 
 It is worth to mention that our first SOCIS students has kept participating
 within SunPy being a fundamental part of the project. Thanks to such experience
-he has been hired as a summer student during the two following summers (2012 and
-2013) by European research institutes related with space physics. Additionally,
+he has been hired as a summer student during the two following summers (2012 and 2013) by European research institutes related with space physics. Additionally,
 2014 SOCIS student got hired last summer by another research institution in UK.
 Last year student also interacted during the SOCIS programme giving talks about
 his project at the Mullard Space Science Laboratory.
@@ -181,7 +180,7 @@ Mailing list.
 
 ## IRC channel(s)
 
- #sunpy at Freenode.net
+#sunpy at Freenode.net
 
 ## Additional notes
 

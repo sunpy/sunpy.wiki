@@ -42,17 +42,17 @@ In 2016, I worked on an **STScI project**, 3D-HST data extractor and API interfa
 
 ## MACHINE/DEEP LEARNING PROJECTS
 
-I took '*Deep Learning and its Applications*' and '*Data Mining*' course in college that helped me to build interest and skills in Machine Learning and Data Science. I have worked on various projects and some of them are as the following:
+I took '_Deep Learning and its Applications_' and '_Data Mining_' course in college that helped me to build interest and skills in Machine Learning and Data Science. I have worked on various projects and some of them are as the following:
 
 1. **Ego/Non-ego Video Classification using Neural Networks**: I, in a team of two, designed a neural network to classify egocentric and non-egocentric videos using 2D convolution. We used FlowNet 2.0 for optical flow estimation and ResNet for image classification. Our network achieved an accuracy of 74%.
 
 2. **MiraPy: Python Package for Machine Learning in Astronomy**: MiraPy is a Python package for Deep Learning in Astronomy. It is built using Keras for developing ML models to run on CPU and GPU seamlessly. The aim is to make applying machine learning techniques on astronomical data easy for astronomers, researchers and students. Following are some of the experiments that I am working on right now:
 
-	- Classification of X-Ray Binaries using neural network
-	- Astronomical Image Reconstruction using Autoencoder
-	- Classification of the first catalog of variable stars by ATLAS
-	- Classification of different states of GRS1905+105 X-Ray Binaries using Recurrent Neural Network (RNN)
-	- Feature extraction from Images using Autoencoders and its applications in Astronomy
+   - Classification of X-Ray Binaries using neural network
+   - Astronomical Image Reconstruction using Autoencoder
+   - Classification of the first catalog of variable stars by ATLAS
+   - Classification of different states of GRS1905+105 X-Ray Binaries using Recurrent Neural Network (RNN)
+   - Feature extraction from Images using Autoencoders and its applications in Astronomy
 
 It is under development but I look forward to its official release before graduation.
 
@@ -102,11 +102,11 @@ I applied Feature Reduction algorithm called **Principle Component Analysis (PCA
 
 I worked on prediction of the score of complexity using seven AR properties of images using regression models. I applied the min-max scaling transformation on input data. Following are the models that I used along with RMSE error and R2 score:
 
-| Regression Model                  | RMSE Error | R^2 score |
-|-----------------------------------|------------|----------:|
-| Linear Regression                 | 76.6269    |    0.5438 |
-| **Random Forest Regression**      | **41.9074**|	**0.8668** |
-| Multi-layer Perceptron Regression | 55.0330    |    0.7647 |
+| Regression Model                  | RMSE Error  |  R^2 score |
+| --------------------------------- | ----------- | ---------: |
+| Linear Regression                 | 76.6269     |     0.5438 |
+| **Random Forest Regression**      | **41.9074** | **0.8668** |
+| Multi-layer Perceptron Regression | 55.0330     |     0.7647 |
 
 The parameters of the models are in my jupyter notebook.
 
@@ -119,6 +119,7 @@ I worked on Pairwise Ranking Bradley-Terry probability model. For this purpose, 
 We will choose an approach to the design of a SunPy search events object based on the images using HEK or HELIO. It will also involve segmentation of active regions from FITS files.
 
 ### Week 3-4
+
 I will work on finding the relationship between solar flare activities and properties of active regions. Using classification dataset, I will try various ranking algorithms and determine the best one to use for our purpose.
 
 ### Week 5-6

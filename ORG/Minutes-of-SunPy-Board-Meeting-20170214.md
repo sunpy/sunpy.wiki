@@ -16,6 +16,7 @@
 ### Minutes of Meeting
 
 - **Discussion continues about joining NumFocus**:
+
   - NumFocus has provided an updated Financial Sponsorship Agreement (FSA). This agreement sets all current SunPy board members as the steering committee for the NumFocus project.
   - This means that any new Board members must also join the steering committee, entering into a legal agreement.
   - people sign the FSA as individuals (i.e. not on behalf of institutions)
@@ -28,6 +29,7 @@
 - Board votes on whether decision on the NumFocus agreement has to be unanimous, and that vote shall take place by email. **Result is 9-0 in favour**.
 
 - **Board membership:**
+
   - Some current Board members have expired terms.
   - **Board votes in favour** to hold an email vote for renewal of current Board members with expired terms.
   - **Kevin** departs.

@@ -70,7 +70,7 @@ This will (re)start the tag job on [GitHub Actions](https://github.com/sunpy/sun
 - [ ] Close milestone associated with the release on the [milestones page](https://github.com/sunpy/sunpy/milestones)
 - [ ] Open an extra milestone for the version after, we want to keep two future versions milestone active.
 
-*For a major release:*
+_For a major release:_
 
 - [ ] cherry-pick the commit where the changelog was rendered to the main branch.
 - [ ] Add the new release to the CRON CI at https://github.com/sunpy/sunpy/blob/main/.github/workflows/scheduled_builds.yml
@@ -91,6 +91,7 @@ Post to:
 - [ ] Post release announcement to [OpenAstronomy discourse](https://community.openastronomy.org/c/sunpy/5)
 
 - [ ] For release candidates and major releases, also post to:
+
   - [Helionauts forum](https://helionauts.org/)
   - [Python in Heliophysics mailing list](https://heliopython.org/contact/)
 

@@ -25,21 +25,21 @@ A great percentage of analysis in Solar Physics is performed using Images. Hence
 
 ## Related Project Experience
 
-* Image Processing course : [Mini-project 1](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project1.pdf) and [Mini-project 2](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project2.pdf) based on the paper '[Undersampled Radial MRI with Multiple Coils. Iterative Image Reconstruction Using a Total Variation Constraint](http://www-mrsrl.stanford.edu/studygroup/2/Files/Block_2007_Undersampled.pdf)'
-* Computer Vision Course Project(WIP) : [Parallel Tracking and Mapping in 3D](https://github.com/ankit-maverick/ComputerVisionProject) using Kinect based on [Parallel Tracking and Mapping for Small AR Workspaces](http://www.robots.ox.ac.uk/~lav/Papers/klein_murray_ismar2007/klein_murray_ismar2007.pdf)
-* Implementation of [Search Engine features](https://github.com/ankit-maverick/InformationRetrievalassignment) : Predicting Similar Queries, Query Auto-completion, Spell checker using 20M query data from AOL
-* Machine Learning and Data Analysis competitions on [Kaggle](http://www.kaggle.com/users/43981/ankit-agrawal)
+- Image Processing course : [Mini-project 1](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project1.pdf) and [Mini-project 2](http://home.iitb.ac.in/~aaaagrawal/projects/ip_project2.pdf) based on the paper '[Undersampled Radial MRI with Multiple Coils. Iterative Image Reconstruction Using a Total Variation Constraint](http://www-mrsrl.stanford.edu/studygroup/2/Files/Block_2007_Undersampled.pdf)'
+- Computer Vision Course Project(WIP) : [Parallel Tracking and Mapping in 3D](https://github.com/ankit-maverick/ComputerVisionProject) using Kinect based on [Parallel Tracking and Mapping for Small AR Workspaces](http://www.robots.ox.ac.uk/~lav/Papers/klein_murray_ismar2007/klein_murray_ismar2007.pdf)
+- Implementation of [Search Engine features](https://github.com/ankit-maverick/InformationRetrievalassignment) : Predicting Similar Queries, Query Auto-completion, Spell checker using 20M query data from AOL
+- Machine Learning and Data Analysis competitions on [Kaggle](http://www.kaggle.com/users/43981/ankit-agrawal)
 
 ## Contributions to Sunpy
 
-* Addition of tests to sunpy.map.map <https://github.com/sunpy/sunpy/pull/439>
-* Minor fixes in documentation and map.peek() <https://github.com/sunpy/sunpy/pull/438>
-* Bug filed <https://github.com/sunpy/sunpy/issues/432>
+- Addition of tests to sunpy.map.map <https://github.com/sunpy/sunpy/pull/439>
+- Minor fixes in documentation and map.peek() <https://github.com/sunpy/sunpy/pull/438>
+- Bug filed <https://github.com/sunpy/sunpy/issues/432>
 
 ## Contributions to Image Processing package scikit-image
 
-* Basic Pixelwise Image Transforms(WIP) <https://github.com/scikit-image/scikit-image/pull/505>
-* Upsampling and Downsampling of Images(Downsampling similar to superpixel() in sunpy.map.map)(WIP) <https://github.com/scikit-image/scikit-image/pull/511>
+- Basic Pixelwise Image Transforms(WIP) <https://github.com/scikit-image/scikit-image/pull/505>
+- Upsampling and Downsampling of Images(Downsampling similar to superpixel() in sunpy.map.map)(WIP) <https://github.com/scikit-image/scikit-image/pull/511>
 
 ## Proposal Detailed Description
 
@@ -47,12 +47,12 @@ A great percentage of analysis in Solar Physics is performed using Images. Hence
 
 By the end of the summer, I intend to have delivered routines for the following tasks in Map and MapCube class:
 
-* Sorting Maps in a MapCube and by time, frequency and other units
-* Resampling Maps in a Mapcube along the z-axis.
-* Image Registration to align images in a Mapcube.
-* De-rotating images to compensate for Sun's rotation.
-* Compensate the observed dimming on the edge of the Sun.
-* Constructing Synoptic Maps from a MapCube.
+- Sorting Maps in a MapCube and by time, frequency and other units
+- Resampling Maps in a Mapcube along the z-axis.
+- Image Registration to align images in a Mapcube.
+- De-rotating images to compensate for Sun's rotation.
+- Compensate the observed dimming on the edge of the Sun.
+- Constructing Synoptic Maps from a MapCube.
 
 ### Commitment and Communication
 
@@ -62,8 +62,8 @@ I don't have any other commitment during summer hence I will work the normal 40 
 
 ##### Community Bonding Period (27th May - 16th June)
 
-* Reading papers mentioned in the reference and discussing implementation details and possible ideas with the mentors to finalize the best possible algorithm for a particular task.
-* Fixing bugs tagged with 0.3 milestone and adding tests to get familiar with the code-base as much as possible.
+- Reading papers mentioned in the reference and discussing implementation details and possible ideas with the mentors to finalize the best possible algorithm for a particular task.
+- Fixing bugs tagged with 0.3 milestone and adding tests to get familiar with the code-base as much as possible.
 
 ##### Week 1 (17th June - 23rd June)
 
@@ -77,11 +77,11 @@ Adding a method for resampling Maps in MapCube along z-axis by a factor.
 
 Implementing Image Registration methods to align the images in a MapCube with a high degree of accuracy. The basic steps while implementation would be to -
 
-* deshake the series of Maps in Mapcube using Sun's center as the reference
-* find the features/keypoints in both the images
-* correspond/match the detected features in both the images
-* find the transformation between two images and then align the second image in first's coordinate frame.
-A reasonable first implementation would be completed in two weeks with scipy.ndimage as the base library followed by improvements and optimizations in the next week to achieve high accuracy.
+- deshake the series of Maps in Mapcube using Sun's center as the reference
+- find the features/keypoints in both the images
+- correspond/match the detected features in both the images
+- find the transformation between two images and then align the second image in first's coordinate frame.
+  A reasonable first implementation would be completed in two weeks with scipy.ndimage as the base library followed by improvements and optimizations in the next week to achieve high accuracy.
 
 ##### Week 6 and Midterm Evaluation Period (22nd July - 2nd Aug)
 
@@ -97,7 +97,7 @@ Adding a routine that compensates for the observed dimming on the edge of the Su
 
 ##### Week 11 (31st Aug - 6th Sep)
 
-Implementing a method for generating Synoptic Maps from MapCubes as described in [7] and  [8] of reference section.
+Implementing a method for generating Synoptic Maps from MapCubes as described in [7] and [8] of reference section.
 
 ##### Week 12 and Final Evaluation (7th Sep - 16th Sep)
 

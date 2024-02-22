@@ -10,23 +10,26 @@
 
 ### Agenda
 
-1) Funding Opportunities
+1. Funding Opportunities
 
-2) Nonprofit Status
+2. Nonprofit Status
 
-3) Vote on SEP-006
+3. Vote on SEP-006
 
 ### Minutes of Meeting
 
 - Discussion of a new SEP to keep a record of current board members and executive director.
+
   - **vote is 6-0 in favour** (1 abstention).
 
 - Discussion on the **Lightcurve SEP**, describing the refactoring of lightcurve object. Point of this SEP
-is to become more consistent with the Map object.
+  is to become more consistent with the Map object.
+
   - Tom asks about integration with AstroPy. AstroPy is going in a slightly different direction
   - vote on SEP: **6-0 in favour** (1 abstention).
 
 - **Membership of the board** - some board member terms are due to expire on 31st December 2015:
+
   - Russell Hewett
   - Andrew Inglis
   - Stuart Mumford
@@ -46,6 +49,7 @@ is to become more consistent with the Map object.
 **David Perez-Suarez** joined the meeting
 
 - discussion of **Numfocus** (nonprofit status)
+
   - Numfocus is a nonprofit organization
   - SunPy could join this - means can accept money (donations, grants)
   - could also set up a non-profit on our own. Probably would use an attorney for this. Might be expensive. This would avoid Numfocus overhead, but not clear which is the better approach.

@@ -2,7 +2,7 @@
 
 Welcome to the SunPy Project wiki.
 
-``sunpy`` is a community-developed, free and open-source solar data analysis environment for Python.
+`sunpy` is a community-developed, free and open-source solar data analysis environment for Python.
 More information about the SunPy Project can be found at [sunpy.org](https://sunpy.org) and you can find our documentation at [docs.sunpy.org](https://docs.sunpy.org).
 Please also don't forget to check our [Code of Conduct](https://sunpy.org/coc.html).
 
@@ -12,14 +12,14 @@ More information about [installation](https://docs.sunpy.org/en/stable/guide/ins
 
 ## For Developers
 
-* [Coding Standards](https://docs.sunpy.org/en/latest/dev_guide/index.html)
-* [Feature Wishlist](https://github.com/sunpy/sunpy/issues?q=is%3Aissue+is%3Aopen+label%3A%22Feature+Request%22)
-* [Pull Request Review Procedure](https://docs.sunpy.org/en/latest/dev_guide/contents/pr_review_procedure.html#review-process)
-* [Roadmap](https://github.com/sunpy/roadmap)
-* [[Feature Freeze Checklist | Core: Feature Freeze Checklist]]
-* [[Release Checklist | Core: Release Checklist]]
-* Detailed wiki pages
-  * [Coordinate systems](https://github.com/sunpy/sunpy/wiki/Coordinate-systems)
+- [Coding Standards](https://docs.sunpy.org/en/latest/dev_guide/index.html)
+- [Feature Wishlist](https://github.com/sunpy/sunpy/issues?q=is%3Aissue+is%3Aopen+label%3A%22Feature+Request%22)
+- [Pull Request Review Procedure](https://docs.sunpy.org/en/latest/dev_guide/contents/pr_review_procedure.html#review-process)
+- [Roadmap](https://github.com/sunpy/roadmap)
+- [[Feature Freeze Checklist | Core: Feature Freeze Checklist]]
+- [[Release Checklist | Core: Release Checklist]]
+- Detailed wiki pages
+  - [Coordinate systems](https://github.com/sunpy/sunpy/wiki/Coordinate-systems)
 
 ## The SunPy Project Organization
 
@@ -31,11 +31,11 @@ SunPy has participated successfully in both the ESA Summer of Code (SOCIS) and t
 
 ### Google Summer of Code (GSoC)
 
-* [[GSoC Overview | Google-Summer-of-Code]]
+- [[GSoC Overview | Google-Summer-of-Code]]
 
 ### ESA Summer of Code (SOCIS)
 
-* [[SOCIS Overview | SOCIS]]
+- [[SOCIS Overview | SOCIS]]
 
 ## Wall of fame
 

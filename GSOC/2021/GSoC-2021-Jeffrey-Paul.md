@@ -1,4 +1,3 @@
-
 # Project: 3D Plotting
 
 ## Mentors: @dstansby, @Cadair, @nabobalis
@@ -53,7 +52,7 @@ The entire project is split into 3 major components which include:-
 
 - The entire project shall be tested efficiently wherever necessary.
 - Testing shall mainly be performed with Tox integrated with Pytest. The project shall be set up
-using tox according to SunPy's requirements (if not already performed by the mentors).
+  using tox according to SunPy's requirements (if not already performed by the mentors).
 - The appropriate 3D testing methodology shall also be researched and decided on.
 - Once tested, benchmark tests shall also be performed to understand the computation required for visualization.
 
@@ -65,7 +64,7 @@ using tox according to SunPy's requirements (if not already performed by the men
 
 #### Community Bonding Period
 
-___
+---
 
 #### Week 1
 
@@ -79,11 +78,11 @@ ___
 - Explore the various GenericMap instruments from SunPy and decide on their implementation in 3D.
 - I shall also get familiar with the possibility of extending most of the 2D plotting functionality to 3D from SunPy.
 
-___
+---
 
 #### Coding Period Begins
 
-___
+---
 
 #### Week 3
 
@@ -113,16 +112,16 @@ ___
 
 - Continue working towards adding the existing methods of SunPy's `GenericMap` to 3D.
 - I have implemented a few 2D plotting functionalities such as draw_grid and draw_limb by fetching the coordinates from matplotlib and converting them to Skycoord.
-![image](https://raw.githubusercontent.com/jeffreypaul15/Sunpy3D/master/screenshots/112277482-cce63c80-8ca7-11eb-8163-35adaa2b8830.png)
+  ![image](https://raw.githubusercontent.com/jeffreypaul15/Sunpy3D/master/screenshots/112277482-cce63c80-8ca7-11eb-8163-35adaa2b8830.png)
 - Ensuring the extensions are done appropriately with careful comparison from the 2D plots and appropriate tests.
 - Research on grid plotting with `WCS axes` in 3D and also research on `clip_interval` for `vmin/vmax` set-up of the required 3D plots.
 - Implementation the plotting coordinates of various `Astropy` units and also drawing of `Great Arc` and `heliographic longitude and latitude lines` in 3D.
 
- ___
+---
 
 #### Phase 1 Evaluation
 
-___
+---
 
 #### Week 7
 
@@ -151,7 +150,7 @@ ___
 - Major bugs (if any) would be resolved by now and a considerable amount of time shall be devoted to testing all of the small implementations.
 - If any new requirements are requested by the mentors, they shall be implemented during these weeks and the testing of the new code as well.
 - I have already implemented some starter code for plotting field lines from a given `gong_map` which would come in handy during this time.
-![image](https://raw.githubusercontent.com/jeffreypaul15/Sunpy3D/master/screenshots/112165572-dffbfc80-8c14-11eb-9dd9-9eb3937607fa.png)
+  ![image](https://raw.githubusercontent.com/jeffreypaul15/Sunpy3D/master/screenshots/112165572-dffbfc80-8c14-11eb-9dd9-9eb3937607fa.png)
 
 #### Week 10
 
@@ -161,12 +160,13 @@ ___
 - The documentation and docstrings shall again be tested with the complete implementation of all the `.rst` files and indexed according to what is required.
 - The entire package would have been set up in PyPi and a few demo examples would also be listed out here.
 
-___
+---
 
 #### Final Evaluation
 
 Add finishing touches to the aforementioned deliverables and deliver the entire package ready to be used with SunPy. Work for the project would not stop here as I shall continue contributing to it and maintaining it as an when it is required.
-___
+
+---
 
 ## Personal Info
 
@@ -196,7 +196,7 @@ ___
 
 I have enjoyed contributing to SunPy and will continue to do so regardless of GSoC.
 I have worked with Python as a primary programming language as I have spent over 2 years working, researching, and developing in the field of Artificial Intelligence.
-I have quite a bit of experience with Hackathons and won [Smart India Hackathon](https://www.sih.gov.in/sih2020) 2020 for Student Innovation  category, where I focused predominantly on AI and the efficient use of Python. Besides this, I also was part of a team that placed top 4 in SAP Semicolon Nationals in 2019 and 2020.
+I have quite a bit of experience with Hackathons and won [Smart India Hackathon](https://www.sih.gov.in/sih2020) 2020 for Student Innovation category, where I focused predominantly on AI and the efficient use of Python. Besides this, I also was part of a team that placed top 4 in SAP Semicolon Nationals in 2019 and 2020.
 I have worked as a full-time intern at 3 separate AI-based companies.
 Solar Physics has gained my interest from my contributions to SunPy and from then on I have explored the visualization of SunPy with AstroPy.
 

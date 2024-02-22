@@ -8,21 +8,21 @@
 
 ### Contact Information
 
-* **Name**: Nitin Choudhary
+- **Name**: Nitin Choudhary
 
-* **Time Zone**: IST (UTC+5:30)
+- **Time Zone**: IST (UTC+5:30)
 
-* **Chat handle**: nitinkgp23
+- **Chat handle**: nitinkgp23
 
-* **Github id**: [nitinkgp23](https://github.com/nitinkgp23)
+- **Github id**: [nitinkgp23](https://github.com/nitinkgp23)
 
-* **Email**: [nitin.iitkgp23@gmail.com](mailto:nitin.iitkgp23@gmail.com)
+- **Email**: [nitin.iitkgp23@gmail.com](mailto:nitin.iitkgp23@gmail.com)
 
-* **Blog**: [medium.com/@nitinkgp23](https://medium.com/@nitinkgp23)
+- **Blog**: [medium.com/@nitinkgp23](https://medium.com/@nitinkgp23)
 
-* **RSS Feed**: [Feed](https://medium.com/feed/@nitinkgp23)
+- **RSS Feed**: [Feed](https://medium.com/feed/@nitinkgp23)
 
-* **Website**: [nitinchoudhary.in](http://www.nitinchoudhary.in)
+- **Website**: [nitinchoudhary.in](http://www.nitinchoudhary.in)
 
 ### Personal Background
 
@@ -30,18 +30,18 @@ Hello, I am Nitin Choudhary, a second year undergraduate student at IIT Kharagpu
 
 ### Education
 
-* **University**: [Indian Institute of Technology, Kharagpur][7]
-* **Major**: Integrated MS Course in Mathematics and Computing
-* **Current Year**: 2nd year (4th semester ongoing)
-* **Expected Graduation cum Post-graduation**: 2020
+- **University**: [Indian Institute of Technology, Kharagpur][7]
+- **Major**: Integrated MS Course in Mathematics and Computing
+- **Current Year**: 2nd year (4th semester ongoing)
+- **Expected Graduation cum Post-graduation**: 2020
 
 ### Brief Bio
 
 I am hooked to open-source software development, an ambitious outgrowth of my personal interests to create free (as in freedom!) and open-source content.
 
-* I like to write and read.
-* I love to code.
-* I enjoy sharing my experiences.
+- I like to write and read.
+- I love to code.
+- I enjoy sharing my experiences.
 
 I am the Executive Head at [Kharagpur Open Source Society][8], which is a student club to foster and develop open source culture in and around the university. I have been involved in several open-source projects, in a variety of fields, including web and app development. My personal projects can be found at my [website](http://www.nitinchoudhary.in).
 
@@ -49,17 +49,17 @@ I am the Executive Head at [Kharagpur Open Source Society][8], which is a studen
 
 Here are some of my contributions to SunPy :
 
-* `Merged`[Fixed minor typos in documentation][1] : While going through the codebase, I found a lot of documentation bugs and typo errors. This PR fixed them.
+- `Merged`[Fixed minor typos in documentation][1] : While going through the codebase, I found a lot of documentation bugs and typo errors. This PR fixed them.
 
-* `Open`[Instantiate Map with an array and a WCS object][2] : A feature-request that allows instantiation of a map object with an image data array and a wcs object. This PR is not merged yet.
+- `Open`[Instantiate Map with an array and a WCS object][2] : A feature-request that allows instantiation of a map object with an image data array and a wcs object. This PR is not merged yet.
 
-* `Merged`[Data directory should not be created on import][3] : This was a bug present in the code, due to which the download directory was created on importing sunpy. This PR fixes the bug, to ensure that the directory is created just prior to downloading of data.
+- `Merged`[Data directory should not be created on import][3] : This was a bug present in the code, due to which the download directory was created on importing sunpy. This PR fixes the bug, to ensure that the directory is created just prior to downloading of data.
 
-* `Open`[Add source tests in map_factory test][6]: This PR increases the test coverage by adding source tests for HMI, SWAP, XRT and SXT map.
+- `Open`[Add source tests in map_factory test][6]: This PR increases the test coverage by adding source tests for HMI, SWAP, XRT and SXT map.
 
-* `WIP`[Differential Rotation to use sunpy.coordinates][4] : One of the parts of the project Sunkit-image, this PR attempts to convert sunpy.physics module to use sunpy.coordinates instead of the deprecated sunpy.wcs module. This is still in progress.
+- `WIP`[Differential Rotation to use sunpy.coordinates][4] : One of the parts of the project Sunkit-image, this PR attempts to convert sunpy.physics module to use sunpy.coordinates instead of the deprecated sunpy.wcs module. This is still in progress.
 
-* `WIP`[Added module that fetches data using drms][5] : This was the very initial PR that attempted to modify JSOC client to use drms. This later turned to be the 3 month project idea for GSoC,on which I am currently working.
+- `WIP`[Added module that fetches data using drms][5] : This was the very initial PR that attempted to modify JSOC client to use drms. This later turned to be the 3 month project idea for GSoC,on which I am currently working.
 
 I will be generating a few more PRs, after submitting my proposal.
 
@@ -71,68 +71,73 @@ This project deals with creating an entirely new package named Sunkit-image, whi
 
 ## The Problem and Motivation
 
-1. **MGN** and **NAFE**
+1.  **MGN** and **NAFE**
 
     A lot of other packages and libraries, already have certain image processing routines, but this package will have functions exclusive to solar-image data. One of the important routine is Multi-Gaussian Normalization that is to be implemented. This project implements MGN , porting it from the work already done by Nabobilis and Cadair in [#1899][10] and [#964][11].
 
-   The current MGN code from [#1899][10] has a few issues:
+    The current MGN code from [#1899][10] has a few issues:
 
-    * The code breaks when a cut-out image of the sun is given as input.
-    * The code breaks when a single value of sigma is given as input instead of a list.
-    * NANs are not handled properly
-    * Multiprocessing is not supported
-    * No good documentation exists for the code, and nor a proper use case.
-    * There is no meaningful test case to cover the code.
+    - The code breaks when a cut-out image of the sun is given as input.
+    - The code breaks when a single value of sigma is given as input instead of a list.
+    - NANs are not handled properly
+    - Multiprocessing is not supported
+    - No good documentation exists for the code, and nor a proper use case.
+    - There is no meaningful test case to cover the code.
 
     NAFE has already been implemented [here](https://git.ias.u-psud.fr/ebuchlin/aia-movie/blob/master/medocimage/nafe.py) by Eric. This code needs to be rigorously tested and ported to sunkit-image.
-2. **Solar Differential Rotation to use sunpy.coordinates**
+
+2.  **Solar Differential Rotation to use sunpy.coordinates**
 
     Differential Rotation is an important, yet poorly understood concept in solar physics. A lot of its research is based on observational data, hence it is extremely important which coordinate system we are using to express the data. The Howard, Allen and Snodgrass rotation types calculate values based on heliographic coordinates.The most common coordinate system used in solar analysis is Helioprojective coordinates, hence, we have a direct function `rot_hpc()` that takes `latitude` and `longitude` as parameters and returns the new `latitude` and `longitude`. The problems with the current code are:
 
-    * Astropy quantities are taken as input and given as output.
-    * Only helioprojective frame is supported. There is no easy conversion between different sunpy frames.
+    - Astropy quantities are taken as input and given as output.
+    - Only helioprojective frame is supported. There is no easy conversion between different sunpy frames.
 
     The modification of the above module to use `sunpy.coordinates` is highly recommended because it will make it easier to reproject coordinates from different points of view. Storing the coordinate values in a SkyCoord object will make it very easy to interchange between different coordinate systems without effort.
 
-3. **Implement image warping in Solar differential rotation**
+3.  **Implement image warping in Solar differential rotation**
 
-    Some work has already been done by wafels in his [branch](https://github.com/wafels/sunpy/tree/ji_diffrot_fixes/sunpy) regarding implementation of image warping. This part of the project will take the work ahead. A few points that are specifically to be added are:
-    * Add unit test for the function `_warp_sun()`
-    * Add the rotation time to the new map
-This may require addition of a new keyword in Map or `peek()` method has to be updated to show the rotation time.
-    * Work out how to update the coordinates mostly in the case of diff-rotating a not full-disk image
-    * Handling of NaNs and infs in the map
-    * Allow to use the B0 and P angles from the maps if available
+        Some work has already been done by wafels in his [branch](https://github.com/wafels/sunpy/tree/ji_diffrot_fixes/sunpy) regarding implementation of image warping. This part of the project will take the work ahead. A few points that are specifically to be added are:
+        * Add unit test for the function `_warp_sun()`
+        * Add the rotation time to the new map
 
-    This part of the project requires further research and careful look into previous work done by gbear, dpshelio and wafels.
-4. **Implement Occult-2 algorithm to perform coronal loop tracing**
+    This may require addition of a new keyword in Map or `peek()` method has to be updated to show the rotation time.
+    _ Work out how to update the coordinates mostly in the case of diff-rotating a not full-disk image
+    _ Handling of NaNs and infs in the map \* Allow to use the B0 and P angles from the maps if available
 
-    Coronal loops are bright, curving structures that appear as arcs above the sun's surface. Study of the coronal loops are important, because it is one of the keys to solve and understand the sun's atmosphere in a greater detail. The Oriented Coronal CUrved Loop Tracing (OCCULT) code is a pattern recognition code, that extracts magnetised loops from the images of solar corona, with the aim of optimum completeness. We propose to implement the OCCULT-2 algorithm (a modified version of OCCULT), that will extract the coronal loops from the solar images and trace it on a Map object.
+        This part of the project requires further research and careful look into previous work done by gbear, dpshelio and wafels.
 
-    Oriental Coronal Curved Loop Tracing (**OCCULT**) code was developed initially, to automatically trace curved loop structures from the obtained solar images. This algorithm had a number of control parameters, which was an issue because this allowed less of automation. A modified version of this code was then developed (**OCCULT-2**), which has only 2 control parameters - the **low pass filter** and the **minimum curvature radius** (r-min). Another control parameter , **q-med**, can handle the noise treatment in the image. Thus, this new version of the algorithm offers a simpler choice of control parameters and provides more of automation in tracing coronal loop structures.
+4.  **Implement Occult-2 algorithm to perform coronal loop tracing**
 
-    For the implementation of OCCULT algorithm, we have to assume that the width of the structure of interest is much smaller than its length, which is pretty much the case with coronal loops. This allows them to be expressed in a 1D path.
+        Coronal loops are bright, curving structures that appear as arcs above the sun's surface. Study of the coronal loops are important, because it is one of the keys to solve and understand the sun's atmosphere in a greater detail. The Oriented Coronal CUrved Loop Tracing (OCCULT) code is a pattern recognition code, that extracts magnetised loops from the images of solar corona, with the aim of optimum completeness. We propose to implement the OCCULT-2 algorithm (a modified version of OCCULT), that will extract the coronal loops from the solar images and trace it on a Map object.
 
-    With the input image being a `numpy.ndarray` , consisting of N<sub>x</sub> pixels and N<sub>y</sub> pixels respectively in both the dimensions, we aim to get a list of array of tuples as output.
-Let [X(s<sub>k</sub>),Y(s<sub>k</sub>)] be an array of coordinates (tuple,here), where k = 0,1,2,...,N<sub>s-1</sub> . The loop length, or the number of pixels present in the coronal loop, will be given by N<sub>s</sub>.
-We get a number of such array of tuples, each depicting a unique coronal loop.
+        Oriental Coronal Curved Loop Tracing (**OCCULT**) code was developed initially, to automatically trace curved loop structures from the obtained solar images. This algorithm had a number of control parameters, which was an issue because this allowed less of automation. A modified version of this code was then developed (**OCCULT-2**), which has only 2 control parameters - the **low pass filter** and the **minimum curvature radius** (r-min). Another control parameter , **q-med**, can handle the noise treatment in the image. Thus, this new version of the algorithm offers a simpler choice of control parameters and provides more of automation in tracing coronal loop structures.
 
-    The goal of the algorithm is to depict as many loops as possible, keeping in mind not to pick up false signals, which would otherwise be a mere noise in the image. Therefore, the challenges in the implementation of the algorithm are:
+        For the implementation of OCCULT algorithm, we have to assume that the width of the structure of interest is much smaller than its length, which is pretty much the case with coronal loops. This allows them to be expressed in a 1D path.
 
-    * An optimum threshold level should be evaluated so as to separate noise levels from existing loops.
-    * Retrieve coronal loops for the maximum length possible, and avoid dividing it into smaller segments.
+        With the input image being a `numpy.ndarray` , consisting of N<sub>x</sub> pixels and N<sub>y</sub> pixels respectively in both the dimensions, we aim to get a list of array of tuples as output.
 
-    A two-dimensional search algorithm will have a computation time that will grow with the square of the image-size, hence our strategy will be to extract the loops in a one-dimensional search algorithm. Apart from the one-dimensional parameter S<sub>k</sub> , we use two other parameters A<sub>l</sub> (Local direction angle) and R<sub>m</sub> (Curvature radius). After selecting the brightest point from the image (X<sub>0</sub>,Y<sub>0</sub>) and using these 3 parameters, we continue tracing the loop following the principle of **Orientation-guided tracing**.
+    Let [X(s<sub>k</sub>),Y(s<sub>k</sub>)] be an array of coordinates (tuple,here), where k = 0,1,2,...,N<sub>s-1</sub> . The loop length, or the number of pixels present in the coronal loop, will be given by N<sub>s</sub>.
+    We get a number of such array of tuples, each depicting a unique coronal loop.
 
-5. **Implement running and base difference functionality and the persistence transform**
+        The goal of the algorithm is to depict as many loops as possible, keeping in mind not to pick up false signals, which would otherwise be a mere noise in the image. Therefore, the challenges in the implementation of the algorithm are:
+
+        * An optimum threshold level should be evaluated so as to separate noise levels from existing loops.
+        * Retrieve coronal loops for the maximum length possible, and avoid dividing it into smaller segments.
+
+        A two-dimensional search algorithm will have a computation time that will grow with the square of the image-size, hence our strategy will be to extract the loops in a one-dimensional search algorithm. Apart from the one-dimensional parameter S<sub>k</sub> , we use two other parameters A<sub>l</sub> (Local direction angle) and R<sub>m</sub> (Curvature radius). After selecting the brightest point from the image (X<sub>0</sub>,Y<sub>0</sub>) and using these 3 parameters, we continue tracing the loop following the principle of **Orientation-guided tracing**.
+
+5.  **Implement running and base difference functionality and the persistence transform**
     Coronal loops oscillation event was observed for the first time on October 16, 2010. The oscillating loop is discernible as a faint semi- circular structure in the logarithmically scaled intensity image. Since the background is time variable, it poses a serious challenge for the exact measurements of oscillation parameters. To enhance the best contrast, a number of time difference schemes can be applied. This part of the project aims at implementing four different running schemes :
-    * Baseline difference
-    * One-sided running difference
-    * Symmetric running difference
-    * Minimum running difference
+
+    - Baseline difference
+    - One-sided running difference
+    - Symmetric running difference
+    - Minimum running difference
 
     All these enhancement methods have their own pros and cons, hence it is important to implement all of them. This part requires a detailed study of the paper, and related online journals, and a thorough discussion with the mentors.
-6. **Wrapping FLCT code**
+
+6.  **Wrapping FLCT code**
 
     FLCT (Fourier Local Correlation Tracking) is a technique to find a 2-D velocity field, from which an initial image is evolved into a second image after a time delta t. This helps in giving a proper mathematical expression to the change or the shift in different pixels all over the image. In other words, it is useful for tracking certain features on a map, over a timeseries. This technique described [here][9], has already been implemented in SSL, in both IDL and C. This proposal will implement a python wrapper around the already built C code, so that the already implemented C code can be used from SunPy, which is built in python.
 
@@ -140,9 +145,9 @@ We get a number of such array of tuples, each depicting a unique coronal loop.
 
 ## Implementation
 
-The two  main parts of the project Differential Rotation and Occult-2 algorithm's implementation has been described below. Other parts of the project like MGN have already been implemented to a great extent, hence I am not describing them here.
+The two main parts of the project Differential Rotation and Occult-2 algorithm's implementation has been described below. Other parts of the project like MGN have already been implemented to a great extent, hence I am not describing them here.
 
-1. **Differential Rotation**
+1.  **Differential Rotation**
 
     A new function will be defined with the name `solar-rotate()` that will take input as a `sunpy coordinate` and give back the new `sunpy coordinate` after an interval of time.
 
@@ -172,109 +177,114 @@ The two  main parts of the project Differential Rotation and Occult-2 algorithm'
 
     Since the main calculation is performed in heliographic coordinates, the above function will make use `sunpy.coordinates.transformations` module to convert in between the input frame and heliographic frame. SkyCoord has the function `SkyCoord.transform_to()` that can convert the given input frame to any other frame taking the shortest path.
 
-2. **Coronal Loops**
+2.  **Coronal Loops**
 
-    The main function that will take the input image and give the output is `detect_loops()`, which will have an implementation as follows:
+        The main function that will take the input image and give the output is `detect_loops()`, which will have an implementation as follows:
 
-    ```
-    def detect_loops():
-
-   Parameters
-   ----------
-   image: `numpy.ndarray` or `sunpy.map.Map`
-           The data array of the input image, or a Map object.
-
-   lpfilter: `int`
-              The low pass filter with a boxcar smoothing constant to smooth out the data noise
-
-   hpfilter: `int` (Optional)
-              The high pass filter with a boxcar smoothing constant to enhance the fine structures
-              If not given, hpfilter = lpfilter+2
-
-   rmin: `astrophys.pix` / units of `pix`
-          The minimum curvature radius for loop detection
-
-   qmed: `float`
-          The control factor that suppresses the data noise in the background. Ranges from 0 to 1.
-          qmed=0 makes no change to the image, while qmed=1 makes image flat in the fainter half.
-
-   Returns
-   -------
-   A list of `CoronalLoop` objects
-    ```
-
-    This function will call a number of internal functions such as:
-
-    `suppress_bg` suppresses the unwanted structures present in the image. `qmed` can be adjusted depending on the estimated fraction of the image that is covered with structures of interest.
-
-    ```
-    def suppress_bg():
+        ```
+        def detect_loops():
 
     Parameters
-    ----------
-    image : `numpy.ndarray`
-    qmed :  `float`
+
+    ***
+
+    image: `numpy.ndarray` or `sunpy.map.Map`
+    The data array of the input image, or a Map object.
+
+    lpfilter: `int`
+    The low pass filter with a boxcar smoothing constant to smooth out the data noise
+
+    hpfilter: `int` (Optional)
+    The high pass filter with a boxcar smoothing constant to enhance the fine structures
+    If not given, hpfilter = lpfilter+2
+
+    rmin: `astrophys.pix` / units of `pix`
+    The minimum curvature radius for loop detection
+
+    qmed: `float`
+    The control factor that suppresses the data noise in the background. Ranges from 0 to 1.
+    qmed=0 makes no change to the image, while qmed=1 makes image flat in the fainter half.
 
     Returns
-    -------
-    image : `numpy.ndarray`
+
+    ***
+
+    A list of `CoronalLoop` objects
     ```
 
-    `bp_filter` applies a band-pass filter on the given image. This helps in filtering broad structures and smooths out fine structures.
+        This function will call a number of internal functions such as:
 
-    ```
-    def bp_filter():
+        `suppress_bg` suppresses the unwanted structures present in the image. `qmed` can be adjusted depending on the estimated fraction of the image that is covered with structures of interest.
 
-    Parameters
-    ----------
-    image : `numpy.ndarray`
-    lpfilter :  `int`
-    hpfilter : `int` (Optional)
+        ```
+        def suppress_bg():
 
-    Returns
-    -------
-    image : `numpy.ndarray`
-    ```
+        Parameters
+        ----------
+        image : `numpy.ndarray`
+        qmed :  `float`
 
-    `noise_threshold` finds the threshold for the noise in the given image. This threshold will be used as a stop criterion for the loop tracing.
+        Returns
+        -------
+        image : `numpy.ndarray`
+        ```
 
-    ```
-    def noise_threshold():
+        `bp_filter` applies a band-pass filter on the given image. This helps in filtering broad structures and smooths out fine structures.
 
-    Parameters
-    ----------
-    image : `numpy.ndarray`
+        ```
+        def bp_filter():
 
-    Returns
-    -------
-    threshold : `float`
-    ```
+        Parameters
+        ----------
+        image : `numpy.ndarray`
+        lpfilter :  `int`
+        hpfilter : `int` (Optional)
 
-    and a lot other functions.
+        Returns
+        -------
+        image : `numpy.ndarray`
+        ```
 
-    We propose to create a new object `CoronalLoop`, that will hold information about a coronal loop obtained from the solar image. Expected attributes of the object are:
+        `noise_threshold` finds the threshold for the noise in the given image. This threshold will be used as a stop criterion for the loop tracing.
 
-    * `CoronalLoop.data` :  `numpy.ndarray`
-                         This is an array of `sunpy coordinates`.
+        ```
+        def noise_threshold():
 
-    * `CoronalLoop.length` : `int`
-                          This gives the number of pixels present in the loop.
+        Parameters
+        ----------
+        image : `numpy.ndarray`
 
-    This is a zoomed-in image of Sun, depicting the presence of coronal loops. This is a sample input to the function.
-[![FITS file showing coronal loops.png](https://s13.postimg.org/61jxw46rr/FITS_file_showing_coronal_loops.png)](https://postimg.org/image/v7kw2y81v/)
+        Returns
+        -------
+        threshold : `float`
+        ```
 
-    Upon applying `detect_loops()` on the above input image, it will return a list of `CoronalLoop` objects, which will hold information about the detected loops.
+        and a lot other functions.
 
-    and will have the following methods:
+        We propose to create a new object `CoronalLoop`, that will hold information about a coronal loop obtained from the solar image. Expected attributes of the object are:
 
-    * `plot()` : Plots the coronal loops on the map object
-    * `plot_distribution()` : Plots a graph showing the distribution of loops for each length
+        * `CoronalLoop.data` :  `numpy.ndarray`
+                             This is an array of `sunpy coordinates`.
 
-    `plot()` method will generate a result like this:
+        * `CoronalLoop.length` : `int`
+                              This gives the number of pixels present in the loop.
 
-    [![Screenshot from 2017-03-07 04-06-38.png][13]][14] [![Screenshot from 2017-03-07 04-06-58.png][15]][16]
+        This is a zoomed-in image of Sun, depicting the presence of coronal loops. This is a sample input to the function.
 
-    A few modifications to the already implemented OCCULT-2 algorithm, will come in handy in a larger parameter space and a variety of images. Though, the algorithm is self sufficient and can work fairly using only 3 control parameters, a few modifications in other parameters can help in better detection of loops.
+    [![FITS file showing coronal loops.png](https://s13.postimg.org/61jxw46rr/FITS_file_showing_coronal_loops.png)](https://postimg.org/image/v7kw2y81v/)
+
+        Upon applying `detect_loops()` on the above input image, it will return a list of `CoronalLoop` objects, which will hold information about the detected loops.
+
+        and will have the following methods:
+
+        * `plot()` : Plots the coronal loops on the map object
+        * `plot_distribution()` : Plots a graph showing the distribution of loops for each length
+
+        `plot()` method will generate a result like this:
+
+        [![Screenshot from 2017-03-07 04-06-38.png][13]][14] [![Screenshot from 2017-03-07 04-06-58.png][15]][16]
+
+        A few modifications to the already implemented OCCULT-2 algorithm, will come in handy in a larger parameter space and a variety of images. Though, the algorithm is self sufficient and can work fairly using only 3 control parameters, a few modifications in other parameters can help in better detection of loops.
 
 ## Timeline and Deliverables
 
@@ -282,18 +292,19 @@ The two  main parts of the project Differential Rotation and Occult-2 algorithm'
 
 My exams will already have been over by the time community bonding period starts, hence I can start coding right away. Though, I will have a lot of things to look into before I really start to code. Hence, this period will compromise of both getting to know better about the codebase and about successfully implementing MGN and NAFE. I specifically focus on achieving the first task in this period itself, so that I can get a head-start and meet all my other tasks well before deadline.
 My aims during this period are:
-* Have the package repository setup, get **CI** and **documentation running**
-* Get more familiar with the codebase, especially **sunpy.coordinates** module
-* Start learning about **writing tests**, having a good hands-on experience before coding period starts
-* Have successfully  **implemented MGN** and **NAFE**
+
+- Have the package repository setup, get **CI** and **documentation running**
+- Get more familiar with the codebase, especially **sunpy.coordinates** module
+- Start learning about **writing tests**, having a good hands-on experience before coding period starts
+- Have successfully **implemented MGN** and **NAFE**
 
 Though, it may look a little ambitious, I am confident of achieving this, since MGN and NAFE have already been implemented upto a great extent, and only a few tasks are remaining to be covered, which consists of a good documentation and few test cases to cover the code well.
 
----------
+---
 
 #### Coding period begins
 
-----------
+---
 
 ### Week 1 (May 30 - Jun 5)
 
@@ -302,57 +313,60 @@ This week will be given to **convert sunpy.physics module to use sunpy.coordinat
 ### Week 2 - Week 3 (Jun 6 - Jun 19)
 
 During this 2 week period, my aims will be to:
-* Implement **image warping** for differential rotation
-* Add suitable **test cases**
+
+- Implement **image warping** for differential rotation
+- Add suitable **test cases**
 
 Since I am not very clear about how I will go forward with this, I have given a good 2 week window to implement this functionality.
 
-### Week 4  (Jun 20 - Jun 26)
+### Week 4 (Jun 20 - Jun 26)
 
 This week will act as a **buffer period** for the work done so far.
 
-* **Refining the work** done so far.
-* It is not necessary that everything goes as planned out and there might be unavoidable
-delays due to a nasty bug hidden from eyesight. My target in this week will be to put a
-firm pencils down on work done so far - **updating documentation** and **code cleanup**.
-* Adding any missing test cases and **bug fixing**
+- **Refining the work** done so far.
+- It is not necessary that everything goes as planned out and there might be unavoidable
+  delays due to a nasty bug hidden from eyesight. My target in this week will be to put a
+  firm pencils down on work done so far - **updating documentation** and **code cleanup**.
+- Adding any missing test cases and **bug fixing**
 
-----------
+---
 
 #### Phase 1 Evaluation
 
-----------
+---
 
 ### Week 5 (Jun 27 - Jul 3)
 
 My aims for this week are to:
-* Successfully implement **OCCULT-2 algorithm**
-* Ability to easily **extract coronal loops** and **store** them in the object
-* Plot the coronal loops back on a map (If time permits)
+
+- Successfully implement **OCCULT-2 algorithm**
+- Ability to easily **extract coronal loops** and **store** them in the object
+- Plot the coronal loops back on a map (If time permits)
 
 I have a well though out plan for implementing this algorithm, and it can be well achieved in a week. If time permits, we can also have the loops successfully plotted back on a map. Otherwise, this will get carry forwarded to next week.
 
 ### Week 6 - Week 7 (Jul 4 - Jul 17)
 
 This 2 week period will consist of finalizing the OCCULT-2 algorithm, with running and base difference also implemented. My aims for this period are:
-* Functionality to **plot the loops** back on the map
-* Implementing **running and base difference**
-* Writing suitable **test** cases
+
+- Functionality to **plot the loops** back on the map
+- Implementing **running and base difference**
+- Writing suitable **test** cases
 
 I have given a good 2 week time for this, since I still have to research on running and base difference and persistence transform.
 
-### Week 8  (Jul 18 - Jul 24)
+### Week 8 (Jul 18 - Jul 24)
 
 This week will act as a **buffer period** for the work done so far.
 
-* Complete any **left-over task** from the previous period.
-* Add relevant documentation and code - cleanup
+- Complete any **left-over task** from the previous period.
+- Add relevant documentation and code - cleanup
 
-----------
+---
 
 #### Phase 2 Evaluation
 
-----------
+---
 
 ### Week 9 - Week 10 (Jul 25 - Aug 7)
 
@@ -361,24 +375,25 @@ This 2 week period will consist of **wrapping up FLCT code**. The C code of FLCT
 ### Week 11 (Aug 8 - Aug 14)
 
 My aims for this week are to:
-* **Wrap** up complete FLCT code
-* Add suitable **documentation**
+
+- **Wrap** up complete FLCT code
+- Add suitable **documentation**
 
 ### Week 12 - Week 13 (Aug 15 - Aug 28)
 
 If everything goes well, I will have **achieved my target** till now. This 2 weeks and further, I will pick items from my wishlist to work upon. If any other improvements are needed which are even remotely connected to `sunkit-image`, I will be discussing it with mentors and picking it up. If not, I will be picking up a project or two that I have in mind.
 
----------
+---
 
 #### GSoC period ends
 
----------
+---
 
 Apart from the above mentioned schedule, I will be
 
-* Pushing code to my fork **daily** so that my mentors can evaluate and keep track of whatever work I am doing.
-* Blogging **every week** about the progress and related experiences in the said week so that mentors and others can get an overall summary of my week's work.
-* Send a PR to the main master branch, as soon as the code is ready and cleaned-up, preferably **before each evaluation deadline**.
+- Pushing code to my fork **daily** so that my mentors can evaluate and keep track of whatever work I am doing.
+- Blogging **every week** about the progress and related experiences in the said week so that mentors and others can get an overall summary of my week's work.
+- Send a PR to the main master branch, as soon as the code is ready and cleaned-up, preferably **before each evaluation deadline**.
 
 ## Software packages to be used
 
@@ -435,4 +450,5 @@ Yes, I am eligible to receive payments from Google. For any queries, clarificati
 [16]: https://postimg.org/image/l1iapirdx/
 [17]: http://solarmuri.ssl.berkeley.edu/~fisher/public/software/FLCT/C_VERSIONS/flct_1.01-1/doc/flct_technique.pdf
 [18]: http://solarmuri.ssl.berkeley.edu/~fisher/public/software/FLCT/C_VERSIONS/flct_1.01-1/source/flct.c
-***
+
+---

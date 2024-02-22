@@ -39,6 +39,8 @@ We have a [[GSoC Application template | GSoC: Student Application Template]], it
 
 ## Editions
 
+[[GSoC 2024]]
+
 [[GSoC 2023]]
 
 [[GSoC 2022]]

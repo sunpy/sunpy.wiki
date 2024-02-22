@@ -38,7 +38,7 @@ Therefore I think I am a good fit for this project.
 ## Design/Implementation
 
 The requirements mentioned in the [issue](https://github.com/sunpy/sunpy/issues/1939) are:
->
+
 > 1. Data is downloaded and cached to `$HOME/sunpy/data/...` when first needed.
 > 2. There is some validation that the data has been transferred correctly (sha hashes etc).
 > 3. There is a mechanism by which we can allow users to re-download data.
@@ -80,9 +80,9 @@ The flow of `require` would be:
 2. If exists, then proceed normally.
 3. If the file does not exist, the file will be downloaded from the URL.
 4. The hash of the file downloaded is computed and is checked with the provided hash.
-    If the hash matches, proceed normally.
-    If it does not match, retry from step 3 with the next mirror URL.
-    If there are no mirror URLs left, raise an `Exception`.
+   If the hash matches, proceed normally.
+   If it does not match, retry from step 3 with the next mirror URL.
+   If there are no mirror URLs left, raise an `Exception`.
 
 If the file has been updated on the server and the hash does not match the mentioned hash, an `Exception`
 is thrown.
@@ -119,11 +119,11 @@ The content of the metadata will be:
 
 - hash: hash of the file. (primary key)
 - filepath: Path to the file. (Ideally not the absolute path, so that the sunpy data dir can
-    be changed without conflicts)
+  be changed without conflicts)
 - last_modified: Modified datetime on the server (Not the downloaded file). This can be useful when
   using the function `skip_hash_check`. The file can be checked using the modified date of the
-    file on the server with the `last_modified` of the hashed file.
-    This can be easily achieved by getting `Last-Modified` from response headers and it is possible to get this without downloading the entire file.
+  file on the server with the `last_modified` of the hashed file.
+  This can be easily achieved by getting `Last-Modified` from response headers and it is possible to get this without downloading the entire file.
 - functions: The names of the functions using the file.
 
 The file can be stored under a directory which is named depending on the function (maybe function name).
@@ -158,11 +158,12 @@ One of the important things here is deciding on the method of storing cache.
 The next task is to start coding the skeleton of the remote data manager.
 
 I like to write tests with the code I write so some tests will be done with tasks itself.
-___
+
+---
 
 ### Coding Period Begins
 
-___
+---
 
 ### Week 1 (May 27 - June 2)
 
@@ -176,11 +177,11 @@ ___
 
 - Integrate the data manager with the cache.
 
-___
+---
 
 ### Phase 1 Evaluation
 
-___
+---
 
 ### Week 6-7 (June 25 - July 7)
 
@@ -194,11 +195,11 @@ ___
 
 - Implement parfive download by parts complete with tests and documentation.
 
-___
+---
 
 ### Phase 2 Evaluation
 
-___
+---
 
 ### Week 10 - Week 11 (July 23 - August 6)
 
@@ -211,11 +212,11 @@ ___
 - Add necessary developer documentation
 - Work on possible improvements to parfive
 
-___
+---
 
 ### Final Evaluation
 
-___
+---
 
 ## GSoC
 

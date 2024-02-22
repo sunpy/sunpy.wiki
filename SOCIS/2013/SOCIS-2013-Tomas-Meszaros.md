@@ -1,13 +1,11 @@
-Personal Details
-================
+# Personal Details
 
 - Name: Tomas Meszaros
 - Email: exo@tty.sk
 - IRC: examon (online most of the time at irc.freenode.net and irc.oftc.net)
 - GitHub: examon (<https://github.com/examon>)
 
-Background and Programming Experience
-=====================================
+# Background and Programming Experience
 
 I've graduated this year from the Slovak University of Technology with BSc. in Applied Informatics. I'm currently enrolled in Masaryk University (CZ, Brno) and planning to continue studying computer science.
 
@@ -17,8 +15,7 @@ I heavily rely on Git/GitHub and vim when I'm programming. Life so is much easie
 
 I'm long time Linux user (over 5 years now) so I'm programming on my Linux box. I've got experience with every major distribution and can fix almost every problem on my own.
 
-Project
-=======
+# Project
 
 I would like to work on the "Improvements to Map 3D classes". Currently, mapcube object represents series of spatially aligned images, but there is requirement for additional feature development (for example: being able to sort the Maps in the cube; image registration routine able to align images in the cube to a high degree of accuracy).
 
@@ -28,25 +25,23 @@ Furthermore, improvements to MapCube should include the possibility to store a M
 
 I'm still student and apparently got a lot of free time during this summer :-) so I'm willing to invest a lot of time into this project.
 
-Time Line
-=========
+# Time Line
 
-- ```Week 1-2:``` Research more about the problem and desired problem solution. Identify the required features and discuss with mentor/community potential approach and methods used for the development.
+- `Week 1-2:` Research more about the problem and desired problem solution. Identify the required features and discuss with mentor/community potential approach and methods used for the development.
 
-- ```Week 3-4:``` Get more familiar with the MapCube code. Design and implement "sort the Maps in the cube"  feature prototype.
+- `Week 3-4:` Get more familiar with the MapCube code. Design and implement "sort the Maps in the cube" feature prototype.
 
-- ```Week 5-6:``` Get feedback from mentor and community. Fix potential bugs, write tests and documentation for written code. Discuss design/implementation for "image registration routine upgrade" feature.
+- `Week 5-6:` Get feedback from mentor and community. Fix potential bugs, write tests and documentation for written code. Discuss design/implementation for "image registration routine upgrade" feature.
 
-- ```Week 7-8:``` Midterm review. Design and Implement "image registration routine upgrade". Get feedback, debug written code, write tests and documentation.
+- `Week 7-8:` Midterm review. Design and Implement "image registration routine upgrade". Get feedback, debug written code, write tests and documentation.
 
-- ```Week 9-10:``` Cleanup written code. Fix potential bug or write additional requested functionality by the community. Discuss approach for implementing "list<->np.ndarray conversion".
+- `Week 9-10:` Cleanup written code. Fix potential bug or write additional requested functionality by the community. Discuss approach for implementing "list<->np.ndarray conversion".
 
-- ```Week 11-12:``` Implement "list<->np.ndarray conversion". Get feedback, cleanup and document implementation. Design and implement prototype for "storing MapCube of CompositeMaps" feature.
+- `Week 11-12:` Implement "list<->np.ndarray conversion". Get feedback, cleanup and document implementation. Design and implement prototype for "storing MapCube of CompositeMaps" feature.
 
-- ```Week 13-14:``` Final review. Last code cleanup, write missing tests and documentation. Get feedback, implement missing parts or improve current code.
+- `Week 13-14:` Final review. Last code cleanup, write missing tests and documentation. Get feedback, implement missing parts or improve current code.
 
-Experience with SunPy
-=====================
+# Experience with SunPy
 
 I'm already familiar with the SunPy development workflow (Git/GitHub) although I'm not a long time SunPy user or developer.
 

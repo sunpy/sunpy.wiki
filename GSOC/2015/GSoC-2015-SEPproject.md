@@ -4,13 +4,13 @@
 
 ### Support for analysis of Solar Energetic Particles
 
-*Suggested Mentor(s):* [David Pérez-Suárez](http://github.com/dpshelio), Timo Laitinen (University of Central Lancashire)
+_Suggested Mentor(s):_ [David Pérez-Suárez](http://github.com/dpshelio), Timo Laitinen (University of Central Lancashire)
 
-*Difficulty:* Beginner
+_Difficulty:_ Beginner
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python.
+_Programming skills:_ Python.
 
 #### Description
 
@@ -37,13 +37,13 @@ lightcurve object and allow to perform the basic operations used when the data i
 These basic operations include:
 
 - Visualisation as time series, including changing the time or energy resolution.
-The SEP observations often suffer from low count-rates, and averaging over
-energy or time is needed.
+  The SEP observations often suffer from low count-rates, and averaging over
+  energy or time is needed.
 - Visualisation as energy spectrum. Combination of energies and integration over
-time is important also in this case.
+  time is important also in this case.
 - Visualisation of intensity ratios of different particle species.
-These ratios and their energy- and time-dependence is important for understanding
-the mechanisms behind the SEP acceleration for different SEP events.
+  These ratios and their energy- and time-dependence is important for understanding
+  the mechanisms behind the SEP acceleration for different SEP events.
 
 Ability of comparing the SEP observations with other light-curve type data,
 such as X-ray and in-situ observations (magnetic field and solar wind propecties
@@ -53,7 +53,7 @@ near the spacecraft) would also be very useful.
 
 ### ERNE
 
-ERNE data can be download as a 2-hour resolution Carrington rotation sets.  They are available at the srl server, and have file names of type
+ERNE data can be download as a 2-hour resolution Carrington rotation sets. They are available at the srl server, and have file names of type
 
 - <http://srl.utu.fi/erne_data/carrot/1906/cr1906p.txt>
 - <http://srl.utu.fi/erne_data/carrot/1906/cr1906a.txt>
@@ -92,34 +92,34 @@ Ace data seems to be available as HDF files, at:
 ## Visualisation
 
 - [This figure](http://www.aanda.org/articles/aa/full_html/2009/13/aa11386-08/img7.gif)
- ([Al-Sawad et al., 2009](http://dx.doi.org/10.1051/0004-6361/200811386))
- shows an example of a simple visualisation where in the top part
- there are some energy channels, and a He/p ratio, and magnetic field
- data (from a different instrument not available yet from SunPy).
- In the bottom part, the SEP data is combined with X-ray fluxes
- (from GOES spacecraft).
+  ([Al-Sawad et al., 2009](http://dx.doi.org/10.1051/0004-6361/200811386))
+  shows an example of a simple visualisation where in the top part
+  there are some energy channels, and a He/p ratio, and magnetic field
+  data (from a different instrument not available yet from SunPy).
+  In the bottom part, the SEP data is combined with X-ray fluxes
+  (from GOES spacecraft).
 
 - The top panel in this
- [[other figure|GSoC-2015-SEPproject_GomezHerrero2015.png]],
- [Gomez-Herrero et al. (2015)](http://dx.doi.org/10.1088/0004-637X/799/1/55)
- shows in the top panel, lots of energies, and in the bottom,
- isotope intensity ratios.
- In some cases it would be useful to compare STEREO A/B and SOHO
- observations to compare fluxes and timings.
+  [[other figure|GSoC-2015-SEPproject_GomezHerrero2015.png]],
+  [Gomez-Herrero et al. (2015)](http://dx.doi.org/10.1088/0004-637X/799/1/55)
+  shows in the top panel, lots of energies, and in the bottom,
+  isotope intensity ratios.
+  In some cases it would be useful to compare STEREO A/B and SOHO
+  observations to compare fluxes and timings.
 
 - [Reames (1999)](http://dx.doi.org/10.1023/A:1005105831781) shows
- [[a visualisation for the spectra|GSoC-2015-SEPproject_Reames1999.png]].
- Also a spectrum of the elemental intensity ratios would be
- very interesting.
+  [[a visualisation for the spectra|GSoC-2015-SEPproject_Reames1999.png]].
+  Also a spectrum of the elemental intensity ratios would be
+  very interesting.
 
 ## Operations
 
 - **simple average**:
- If you have a energy band: 10-15 MeV, and 15-20 MeV.  "Simple average"
- for energy binning means to add them together and divide it by two.
+  If you have a energy band: 10-15 MeV, and 15-20 MeV. "Simple average"
+  for energy binning means to add them together and divide it by two.
 
 - **Weigh channels with energy bin widths**:
- The channels are usually more or less logarithmically spaced.
- This could be improved by taking into account the
- spectrum in the weighing and calculating also the weighted energy
- point.
+  The channels are usually more or less logarithmically spaced.
+  This could be improved by taking into account the
+  spectrum in the weighing and calculating also the weighted energy
+  point.

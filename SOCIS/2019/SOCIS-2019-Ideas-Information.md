@@ -12,8 +12,9 @@ python, image processing and machine learning.
 ## The Data
 
 [Sunspotter](http://sunspotter.org/) collected lot of data on two campaigns:
- - [All-clear](https://doi.org/10.5281/zenodo.1478965)
- - [14 years](https://doi.org/10.5281/zenodo.1478971)
+
+- [All-clear](https://doi.org/10.5281/zenodo.1478965)
+- [14 years](https://doi.org/10.5281/zenodo.1478971)
 
 Each dataset contains information about the date and location of each active
 region used in the project and how it was classified by the volunteers. The
@@ -23,14 +24,14 @@ provided a score.
 
 The All-clear dataset was also used on a [comparison on flare forecasting](https://doi.org/10.3847/0004-637X/829/2/89).
 
-
 ## SunPy and Sunspotter
 
 This project will use different aspects of SunPy:
-  - [Fido to find and download data](http://docs.sunpy.org/en/stable/guide/acquiring_data/fido.html)
-  - [Query solar features archives like HEK](http://docs.sunpy.org/en/stable/guide/acquiring_data/hek.html)
-  - [Work with coordinates](http://docs.sunpy.org/en/stable/guide/units-coordinates.html)
-  - [Visualise data](http://docs.sunpy.org/en/stable/guide/plotting.html)
+
+- [Fido to find and download data](http://docs.sunpy.org/en/stable/guide/acquiring_data/fido.html)
+- [Query solar features archives like HEK](http://docs.sunpy.org/en/stable/guide/acquiring_data/hek.html)
+- [Work with coordinates](http://docs.sunpy.org/en/stable/guide/units-coordinates.html)
+- [Visualise data](http://docs.sunpy.org/en/stable/guide/plotting.html)
 
 while using them we may find new needs that the above is not covering and
 hopefully we can improve them on the way.
@@ -66,7 +67,6 @@ it looks more complex. Does this data show that?
 - Graph classification scheme vs flares (data available on the database)
 - Unsupervised clustering on the images and or AR properties as detected by SMART
 - Neural Network model to produce a classification based on the database ranking.
-
 
 # Expand the scope of solarbextrapolation
 

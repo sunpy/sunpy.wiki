@@ -34,7 +34,7 @@ Sub-organizations like SunPy are developing free alternative tools to the SolarS
 
 This project involves analysing the data obtained from prominent observatories and instruments and I wish to continue it further to build something concrete for the use of masses. The realization that anyone can analyse solar data from anywhere, profoundly attracted me the most.
 
-Currently I am working on Space Telescope Science Institute, Maryland (STScI) project, 3D-HST data extractor and API interface with Dr. Ivelina Momcheva (Mentor) and Mr. Ayush Yadav (full stack developer). During this project I worked on development of new API endpoints for single object search and developed a web interface for displaying the information of the objects in the catalogue. I also used various libraries like Astropy, Numpy, and Matplotlib to provide a stamp size picture of the object from actual 3D-HST observations from FITS files (see example). Other tasks involved using jQuery for real-time JSON requests, and querying cone-search, near-position and object search from database. The project is still under development which can be visited here and will soon be made open source. I used Python, Javascript, AJAX, Flask and PostgreSQL in this project. This set of skills align with  the SunPy project requirements. I think my hands-on experience with Python libraries, intermediate front-end development and relational database will help me in better understanding and to attain the objectives of the project.
+Currently I am working on Space Telescope Science Institute, Maryland (STScI) project, 3D-HST data extractor and API interface with Dr. Ivelina Momcheva (Mentor) and Mr. Ayush Yadav (full stack developer). During this project I worked on development of new API endpoints for single object search and developed a web interface for displaying the information of the objects in the catalogue. I also used various libraries like Astropy, Numpy, and Matplotlib to provide a stamp size picture of the object from actual 3D-HST observations from FITS files (see example). Other tasks involved using jQuery for real-time JSON requests, and querying cone-search, near-position and object search from database. The project is still under development which can be visited here and will soon be made open source. I used Python, Javascript, AJAX, Flask and PostgreSQL in this project. This set of skills align with the SunPy project requirements. I think my hands-on experience with Python libraries, intermediate front-end development and relational database will help me in better understanding and to attain the objectives of the project.
 
 ## Current Progress
 
@@ -46,60 +46,60 @@ Currently I am working on Space Telescope Science Institute, Maryland (STScI) pr
 
 ### May 5 - May 30: Community Bonding
 
-* To familiarize myself with the code and implementation of AstroPy and SunPy along with Flask framework.
-* To study testing, documentation (Docstring Convention) and coding standards that Open Astronomy follows.
-* To be in constant touch with my mentor and discuss and finalize on any modifications in the roadmap for the project.
-* To standardize all the documentation requirements.
+- To familiarize myself with the code and implementation of AstroPy and SunPy along with Flask framework.
+- To study testing, documentation (Docstring Convention) and coding standards that Open Astronomy follows.
+- To be in constant touch with my mentor and discuss and finalize on any modifications in the roadmap for the project.
+- To standardize all the documentation requirements.
 
 ### May 30 - June 10: Student works on their project
 
-* To list all the features and objectives.
-* To get review and feedback on the list prepared.
-* To classify features based on accessibility and different parts of SunPy used.
-* To finalize initial website front-end wireframe from mentors.
-* To discuss and decide database structure and design to store missing data sources and solar image metadata.
-* To get review and feedback from the mentors.
-* To identify all the work to be done and finalize the timeline.
+- To list all the features and objectives.
+- To get review and feedback on the list prepared.
+- To classify features based on accessibility and different parts of SunPy used.
+- To finalize initial website front-end wireframe from mentors.
+- To discuss and decide database structure and design to store missing data sources and solar image metadata.
+- To get review and feedback from the mentors.
+- To identify all the work to be done and finalize the timeline.
 
 ### June 11 - June 25
 
-* To set up project virtual environment and install all required libraries using PIP.
-* To set up database and start writing scripts to add missing data sources like DISCOVR.
-* To start flask web application development and create static and template files following modular schema.
-* To be in constant touch with my mentor and discuss and finalize on any modifications in the roadmap for the project.
-* To standardize all the documentation requirements.
+- To set up project virtual environment and install all required libraries using PIP.
+- To set up database and start writing scripts to add missing data sources like DISCOVR.
+- To start flask web application development and create static and template files following modular schema.
+- To be in constant touch with my mentor and discuss and finalize on any modifications in the roadmap for the project.
+- To standardize all the documentation requirements.
 
 ### June 26 - June 30: First Evaluations
 
 ### July 1 - July 15: Students continue coding
 
-* To work on displaying latest images and solar data using SunPy and other libraries.
-* To work on real time solar data by using jQuery AJAX and plugins to visualize data.
-* To write database queries to store these metadata of the images.
-* To write separate error handling modules.
+- To work on displaying latest images and solar data using SunPy and other libraries.
+- To work on real time solar data by using jQuery AJAX and plugins to visualize data.
+- To write database queries to store these metadata of the images.
+- To write separate error handling modules.
 
 ### July 15 - July 24
 
-* To continue developing endpoints using parts of SunPy library.
-* To improve web application to meet wireframe.
-* To complete data validations, error handling and testing.
-* To seek review and feedback.
-* To complete any missing documentation requirements.
+- To continue developing endpoints using parts of SunPy library.
+- To improve web application to meet wireframe.
+- To complete data validations, error handling and testing.
+- To seek review and feedback.
+- To complete any missing documentation requirements.
 
 ### July 24- July 28: Second Evaluations
 
 ### July 28 - August 10: Students continue coding
 
-* To improve the required features to meet specifications desired.
-* To work on visualization annotations.
-* To improve front-end to make it more user friendly.
-* To complete documentation for each of the features developed.
+- To improve the required features to meet specifications desired.
+- To work on visualization annotations.
+- To improve front-end to make it more user friendly.
+- To complete documentation for each of the features developed.
 
 ### August 11 - August21
 
-* Buffer time has been kept for any unpredictable delay.
-* August 21 - August 18: Students Submit Code and Evaluations
-* August 29 - September: Mentors Submit Final Evaluations
+- Buffer time has been kept for any unpredictable delay.
+- August 21 - August 18: Students Submit Code and Evaluations
+- August 29 - September: Mentors Submit Final Evaluations
 
 ## Participation
 
@@ -111,21 +111,21 @@ Currently I am working on Space Telescope Science Institute, Maryland (STScI) pr
 
 **Preferred working hours: (Indian Standard Time)**
 
-  5PM to 3AM : Before June 10
+5PM to 3AM : Before June 10
 
-  10AM to 11PM : June 10 - August 05
+10AM to 11PM : June 10 - August 05
 
-  5PM to AM : After August 05
+5PM to AM : After August 05
 
 **Other commitments:**
 
-  Before June 02 : College will take 15 hours per week
+Before June 02 : College will take 15 hours per week
 
-  June 02 - June 09 : Final semester examination
+June 02 - June 09 : Final semester examination
 
-  June 10 - August 05 : Summer break and no other commitments
+June 10 - August 05 : Summer break and no other commitments
 
-  After August 05 : College will take 15 hours per week
+After August 05 : College will take 15 hours per week
 
 ### Github issues and pull requests
 

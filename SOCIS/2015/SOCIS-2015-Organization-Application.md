@@ -4,9 +4,11 @@
 Application deadline: April 15th
 
 ## Project Name
+
 SunPy
 
 ## Project description
+
 _Describe in a few word your open-source project, why you would like to participate
 to SOCIS and what you hope to gain by participating._
 
@@ -17,7 +19,7 @@ data analysis.
 We envision it as an alternate choice to the ''de facto'' standard library
 [SolarSoft](http://www.mssl.ucl.ac.uk/surf/sswdoc/solarsoft/) (SSW) that is widely
 used within the solar community.
-SSW is based on the  [Interactive Data Language](http://www.ittvis.com/language/en-us/productsservices/idl.aspx) (IDL)
+SSW is based on the [Interactive Data Language](http://www.ittvis.com/language/en-us/productsservices/idl.aspx) (IDL)
 programming environment, which is propriety software, with costly recurring licensing fees.
 Since SSW is built with IDL, it limits the access to solar data analysis to those
 people and institutions who can afford the license fees and makes it difficult for
@@ -35,6 +37,7 @@ by incorporating new functionality, but it will also promote our efforts in the
 solar physics community and thereby attract new contributors.
 
 ## Space relevance
+
 _Describe your project´s connection with space activities._
 
 The study of solar physics, space weather and other related sciences often
@@ -136,12 +139,13 @@ The student's progress will be evaluated and the project mentor will be responsi
 for folding the existing code into the SunPy project.
 
 ## Interaction with students during and after the program
+
 _How do you plan to encourage the students to interact with your project's community
 before, during and after SOCIS? How are you going to ensure your students' continued
 involvement with the project after SOCIS concludes?_
 
 During the program, the students will be encouraged to actively participate in
-community discussions through our mail list and/or forum.  We will also require
+community discussions through our mail list and/or forum. We will also require
 students to write weekly posts on his/her own blog and feature articles in the
 project's [blog](http://www.sunpy.org/blog/) describing the status of their work.
 This will give visibility to their work to all members of the project, and
@@ -164,7 +168,6 @@ Thanks to such experience he has been hired as a summer student during the two
 following summers (2012 and 2013) by European research institutes related with
 space physics. Hopefully, last year SOCIS student get hired by another research institution.
 
-
 ## Mailing list(s):
 
 [Users](https://groups.google.com/forum/?hl=en#!forum/sunpy) and
@@ -175,7 +178,8 @@ space physics. Hopefully, last year SOCIS student get hired by another research 
 Mailing list.
 
 ## IRC channel(s)
- #sunpy at Freenode.net
+
+#sunpy at Freenode.net
 
 ## Additional notes:
 

@@ -43,52 +43,52 @@ We'll try to generally adhere to the Google Manuals to avoid repetition, but her
 
 You'll establish a personal rhythm with your mentors, but please bear the following points in mind:
 
-* Chat
+- Chat
 
-    You must join our IM room [here](https://matrix.to/#/#sunpy:openastronomy.org), and feel free to ask for help.
-    You can start a group for the project with all the mentors as well.
-    Remember to make issues for any big bugs or design decisions, as chat logs are transient.
+  You must join our IM room [here](https://matrix.to/#/#sunpy:openastronomy.org), and feel free to ask for help.
+  You can start a group for the project with all the mentors as well.
+  Remember to make issues for any big bugs or design decisions, as chat logs are transient.
 
-* Videoconferencing
+- Videoconferencing
 
-    Every week on a wednesday at 16:00 UTC or 17:00 UTC (depending on daylight saving), [we have a developer meeting](https://sunpy.org/jitsi).
-    We expect all students to show up for these meetings (barring any issues) to discuss what they have done since the last meeting.
-    You might have smaller meetings with your mentors often throughout the project life cycle.
+  Every week on a wednesday at 16:00 UTC or 17:00 UTC (depending on daylight saving), [we have a developer meeting](https://sunpy.org/jitsi).
+  We expect all students to show up for these meetings (barring any issues) to discuss what they have done since the last meeting.
+  You might have smaller meetings with your mentors often throughout the project life cycle.
 
-* Writing code
+- Writing code
 
-    All code must be to a high standard, documented and well-commented, and accompanied by a unit test (where applicable).
-    We use GitHub for our source control, with a Git Flow-like branching model.
-    New work is done in personal forked repository branches, periodically merged into the upstream master branch when it appears stable.
+  All code must be to a high standard, documented and well-commented, and accompanied by a unit test (where applicable).
+  We use GitHub for our source control, with a Git Flow-like branching model.
+  New work is done in personal forked repository branches, periodically merged into the upstream master branch when it appears stable.
 
-    You should follow a similar model - treat github.com/sunpy/sunpy as upstream and work on a branch your own fork, i.e. github.com/yourusername/sunpy, merging (or PRing for existing projects) periodically.
-    Remember, pushed commits (to your own repository) prove you're alive and working on the project!
+  You should follow a similar model - treat github.com/sunpy/sunpy as upstream and work on a branch your own fork, i.e. github.com/yourusername/sunpy, merging (or PRing for existing projects) periodically.
+  Remember, pushed commits (to your own repository) prove you're alive and working on the project!
 
-* Project Management
+- Project Management
 
-    You do need a work plan!
-    Make sure you and your mentor have a good idea of what the deliverables are.
-    It's okay not to use the work plan from your proposal, but you and your mentor(s) will need to agree to any changes.
-    You'll want to schedule regular meetings with your mentor.
+  You do need a work plan!
+  Make sure you and your mentor have a good idea of what the deliverables are.
+  It's okay not to use the work plan from your proposal, but you and your mentor(s) will need to agree to any changes.
+  You'll want to schedule regular meetings with your mentor.
 
-* Time commitment / Missed days
+- Time commitment / Missed days
 
-    From the Google Manual:
+  From the Google Manual:
 
         GSoC needs an investment of about 18 hours a week.
 
-    If you know in advance that you'll need to take a couple of days of vacation/break during the Summer of Code, you should communicate that with your mentor beforehand and plan to make up for lost days.
+  If you know in advance that you'll need to take a couple of days of vacation/break during the Summer of Code, you should communicate that with your mentor beforehand and plan to make up for lost days.
 
-* Outreach
+- Outreach
 
-    We'd love to host blog posts (which you can do on the SunPy website) about yourself, the work you're planning to do, or work you have done.
-    Equally, if you're tweeting or blogging on a personal blog and would like us to link to it / mention you / etc., poke your mentor and we'll give you a shout-out on the SunPy website or Twitter page.
+  We'd love to host blog posts (which you can do on the SunPy website) about yourself, the work you're planning to do, or work you have done.
+  Equally, if you're tweeting or blogging on a personal blog and would like us to link to it / mention you / etc., poke your mentor and we'll give you a shout-out on the SunPy website or Twitter page.
 
-* Final Report
+- Final Report
 
-    Each student will write up their project.
-    The length and detail vary a great deal from project to project.
-    Please coordinate with your mentor.
-    We've had short blog posts that simply describe the project and provide links to the repository.
-    Others have created detailed tutorials to use their software, and we've had others who wrote entire papers!
-    This final report can be a blog post or a standalone site on GitHub.
+  Each student will write up their project.
+  The length and detail vary a great deal from project to project.
+  Please coordinate with your mentor.
+  We've had short blog posts that simply describe the project and provide links to the repository.
+  Others have created detailed tutorials to use their software, and we've had others who wrote entire papers!
+  This final report can be a blog post or a standalone site on GitHub.

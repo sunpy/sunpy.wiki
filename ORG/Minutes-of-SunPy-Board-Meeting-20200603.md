@@ -10,11 +10,11 @@
 
 **Agenda:**
 
-* Board Roles
-* Vision statement
-* Process improvement for board structure
-* Roadmap Process is missing
-* Other Business
+- Board Roles
+- Vision statement
+- Process improvement for board structure
+- Roadmap Process is missing
+- Other Business
 
 ### Meeting Notes
 
@@ -64,10 +64,10 @@ The SunPy roadmap process is not well defined. Jack said he would “take a stab
 
 **Other Business:**
 
-*Github sponsors:*
+_Github sponsors:_
 
 Board agrees to sign up for it. David agrees to work through process.
 
-*Affiliated package liaison:*
+_Affiliated package liaison:_
 
 This does not necessarily need to be overseen or approved by the Board. This is more of an action on the executive side, but Stuart is happy to discuss it with the Board.

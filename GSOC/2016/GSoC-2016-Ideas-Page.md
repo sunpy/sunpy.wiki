@@ -1,19 +1,19 @@
 ---
 layout: default
-title:  "Ideas for SunPy"
+title: "Ideas for SunPy"
 show_main: false
 ideas_team: SunPy
 ---
 
 ### Lightcurve Refactor
 
-*Suggested Mentor(s):* [Stuart Mumford](http://github.com/Cadair), [Dan Ryan](https://github.com/DanRyanIrish), [Andrew Inglis](https://github.com/aringlis), [Jack Ireland](https://github.com/wafels)
+_Suggested Mentor(s):_ [Stuart Mumford](http://github.com/Cadair), [Dan Ryan](https://github.com/DanRyanIrish), [Andrew Inglis](https://github.com/aringlis), [Jack Ireland](https://github.com/wafels)
 
-*Difficulty:* Beginner
+_Difficulty:_ Beginner
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python
+_Programming skills:_ Python
 
 #### Description
 
@@ -46,13 +46,13 @@ A successful proposal for this project will demonstrate that the applicant has u
 
 ### Improvements to the SunPy Database
 
-*Suggested Mentor(s):* [Stuart Mumford](http://github.com/Cadair), [Simon Liedtke](http://github.com/derdon), [Steven Christe](http://github.com/ehsteve)
+_Suggested Mentor(s):_ [Stuart Mumford](http://github.com/Cadair), [Simon Liedtke](http://github.com/derdon), [Steven Christe](http://github.com/ehsteve)
 
-*Difficulty:* Intermediate
+_Difficulty:_ Intermediate
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python, some database design knowledge would be helpful.
+_Programming skills:_ Python, some database design knowledge would be helpful.
 
 #### Description
 
@@ -82,13 +82,13 @@ There are various other maintenance tasks which need undertaking (<https://githu
 
 ### Real time data access and visualisation tools
 
-*Suggested Mentor(s):* [David Perez-Suarez](http://github.com/dpshelio), [Jack Ireland](https://github.com/wafels)
+_Suggested Mentor(s):_ [David Perez-Suarez](http://github.com/dpshelio), [Jack Ireland](https://github.com/wafels)
 
-*Difficulty:* Beginner-Intermediate
+_Difficulty:_ Beginner-Intermediate
 
-*Astronomy knowledge needed:* none
+_Astronomy knowledge needed:_ none
 
-*Programming skills:* Python
+_Programming skills:_ Python
 
 #### Description
 
@@ -123,13 +123,13 @@ the project.
 
 ### Implementing AIA response functions in SunPy
 
-*Suggested Mentor(s):* [Drew Leonard](https://github.com/drewleonard42), [Will Barnes](https://github.com/wtbarnes)
+_Suggested Mentor(s):_ [Drew Leonard](https://github.com/drewleonard42), [Will Barnes](https://github.com/wtbarnes)
 
-*Difficulty:* Beginner
+_Difficulty:_ Beginner
 
-*Astronomy knowledge needed:* Some knowledge of coronal emission processes would be beneficial
+_Astronomy knowledge needed:_ Some knowledge of coronal emission processes would be beneficial
 
-*Programming skills:* Python.
+_Programming skills:_ Python.
 
 #### Description
 
@@ -159,29 +159,29 @@ Familiarity with CHIANTI, ChiantiPy and SSW's implementation of the response fun
 
 ### GUI to use LCT tools
 
-*Suggested Mentor(s):* [Jose Iván Campos Rozo](https://github.com/Hypnus1803) (National Astronomical Observatory, National University of Colombia), Santiago Vargas Domínguez (National Astronomical Observatory, National University of Colombia), [David Pérez Suárez](https://github.com/dpshelio).
+_Suggested Mentor(s):_ [Jose Iván Campos Rozo](https://github.com/Hypnus1803) (National Astronomical Observatory, National University of Colombia), Santiago Vargas Domínguez (National Astronomical Observatory, National University of Colombia), [David Pérez Suárez](https://github.com/dpshelio).
 
-*Difficulty:* Intermediate
+_Difficulty:_ Intermediate
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python, basic knowledge of qt4, pyqt4, qt designer
+_Programming skills:_ Python, basic knowledge of qt4, pyqt4, qt designer
 
 #### Description
 
-The Local Correlation Tracking (LCT, November & Simon, 1988) technique is a robust method used to study the dynamics of structures in a time series of images. By tracking pixel displacements, using a correlation window, LCT can determine proper motions and generate flow maps of horizontal velocities. This procedure is used to study the dynamics of plasma in the solar photosphere at different spatial scales, e.g the analysis of granular and supergranular convective cells, meridional flows, etc. A widget implemented in Python was developed. It generates a user-friendly graphical user interface (GUI) to control various parameters for the process of calculating flow maps of proper motions for a series of filtergrams (data cube). Our purpose is to implement this tool in Sunpy using its structure and to improve it with some more options, i.e. masks, statistics, histograms, contours and multi-plots. Although an initial version is already developed, our proposal is to focus on the efficient integration of the code in the  SunPy libraries. The code (without widget files yet) is <https://github.com/Hypnus1803/flow_maps>
+The Local Correlation Tracking (LCT, November & Simon, 1988) technique is a robust method used to study the dynamics of structures in a time series of images. By tracking pixel displacements, using a correlation window, LCT can determine proper motions and generate flow maps of horizontal velocities. This procedure is used to study the dynamics of plasma in the solar photosphere at different spatial scales, e.g the analysis of granular and supergranular convective cells, meridional flows, etc. A widget implemented in Python was developed. It generates a user-friendly graphical user interface (GUI) to control various parameters for the process of calculating flow maps of proper motions for a series of filtergrams (data cube). Our purpose is to implement this tool in Sunpy using its structure and to improve it with some more options, i.e. masks, statistics, histograms, contours and multi-plots. Although an initial version is already developed, our proposal is to focus on the efficient integration of the code in the SunPy libraries. The code (without widget files yet) is <https://github.com/Hypnus1803/flow_maps>
 
-*Expected Outcomes:* To integrate efficiently the code in SunPy libraries.
+_Expected Outcomes:_ To integrate efficiently the code in SunPy libraries.
 
 ### SunPy Gallery, Docs, Website Upgrades
 
-*Suggested Mentor(s):* [Stuart Mumford](http://github.com/Cadair), [Steven Christe](https://github.com/ehsteve),
+_Suggested Mentor(s):_ [Stuart Mumford](http://github.com/Cadair), [Steven Christe](https://github.com/ehsteve),
 
-*Difficulty:* Beginner
+_Difficulty:_ Beginner
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python
+_Programming skills:_ Python
 
 #### Description
 

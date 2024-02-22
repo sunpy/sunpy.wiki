@@ -22,13 +22,13 @@ I am a Physics MSc student who is interested in computational physics. My curren
 
 Well known programming languages, toolkits, etc...:
 
-* python (and several important libraries like scipy, numpy, matplotlib, plotly, etc...)
-* c++
-* c
-* OpenCl
-* Qt
-* Bash
-* Java
+- python (and several important libraries like scipy, numpy, matplotlib, plotly, etc...)
+- c++
+- c
+- OpenCl
+- Qt
+- Bash
+- Java
 
 For my everyday work I use Arch Linux. I have now more than 8 years experience with programming and I countinously train myself in this field beside the university. I am required to use python everyday because of the university. Some courses required to get to know to anaconda and jupyter notebook as well. I also had signal processing courses and laboratories before. I am also experienced with git and svn.
 
@@ -48,7 +48,7 @@ For this, several algorithms and techniques have been created: Model fitting, in
 
 Tasks in order:
 
-1. Creating a new package for synthesis tools and algorithms:  e.g. _SunPy synthesis_ (based on the current structure of the API)
+1. Creating a new package for synthesis tools and algorithms: e.g. _SunPy synthesis_ (based on the current structure of the API)
 1. Developing tools to be capable to display the data before any modification
 1. Implementing the iterative CLEAN method (with proper documentation as it in the coding guide line) in the way like it is described in 4 points in the original article
 1. Integrating the result images with `sunpy.map.Map`
@@ -67,15 +67,15 @@ For the above outlined package at least one numerical scientific library would b
 
 Because I am new to the code base of SunPy I would like to spend the first week with playing around with it, making little experiments, etc.
 
-* **Week 2:** Start to work on the misc part of the task
-* **Week 3-4:** Start to work on the implementation of CLEAN
-* **Week 5-6:** Creating test cases, validating the results, updating the documentation with several examples
-* **Week 7:** Start to investigate a new algorithm
-* **Week 8-9:** Implement it
-* **Week 10:** Creating test cases and validating the results
-* **Week 11-12:** Buffer weeks - in case of something unexpected happens during the previous weeks. If everything is fine a new algorithm at least have to be started.
+- **Week 2:** Start to work on the misc part of the task
+- **Week 3-4:** Start to work on the implementation of CLEAN
+- **Week 5-6:** Creating test cases, validating the results, updating the documentation with several examples
+- **Week 7:** Start to investigate a new algorithm
+- **Week 8-9:** Implement it
+- **Week 10:** Creating test cases and validating the results
+- **Week 11-12:** Buffer weeks - in case of something unexpected happens during the previous weeks. If everything is fine a new algorithm at least have to be started.
 
 ### Before known occupations
 
-* In middle July I will be on a vacation for less then one week.
-* I am going to be on a conference at the beginning of August for one week.
+- In middle July I will be on a vacation for less then one week.
+- I am going to be on a conference at the beginning of August for one week.

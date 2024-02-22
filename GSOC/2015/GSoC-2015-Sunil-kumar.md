@@ -2,15 +2,16 @@
 
 ## Student Information
 
-| Contact Field | Information |
-| :-----------: | :---------- |
-| Name | Sunil Kumar|
-| Time zone | UTC +5:30 |
-| IRC handle | sun_sam@irc.freenode.net |
-| Github | sunilk747, Sunil Kumar |
-| Blog | |
+| Contact Field | Information              |
+| :-----------: | :----------------------- |
+|     Name      | Sunil Kumar              |
+|   Time zone   | UTC +5:30                |
+|  IRC handle   | sun_sam@irc.freenode.net |
+|    Github     | sunilk747, Sunil Kumar   |
+|     Blog      |                          |
 
 ## Abstract
+
 Currently sunpy does not have the functionality to process and analyze the SEPs data. There are some instruments ( ERNE, ACE, STEREO) available for the observation of SEPs. This project aims to add support of these instruments to sunpy. Doing so makes sunpy able to access more solar data, as well as adding more functionality to the existing SunPy.
 
 ## Project Background and Idea
@@ -33,8 +34,8 @@ the visualization operation.
 
 The first approach will be adding class for each instrument. These classes will be inherited from superclass `lightcurve.py`. These classes will include methods for parsing of downloaded files which are generally present in txt, csv or cdf format and then convert the fetched data into a light curve object. These classes will use `UnifiedDownloader` for downloading files. Then a module for each instrument will be added in `sunpy.instr` which will include the following methods:
 
-* Methods for visualization operation such as visualization as time series, visualization as energy spectrum.
-* Methods for numerical calculations such as calculation of intensity ratios of different particles and their      dependency on time and energy, simple average and energy channel binning by average.
+- Methods for visualization operation such as visualization as time series, visualization as energy spectrum.
+- Methods for numerical calculations such as calculation of intensity ratios of different particles and their dependency on time and energy, simple average and energy channel binning by average.
 
 ## Timeline
 
@@ -52,7 +53,7 @@ Write classes for the remaining two instruments which would be similar to the fi
 
 **JUNE 22 - JULY 5(2 weeks)**
 
-Add module for each instrument in `sunpy.instr` which will include  methods for performing the basic operations like calculation of intensity ratios of different particles, their dependency on time and energy and comparison with other lightcurves data.**JUNE 26 - JULY 3 (Midterm Evaluation).**
+Add module for each instrument in `sunpy.instr` which will include methods for performing the basic operations like calculation of intensity ratios of different particles, their dependency on time and energy and comparison with other lightcurves data.**JUNE 26 - JULY 3 (Midterm Evaluation).**
 
 **JULY 6 - JULY 12(1 week)**
 
@@ -80,9 +81,10 @@ Finalise everything, solve any bug that might arise, document all my work and ma
 Buffer Time.
 
 ## Code Samples
+
 Though not for SunPy, but I have added a error message for Astropy. Very soon I will submit my first PR for SunPy.
 
-* [Error message](https://github.com/astropy/astropy/pull/3426)
+- [Error message](https://github.com/astropy/astropy/pull/3426)
 
 ## Additional Information
 

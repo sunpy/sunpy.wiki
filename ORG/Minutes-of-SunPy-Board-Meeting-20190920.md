@@ -33,11 +33,12 @@ External package/Instrument team/Affiliated package liaison?<BR>
 
 ### Actions
 
-* Update SEP to express that affiliated package is the preferred way to integrate compliant, instrument-specific (or instrument-task-specific) packages into SunPy.
-- Create more user friendly documentation on affiliated packages (how, why, who), standardize application process. Create a conda channel?
-- Create an Instrument Team sub-Committee - monthly meetings? Include board members with different expertise.
+- Update SEP to express that affiliated package is the preferred way to integrate compliant, instrument-specific (or instrument-task-specific) packages into SunPy.
 
-***
+* Create more user friendly documentation on affiliated packages (how, why, who), standardize application process. Create a conda channel?
+* Create an Instrument Team sub-Committee - monthly meetings? Include board members with different expertise.
+
+---
 
 **Topic 2:Community Roles Proposal:**
 
@@ -72,12 +73,13 @@ Raises question of how to allocate SPD grant.
 
 ### Actions
 
-* Bin to get a letter from the SPD board about what is expected to be done with the SPD money.
-- Add Ombudsperson and Diversity and Inclusion Lead
-- Steven to create a board subcommittee and roles document. Should not be an SEP!
-- Draft responsibilities for Instrument Team Liaison
+- Bin to get a letter from the SPD board about what is expected to be done with the SPD money.
 
-***
+* Add Ombudsperson and Diversity and Inclusion Lead
+* Steven to create a board subcommittee and roles document. Should not be an SEP!
+* Draft responsibilities for Instrument Team Liaison
+
+---
 
 **Topic 3: Proposal Preparation**
 
@@ -93,7 +95,8 @@ This could/should be the first in an evolving series.
 
 ### Actions
 
-* Start SunPy webinar series
-- Add webpage about webinars
+- Start SunPy webinar series
 
-***
+* Add webpage about webinars
+
+---

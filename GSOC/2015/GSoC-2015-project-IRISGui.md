@@ -1,12 +1,12 @@
 ### IRIS, 4D Cubes and GUI
 
-*Suggested Mentors:* [Steven Christe](http://github.com/ehsteve) (NASA GSFC, SunPy), [Nabil Freij](https://github.com/nabobalis) (Sheffield University)
+_Suggested Mentors:_ [Steven Christe](http://github.com/ehsteve) (NASA GSFC, SunPy), [Nabil Freij](https://github.com/nabobalis) (Sheffield University)
 
-*Difficulty:* Intermediate to Expert
+_Difficulty:_ Intermediate to Expert
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python and basic knowledge of GUI design.
+_Programming skills:_ Python and basic knowledge of GUI design.
 
 #### Description
 

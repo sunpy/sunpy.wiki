@@ -12,15 +12,15 @@
 
 ### Basic Information
 
-* Name - Yash Sharma
-* University - IIT Kharagpur
-* Major  - Integrated BS-MS in Mathematics and Computing
-* Github - [`yashrsharma44`](https://github.com/yashrsharma44)
-* Riot-ID - [`hitman23`](https://riot.im/app/#/user/@yash23:matrix.org)
-* Blog - [`Medium`](https://medium.com/@yashrsharma44)
-* Timezone - IST (UTC +5:30)
-* Contact Email - [`yashrsharma44@gmail.com`](yashrsharma44@gmail.com)
-* Contact Number - +91-859-716-5704
+- Name - Yash Sharma
+- University - IIT Kharagpur
+- Major - Integrated BS-MS in Mathematics and Computing
+- Github - [`yashrsharma44`](https://github.com/yashrsharma44)
+- Riot-ID - [`hitman23`](https://riot.im/app/#/user/@yash23:matrix.org)
+- Blog - [`Medium`](https://medium.com/@yashrsharma44)
+- Timezone - IST (UTC +5:30)
+- Contact Email - [`yashrsharma44@gmail.com`](yashrsharma44@gmail.com)
+- Contact Number - +91-859-716-5704
 
 ### Personal Background
 
@@ -29,19 +29,19 @@ My predominant programming is done with Python because it easily helps me conver
 
 ### Contributions/Pull Requests in Sunpy/NDCube
 
-* Mocking `sunpy.net.downloader` -
-  * Mocking `test_noaa.py` - `[Merged]` [`PR 2900`](https://github.com/sunpy/sunpy/pull/2900)
-  * Mocking `test_norh.py` - `[Open]` [`PR 2923`](https://github.com/sunpy/sunpy/pull/2923)
-  * Mocking `test_lyra_ud.py` - `[Open]` [`PR 2958`](https://github.com/sunpy/sunpy/pull/2958)
-  * Mocking `test_eve.py` - `[Open]` [`PR 2961`](https://github.com/sunpy/sunpy/pull/2961)
-  * Mocking `test_goes_ud.py` - `[Open]` [`PR 2962`](https://github.com/sunpy/sunpy/pull/2962)
-* Added support for writing FITS file from NDCube - `[Open]` [`PR 154`](https://github.com/sunpy/ndcube/pull/154)
+- Mocking `sunpy.net.downloader` -
+  - Mocking `test_noaa.py` - `[Merged]` [`PR 2900`](https://github.com/sunpy/sunpy/pull/2900)
+  - Mocking `test_norh.py` - `[Open]` [`PR 2923`](https://github.com/sunpy/sunpy/pull/2923)
+  - Mocking `test_lyra_ud.py` - `[Open]` [`PR 2958`](https://github.com/sunpy/sunpy/pull/2958)
+  - Mocking `test_eve.py` - `[Open]` [`PR 2961`](https://github.com/sunpy/sunpy/pull/2961)
+  - Mocking `test_goes_ud.py` - `[Open]` [`PR 2962`](https://github.com/sunpy/sunpy/pull/2962)
+- Added support for writing FITS file from NDCube - `[Open]` [`PR 154`](https://github.com/sunpy/ndcube/pull/154)
 
 ## Approach to the project
 
 NDCube is a SunPy-affiliated package for generalized handling, manipulating and visualizing N-dimensional astronomical data. Currently, the translations between the pixel indices and the real world coordinates are described by the FITS-standard World Coordinate System (FITS-WCS). However, other standards for WCS also exist, such as generalized WCS (gWCS) developed by astropy. In order to support gWCS, and other WCSs in the near future, an API was proposed, in which all such WCSs were required to propose a given set of API endpoints, thereby facilitating the use of different types of WCSs that exist, and abstracting the inner methods, without adding overhead to work with these methods.
 
-This document proposes to add the support for APE14 in NDCube, which is a SunPy-affiliated project. In order to support both FITS-WCS and gWCS and hence support more future WCSs libraries, this project aims to convert the ndcube package to use a  common WCS API. The new API has already been outlined by astropy's APE14. Implementing support for APE14 will enable ndcube to use FITS-WCS and gWCS independently and hence increase the power and scope of the ndcube package. With this new feature, ndcube will become better placed to serve a wider array of n-dimensional data analysis needs from multiple astronomical communities.
+This document proposes to add the support for APE14 in NDCube, which is a SunPy-affiliated project. In order to support both FITS-WCS and gWCS and hence support more future WCSs libraries, this project aims to convert the ndcube package to use a common WCS API. The new API has already been outlined by astropy's APE14. Implementing support for APE14 will enable ndcube to use FITS-WCS and gWCS independently and hence increase the power and scope of the ndcube package. With this new feature, ndcube will become better placed to serve a wider array of n-dimensional data analysis needs from multiple astronomical communities.
 
 ## Breakdown of the project
 
@@ -67,28 +67,28 @@ During the community bonding period, I would start discussing with my mentors, a
 
 At the end of the Community Bonding Period, I would aim to -
 
-* Get familiar with the codebase of `NDCube`
-* Start with prototyping the proposed API
-* Solving an issue / complete working on my [`PR`](https://github.com/sunpy/ndcube/pull/154)
+- Get familiar with the codebase of `NDCube`
+- Start with prototyping the proposed API
+- Solving an issue / complete working on my [`PR`](https://github.com/sunpy/ndcube/pull/154)
 
 ##
 
 ### Week 1 (May 27 - June 2)
 
-* Start discussing the shortcomings of the prototype of the API
-* Make the permanent changes to code-base by sending a `WIP PR`
-* Implement APE14 methods in  `wcs.py`
-* Documentation and tests for the same
+- Start discussing the shortcomings of the prototype of the API
+- Make the permanent changes to code-base by sending a `WIP PR`
+- Implement APE14 methods in `wcs.py`
+- Documentation and tests for the same
 
 ### Week 2 - Week 3 (June 3 - June 16)
 
-* Implement APE14 methods in `ndslicing.py`, `plotting.py`, `ndcube.py` and `ndcube_sequence.py`
-* Documentation and tests for the same
+- Implement APE14 methods in `ndslicing.py`, `plotting.py`, `ndcube.py` and `ndcube_sequence.py`
+- Documentation and tests for the same
 
 ### Week 4 - Week 5 (June 17 - June 23)
 
-* Implement APE14 methods in `sequence_plotting.py` and cover up any leftover methods
-* Documentation and tests for the same
+- Implement APE14 methods in `sequence_plotting.py` and cover up any leftover methods
+- Documentation and tests for the same
 
 ##
 
@@ -98,23 +98,23 @@ At the end of the Community Bonding Period, I would aim to -
 
 ### Week 6 - Week 7 (June 25 - July 5)
 
-* Start with the abstraction of slicing in WCS
-* Start coding up the `classmethod` for slicing
-* Discuss with mentors with the progress and possible hurdle
-* Get the previous `PR` for Phase 1 merged, if not done
-* Documentation and tests for the same
+- Start with the abstraction of slicing in WCS
+- Start coding up the `classmethod` for slicing
+- Discuss with mentors with the progress and possible hurdle
+- Get the previous `PR` for Phase 1 merged, if not done
+- Documentation and tests for the same
 
 ### Week 8 (July 6 - July 12)
 
-* Complete up with the abstraction of slicing
-* Try up various edge cases for testing out the slicing the WCS object
-* Documentation and tests for the same
+- Complete up with the abstraction of slicing
+- Try up various edge cases for testing out the slicing the WCS object
+- Documentation and tests for the same
 
 ### Week 9 (July 13 - July 21)
 
-* Buffer week for leftover tasks
-* Discuss with the mentors about the `visualization mixins`, and start with a prototype
-* Get the PR merged into master
+- Buffer week for leftover tasks
+- Discuss with the mentors about the `visualization mixins`, and start with a prototype
+- Get the PR merged into master
 
 ##
 
@@ -124,23 +124,23 @@ At the end of the Community Bonding Period, I would aim to -
 
 ### Week 10 - Week 11 (July 23 - August 6)
 
-* Start with the previous work of using APE14 in the `plotting.py` and `sequence_plotting.py`
-* Testing out the different edge cases for the plotting
-* Documentation and tests for the same
+- Start with the previous work of using APE14 in the `plotting.py` and `sequence_plotting.py`
+- Testing out the different edge cases for the plotting
+- Documentation and tests for the same
 
 ### Week 12(August 7 - August 14)
 
-* Continue and finish up with the implementation of the `visualization mixins`
-* Finish up the plotting and send up a polished PR for review
-* Leftover tests and documentation
+- Continue and finish up with the implementation of the `visualization mixins`
+- Finish up the plotting and send up a polished PR for review
+- Leftover tests and documentation
 
 ### Week 13(August 15 - August 25)
 
-* Write up documentation for leftover tasks
-* Write documentation about the usage of the project
-* Discuss with mentors about shortcomings
-* Complete leftover tasks, if any
-* Small nit-pickings about the project
+- Write up documentation for leftover tasks
+- Write documentation about the usage of the project
+- Discuss with mentors about shortcomings
+- Complete leftover tasks, if any
+- Small nit-pickings about the project
 
 ##
 

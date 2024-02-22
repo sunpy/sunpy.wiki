@@ -10,13 +10,13 @@
 
 **Agenda:**
 
-* Lead Developer Update
-* ROSES Project Plans
-* SPD Funds
-* Coordination Meeting 2022?
-* Board Position Openings and Announcement Plans
-* Board Restructuring Plan SEP
-* Vision and Mission Statement SEP
+- Lead Developer Update
+- ROSES Project Plans
+- SPD Funds
+- Coordination Meeting 2022?
+- Board Position Openings and Announcement Plans
+- Board Restructuring Plan SEP
+- Vision and Mission Statement SEP
 
 ## Meeting Notes
 
@@ -34,9 +34,9 @@ Albert Shih gave a nice overview talk at the Python in Heliophysics biweekly mee
 
 The main points of the project are to
 
-* Develop shared infrastructure between all sponsored packages and a new package template
-* Coordinates updates and DASK improvements
-* Outreach to instrument teams and teaching and affiliated packages.
+- Develop shared infrastructure between all sponsored packages and a new package template
+- Coordinates updates and DASK improvements
+- Outreach to instrument teams and teaching and affiliated packages.
 
 Will Barnes will start at Goddard in Feb and will work on this Project.
 
@@ -59,5 +59,5 @@ Will take place in Spring.
 
 Deferred subject and agreed on extending terms of expired positions by 6 months.
 
-* Board Restructuring Plan SEP and Vision and Mission Statement SEP<br>
-They are not perfect but required. Can be fixed later. Much discussion has already taken place. Board should go ahead and approve through GitHub ASAP.
+- Board Restructuring Plan SEP and Vision and Mission Statement SEP<br>
+  They are not perfect but required. Can be fixed later. Much discussion has already taken place. Board should go ahead and approve through GitHub ASAP.

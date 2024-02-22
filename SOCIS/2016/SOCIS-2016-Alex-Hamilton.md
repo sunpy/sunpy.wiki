@@ -1,15 +1,13 @@
-About Me
-========
+# About Me
 
-- **Name:**      Alex Hamilton
-- **Studies**:   Astrophysics Masters from Queen Mary University of London,
-Mathematics and Computer Science Student at the Open University,
-Accepted into PhD in Solar Physics
-- **GitHub**:    [Alex-Ian-Hamilton](http://github.com/Alex-Ian-Hamilton)
+- **Name:** Alex Hamilton
+- **Studies**: Astrophysics Masters from Queen Mary University of London,
+  Mathematics and Computer Science Student at the Open University,
+  Accepted into PhD in Solar Physics
+- **GitHub**: [Alex-Ian-Hamilton](http://github.com/Alex-Ian-Hamilton)
 - **Languages**: English (native)
 
-Background
-========
+# Background
 
 I graduated from Queen Mary with a Masters in Astrophysics and I am starting a PhD in September.
 I'm passionate about astronomy, science and technology with a specific focus in solar physics which is what has lead me to work with SunPy.
@@ -24,8 +22,7 @@ In April 2016 I was accepted into a PhD position to study the statistical likeli
 
 My general interests include climbing, photography, computer gaming and anything sci-fi.
 
-Previous Projects
-========
+# Previous Projects
 
 Over the last 3 years I have had the opportunity to do two summer internships and the ESA SoCiS:
 
@@ -40,8 +37,7 @@ I also helped on creation of the OpenAstronomy website, designed to promote the 
 
 I am also a contributor to the SunPy library and would like the opportunity to have an active role in it's future development, which is why I have choose the Lightcurve Refactor project.
 
-Project
-=======
+# Project
 
 Much of the data collected by solar instruments is analysed as a time series, often of simple one-dimensional value such as the intensity of light observed though a given filter over time. When related too electromagnetic radiation the plot of intensity vs time is called a lightcurve.
 
@@ -76,13 +72,15 @@ Lightcurve data is stored in a variety of data formats, some with header informa
 The project will be split into 4 stages:
 
 1. Defining a time series class based on the current use of pandas.
-This object will be the parent to all future time series classes, which in present will generally be lighcurves, but in future could include time series of map or spectra objects.
+   This object will be the parent to all future time series classes, which in present will generally be lighcurves, but in future could include time series of map or spectra objects.
 2. Implementation of the lightcurve subclasses, this will include “non-light” time series data forms and will provide all the core functionality, including a Timeseries factory class that will be used to call individual instrument constructors when creating a lightcurve object.
 3. Implementation of the individual instrument constructors, this will primarily involve taking the code already present in the lightcurve subclasses and simply refactoring it to fit with the new time series API.
 4. Testing and documentation each of the subclasses behaves correctly and that the documentation is created to both show the implementation and general usage cases for each of the implemented lightcurves.
 
 ## Proposed timeline
+
 ### Week 1 / 2
+
 Review the current lightcurve instrument classes and make a comprehensive list of all necessary features and methods. Primarily done here:
 
 <https://github.com/sunpy/sunpy/issues/1520>
@@ -91,32 +89,39 @@ Consult with users about the API for Time Series class.
 Implement the time series class (potential named Timeseries) class using Pandas ensuring Unit support.
 
 ### Week 3 / 4
+
 Implement lightcurve and other Timeseries children classes to support all the current instrument classes.
 This should include any methods unique to each instrument.
 
 ### Week 5 / 6
+
 Implement a Timeseries factory class (similar to the MapFactory) that is able to take a variety of input parameters and call the relevant instrument constructor. Generally following:
 
 <https://github.com/sunpy/sunpy-SEP/blob/master/SEP-0007.md>
 
 ### Week 7 / 8
+
 Implementing and testing any data manipulation functionality: merging Timeseries, time truncation, sub-sampling/re-sampling, summing (1D Superpixels), chronologically sorting and unit manipulation.
 
 ### Week 9 / 10
+
 Refining visualization code, there should be a general peek() method for Timeseries, however each subclass and even each of the instrument specific subclasses will need unique properties to make them easily legible. Much of this code is in the instrument subclasses, but some, like [EVE](http://docs.sunpy.org/en/stable/api/sunpy.lightcurve.EVELightCurve.html#sunpy.lightcurve.EVELightCurve) are not very legible by default.
 
 ### Week 11 / 12
+
 Building unit tests that will check successful production of each Timeseries child class from sample data files (see [issue 211](https://github.com/sunpy/sunpy/issues/211)) and manual values where applicable.
 Likewise units tests for merging Timeseries, time truncation, sub-sampling/re-sampling, summing (1D Superpixels), chronologically sorting and unit manipulation.
 
 ### Week 13 / 14
+
 Building documentation within the code for Sphinx generated docs and creating example galleries to show the creation each type of Timeseries object and examples of the generic use, merging Timeseries, time truncation, sub-sampling/re-sampling, summing (1D Superpixels), chronologically sorting and unit manipulation.
 
-Other Info
-==========
+# Other Info
 
 ## Available Platforms
+
 I run Windows 10 x64, Windows 7, Mac OS X Yosemite and Ubuntu.
 
 ## Availability
+
 I'm usually available from about 9 am to around 11 pm. My time zone is UTC +1 (British Summer Time - so 0800 to 2200 UTC).

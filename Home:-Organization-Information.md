@@ -5,17 +5,17 @@ The SunPy Project is organized by [SEP-0001](https://github.com/sunpy/sunpy-SEP/
 It is run by a board of members which meet regularly to discuss the direction of organization as well as elect a lead developer.
 An overview of the team project is found on the [SunPy website](https://sunpy.org/project/).
 
-[[ Template | Minutes of SunPy Board Meeting Template]]
+[[Template | Minutes of SunPy Board Meeting Template]]
 
 ## Extra Items
 
 [[Affiliated Packages Discussion | Affiliated-Packages-Discussion-20180221]]
 
-[[ Coordination Meeting 2020 | Coordination-Meeting-2020-Notes]]
+[[Coordination Meeting 2020 | Coordination-Meeting-2020-Notes]]
 
-[[ Coordination Meeting 2021 | Coordination-Meeting-2021-Notes]]
+[[Coordination Meeting 2021 | Coordination-Meeting-2021-Notes]]
 
-[[ Coordination Meeting 2022 | Coordination-Meeting-2022-Notes]]
+[[Coordination Meeting 2022 | Coordination-Meeting-2022-Notes]]
 
 ## Minutes of SunPy board meetings
 
@@ -25,7 +25,6 @@ An overview of the team project is found on the [SunPy website](https://sunpy.or
 [[Board Meeting 2022-06-24 | Minutes of SunPy Board Meeting 20220624]]
 
 </details>
-
 
 <details>
 <summary>2021 (1)</summary>

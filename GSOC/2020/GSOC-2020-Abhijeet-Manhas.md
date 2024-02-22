@@ -32,7 +32,7 @@
 
 ## Background
 
-I have been interested in Astronomy since my school days. I participated in various National level competitions like the *National Standard Examination in Astronomy* and qualified the state merit. After completing high school, I joined the Indian Institute of Technology for undergraduate studies in Computer Science. In June 2019, I was selected as the coordinator of **Space Technology and Astronomy Cell** (STAC) in IIT Mandi. I got to learn and engage in a lot of astrophysics and python owing to the open-source culture established by our seniors in the STAC and Programming Club of IIT Mandi. I actively coordinated in organizing **AstraX** (the annual Astro-meet) which witnessed lead developers of two astropy affiliated packages as keynote speakers. I also gave a talk on *how to be an astronomer using python* in a **Python Software Foundation** sponsored event in Mandi, India followed by a hands-on session.
+I have been interested in Astronomy since my school days. I participated in various National level competitions like the _National Standard Examination in Astronomy_ and qualified the state merit. After completing high school, I joined the Indian Institute of Technology for undergraduate studies in Computer Science. In June 2019, I was selected as the coordinator of **Space Technology and Astronomy Cell** (STAC) in IIT Mandi. I got to learn and engage in a lot of astrophysics and python owing to the open-source culture established by our seniors in the STAC and Programming Club of IIT Mandi. I actively coordinated in organizing **AstraX** (the annual Astro-meet) which witnessed lead developers of two astropy affiliated packages as keynote speakers. I also gave a talk on _how to be an astronomer using python_ in a **Python Software Foundation** sponsored event in Mandi, India followed by a hands-on session.
 
 ## Work done in SunPy
 
@@ -110,7 +110,7 @@ Fido naturally seemed to be an obvious project for me in SunPy after the ideas l
 
 **Federated internet data obtainer** (Fido) is a very powerful query and fetch interface when it comes to its flexibility and versatility with different types of clients and query attributes. The data archives available at various FTP and HTTP sites mostly offer file-based records accessible easily through time ranges, and Fido evolved to efficiently handle such queries.
 
-This project will be an attempt to refactor the net module by standardizing all client classes and their responses. It will enable Fido to parse metadata queries and allow users to inspect them as well. The project will also attempt to solve download failures with JSOC and VSO as in [Issue #3336](https://github.com/sunpy/sunpy/issues/3336)  and [Issue #3773](https://github.com/sunpy/sunpy/issues/3733) respectively.
+This project will be an attempt to refactor the net module by standardizing all client classes and their responses. It will enable Fido to parse metadata queries and allow users to inspect them as well. The project will also attempt to solve download failures with JSOC and VSO as in [Issue #3336](https://github.com/sunpy/sunpy/issues/3336) and [Issue #3773](https://github.com/sunpy/sunpy/issues/3733) respectively.
 
 This would be followed by writing pytests for various untested functions in the module.
 The project will end with easy interpretable documentation of code and gallery examples wherever possible; I will be constantly maintaining my blog as well so please feel free to check it before evaluation!
@@ -135,7 +135,7 @@ The one thing which bugged me while working with sunpy/net was 'nan' values in t
 
 The way I am thinking to solve it is by making a dictionary `meta_cols` data member of client class with keys as attrs (column name to be shown in the result table) and values. The `build_table` of `ClientResponse` will use meta_cols to make the `Astropy.table.Table`.
 
-The meta_cols values will be filled using helper functions defined within the source client class or to be retrieved from the file name read by Scraper. For example, for `GOESClient` the `get_goes_sat_num()` call  will result in ```meta_cols['sat_no'].append(sat_num)```.
+The meta_cols values will be filled using helper functions defined within the source client class or to be retrieved from the file name read by Scraper. For example, for `GOESClient` the `get_goes_sat_num()` call will result in `meta_cols['sat_no'].append(sat_num)`.
 
 This will be of course followed by native and Fido tests for the implementation.
 
@@ -143,15 +143,16 @@ This will be of course followed by native and Fido tests for the implementation.
 
 These clients generally obtain metadata for the records. Except for the JSOCClient, all do not inherit the `BaseClient` class. In fact, we already have a `search_metadata` function for JSOCClient. The way by which Fido correctly uses the desired client for data retrieval is through the implementation of `_can_handle_query`. This subtask can be done as:-
 
-### 3.1  Make HEC and HEK clients as subclasses of BaseClient
+### 3.1 Make HEC and HEK clients as subclasses of BaseClient
 
 This will also include adding `_can_handle_meta_search` in each subclass to register the attrs which can be handled by the respective client.
 
 ### 3.2 Implement `search_metadata` in fido_factory
 
 This will be responsible for dispatching the correct client based on the function`_can_handle_meta_search`. Luckily, the response objects would already have been standardized after task 1. Users will have to pass the arguments say for example:-
-```Fido.search_metadata(a.EventType('FL'), a.Time(start,end))``` and Fido will know to use HEKClient for matching records through _can_handle_meta_search registration.
+`Fido.search_metadata(a.EventType('FL'), a.Time(start,end))` and Fido will know to use HEKClient for matching records through \_can_handle_meta_search registration.
 This will return a modified dictionary of metadata and the `__repr__` function for this dictionary will ensure the output is human-readable.
+
 <!--
 ### 3.3 Standardizations for HelioViewer*
 
@@ -161,7 +162,7 @@ It would be slightly typical to standardize the  `HelioViewerClient` since it ha
 
 ## 4. Query inspection and post search Filtering
 
- The feature worked for VSO till v0.9.9 but broke when v1.0.0 was released. After knowing the bad commit, first I'll correct it for VSO and then add a `search` method to query response objects of all clients.
+The feature worked for VSO till v0.9.9 but broke when v1.0.0 was released. After knowing the bad commit, first I'll correct it for VSO and then add a `search` method to query response objects of all clients.
 
 ### 4.1 Implement filter_results for net attrs
 
@@ -219,11 +220,11 @@ Implementing ABC for HEKClient and HECClient responses.
 
 Registration of Query Response objects based on clients they are used by.
 
-___
+---
 
 #### EVALUATION 1 (June 29 - July 3)
 
-___
+---
 
 ### Week 5 (June 29 - July 6)
 
@@ -236,11 +237,12 @@ Implement `meta_cols` for DR Clients for query-specific columns in the response 
 ### Week 8 (July 20 - july 27)
 
 Make `GOESClient` able to know the satellite number without being hard-coded date-wise using `scraper` ([Issue #3337](https://github.com/sunpy/sunpy/issues/3337)).
-___
+
+---
 
 #### EVALUATION 2 (June 29 - July 3)
 
-___
+---
 
 ### Week 9 (July 27 - August 3)
 
@@ -258,14 +260,15 @@ Implement post-search queries for all clients and through Fido.
 
 - Complete documentation and add some gallery examples wherever required.
 
-### Week 13 (August 24  - August 31)
+### Week 13 (August 24 - August 31)
 
 Final touchups (if left) to the deliverables.
-___
+
+---
 
 #### FINAL EVALUATIONS (August 24 - August 31)
 
-___
+---
 
 ## Open-source Background and Experience
 

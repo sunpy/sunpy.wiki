@@ -22,7 +22,7 @@
 - Programming Languages: Python, C++, C, JavaScript, Java(Basic knowledge)
 - Contributions to other repos:
   - mps-youtube:
-    - [Refactor player.py](https://github.com/mps-youtube/mps-youtube/pull/753) (Large scale refractor to make  player object-oriented)
+    - [Refactor player.py](https://github.com/mps-youtube/mps-youtube/pull/753) (Large scale refractor to make player object-oriented)
     - [Show metadata..](https://github.com/mps-youtube/mps-youtube/pull/739)
     - [Add tab completion...](https://github.com/mps-youtube/mps-youtube/pull/789)
     - [Fix json error...](https://github.com/mps-youtube/mps-youtube/pull/785)
@@ -45,7 +45,7 @@ I have worked on some independent projects too, mainly in Python.
 - [Debtman](https://github.com/vn-ki/debt-man-pwa) (Progressive Web App using ionic3)
 - [Continue on PC](https://github.com/vn-ki/ContinueOnPC) (Android app)
 
-I believe this project suites my current knowledge of Python and I am sure that I will be able to complete it in *time*.
+I believe this project suites my current knowledge of Python and I am sure that I will be able to complete it in _time_.
 
 #### Interest in OpenAstronomy
 
@@ -65,13 +65,13 @@ Of course, I did not follow this advice (because of immense interest in computer
 
 # Synopsis
 
-`parse_time` is a very old function in SunPy. It serves a lot of purpose from parsing time strings to parsing `numpy.datetime64`. The function evolved overtime to become a very complex function. But `datetime` comes with its quirks. It cannot handle leap seconds. In any case, switching to `astropy.Time` gives more control to the user. Some advantages of `astropy.Time` are mentioned in the introduction to astropy Time [documentation](http://docs.astropy.org/en/stable/time/#introduction) (Quoting the docs, *Time object maintains sub-nanosecond precision* and *supporting time scales (e.g. UTC, TAI, UT1, TDB) and time representations (e.g. JD, MJD, ISO 8601) that are used in astronomy*). `astropy.Time` would be easier to work with on the user side and is better than `datetime` with respect to astronomy.
+`parse_time` is a very old function in SunPy. It serves a lot of purpose from parsing time strings to parsing `numpy.datetime64`. The function evolved overtime to become a very complex function. But `datetime` comes with its quirks. It cannot handle leap seconds. In any case, switching to `astropy.Time` gives more control to the user. Some advantages of `astropy.Time` are mentioned in the introduction to astropy Time [documentation](http://docs.astropy.org/en/stable/time/#introduction) (Quoting the docs, _Time object maintains sub-nanosecond precision_ and _supporting time scales (e.g. UTC, TAI, UT1, TDB) and time representations (e.g. JD, MJD, ISO 8601) that are used in astronomy_). `astropy.Time` would be easier to work with on the user side and is better than `datetime` with respect to astronomy.
 
 `parse_time` is extensively used in sunpy. It is used mainly in `sunpy.net`. So any changes to `parse_time` would affect a lot of sunpy. Ignoring the changes to examples and documentation, the following parts of sunpy would require changes.
 
 - `sunpy.net`: This module would require the most change.
 - `sunpy.timeseries`
-- `sunpy.instr`:  Uses a lot of `datetime`.
+- `sunpy.instr`: Uses a lot of `datetime`.
 - Some other modules (`coordinates`, `database`, ...) which use `parse_time` to a small extent.
 
 Changes to the examples would be mostly confined to modifying them for `astropy.Time` instead of `datetime` and `astropy.TimeDelta` instead of `datetime.timedelta`.
@@ -81,6 +81,7 @@ The modules `net` and `instr` uses `TimeRange`. `TimeRange.start` and `TimeRange
 ## Tasks
 
 - **Planned contributions to astropy**
+
   - Format class for `numpy.datetime64`: This would add support for `numpy.datetime64` as input and output.([Link](https://github.com/astropy/astropy/issues/4982) to the issue on astropy)
 
   - Fix `to_datetime` in `astropy.TimeDelta`: Right now, `to_datetime` in `TimeDelta` does not work as expected. ([Link](https://github.com/astropy/astropy/issues/4982) to the issue on astropy.)
@@ -88,30 +89,31 @@ The modules `net` and `instr` uses `TimeRange`. `TimeRange.start` and `TimeRange
   - Formatting of time: `Time` does not provide a good way to format it now (like `strftime` for `datetime`). I would add a similar function based on the comments from community. ([Link](https://github.com/astropy/astropy/pull/7323) to the PR on astropy)
 
 - **Changes to `parse_time`**
-  - String parsing: Right now my plan is to use   `astropy.Time` primarily and fallback to the current  regex when `astropy.Time` can't parse the   `time_string`. But however this is open for   discussion and may change once the coding starts  based on the comments from mentors. Parsing strings   is a very powerful feature of `parse_time` now. It  supports a large variety of strings. So it makes  sense that this feature stays.
+
+  - String parsing: Right now my plan is to use `astropy.Time` primarily and fallback to the current regex when `astropy.Time` can't parse the `time_string`. But however this is open for discussion and may change once the coding starts based on the comments from mentors. Parsing strings is a very powerful feature of `parse_time` now. It supports a large variety of strings. So it makes sense that this feature stays.
 
   - The following table demonstrates how we would deal with the rest of `time_string` types.
 
-| Format         | Possible solution with  `astropy.Time` |
-| :------------- | :------------------- |
-| ts = (1966, 2, 3)        | `Time('{}-{}-{}'.format(*ts))` |
-| ts = 765548612.0, 'utime' | `Time(ts,  format='utime')` Using custom format in  `sunpy.time.utime` |
-| ts = pandas.Timestamp() |`Time(ts)`  |
-| ts = pandas.Series() | `np.array([Time(v) for v in ts])` or `Time([v for v in ts])` |
-| pandas.DatetimeIndex() | `np.array([Time(v) for v in ts]) Time([v for v in ts])` |
-| np.datetime64('2005-02-01T00') | See gist below|
-| np.arange('2005-02', '2005-03', dtype='datetime64[D]') | See gist below |
-| np.arange('2005-02-01T00', '2005-02-01T10', dtype='datetime64') | See gist below |
-| ts = astropy.time.Time | `ts` |
-| 'now' | `Time.now()` |
-| ts = datetime() | `Time(ts)` |
-| `ts = datetime.date` | `Time(ts.isoformat())` |
+| Format                                                          | Possible solution with `astropy.Time`                                 |
+| :-------------------------------------------------------------- | :-------------------------------------------------------------------- |
+| ts = (1966, 2, 3)                                               | `Time('{}-{}-{}'.format(*ts))`                                        |
+| ts = 765548612.0, 'utime'                                       | `Time(ts,  format='utime')` Using custom format in `sunpy.time.utime` |
+| ts = pandas.Timestamp()                                         | `Time(ts)`                                                            |
+| ts = pandas.Series()                                            | `np.array([Time(v) for v in ts])` or `Time([v for v in ts])`          |
+| pandas.DatetimeIndex()                                          | `np.array([Time(v) for v in ts]) Time([v for v in ts])`               |
+| np.datetime64('2005-02-01T00')                                  | See gist below                                                        |
+| np.arange('2005-02', '2005-03', dtype='datetime64[D]')          | See gist below                                                        |
+| np.arange('2005-02-01T00', '2005-02-01T10', dtype='datetime64') | See gist below                                                        |
+| ts = astropy.time.Time                                          | `ts`                                                                  |
+| 'now'                                                           | `Time.now()`                                                          |
+| ts = datetime()                                                 | `Time(ts)`                                                            |
+| `ts = datetime.date`                                            | `Time(ts.isoformat())`                                                |
 
-  NOTE: Conversion of `np.datetime64` to `astropy.Time`   can be accomplished by [this  gist](https://gist.github.com/vn-ki/01b6d32b7a255e796ea54e8b882c8512) based on the issue astropy/#6428. The current implementation of parse_time cannot convert np.datetime64('2012-06-18T02:00:05.453000000-0400'). This gist gives `parse_time` the ability to convert the mentioned `np.datetime64`s.
+NOTE: Conversion of `np.datetime64` to `astropy.Time` can be accomplished by [this gist](https://gist.github.com/vn-ki/01b6d32b7a255e796ea54e8b882c8512) based on the issue astropy/#6428. The current implementation of parse_time cannot convert np.datetime64('2012-06-18T02:00:05.453000000-0400'). This gist gives `parse_time` the ability to convert the mentioned `np.datetime64`s.
 
-  Before returning `Time`, `.replicate` function could be called on it so that we get a uniform format for all the returned `Time` objects.
-  We could also set the scale as we need (utc, tai etc.).
-  Ex: `return Time(..., format='unix', scale='utc').replicate('iso')`
+Before returning `Time`, `.replicate` function could be called on it so that we get a uniform format for all the returned `Time` objects.
+We could also set the scale as we need (utc, tai etc.).
+Ex: `return Time(..., format='unix', scale='utc').replicate('iso')`
 
 - **Handling of timedelta**
 
@@ -120,7 +122,7 @@ The modules `net` and `instr` uses `TimeRange`. `TimeRange.start` and `TimeRange
 
 - Changes to other modules
 
-    Modules are mentioned in summary above. The   change mostly include changing them to use   `astropy.Time` instead of `datetime`. This is  summed up above in the first point of this  section.
+  Modules are mentioned in summary above. The change mostly include changing them to use `astropy.Time` instead of `datetime`. This is summed up above in the first point of this section.
 
 - **Equivalents to `datetime` functions**
 
@@ -166,7 +168,7 @@ The modules `net` and `instr` uses `TimeRange`. `TimeRange.start` and `TimeRange
 
   - I would also try to port some parts of the code to use `astropy.Time` using `sunpy.time._astropy_time` so as to get an idea of what are the consequences of changing to `astropy.Time`. This function will be removed once the project is complete.
 
-  - During this time I would also work on some contributions towards astropy( Possibly *Improvement to `TimeDelta`* and *Format class for numpy.datetime64* because these would affect the way we go about changing `parse_time`). I won't get them merged, but most of the work would be done during this period.
+  - During this time I would also work on some contributions towards astropy( Possibly _Improvement to `TimeDelta`_ and _Format class for numpy.datetime64_ because these would affect the way we go about changing `parse_time`). I won't get them merged, but most of the work would be done during this period.
 
   - During the last week I will finish of the work on [#2408](https://github.com/sunpy/sunpy/pull/2408) (Refactor parse_time) and get it merged. This will be the base for the rest of the work on `parse_time`.
 
@@ -192,7 +194,7 @@ The modules `net` and `instr` uses `TimeRange`. `TimeRange.start` and `TimeRange
 
     - Research on how to fix `to_datetime` in `astropy.TimeDelta` and open a WIP PR in astropy repo.
 
-- ***Evaluation 1 (June 11 - June 15)***
+- **_Evaluation 1 (June 11 - June 15)_**
 
 - **Phase 2 (June 18 - July 15)**
 
@@ -202,9 +204,10 @@ The modules `net` and `instr` uses `TimeRange`. `TimeRange.start` and `TimeRange
 
   - Work on providing a formatting interface for `astropy.Time`. I have already opened a PR ([link](https://github.com/astropy/astropy/pull/7323)) in AstroPy GitHub repo. This would be the most important addition to astropy Time in connection with this project as all calls to `datetime.strftime` can be replaced with this.
 
-- ***Evaluation 2 (July 9 - July 13)***
+- **_Evaluation 2 (July 9 - July 13)_**
 
 - **Phase 3 (July 16 - August 14)**
+
   - Work on getting `numpy.datetime64` to work with `astropy.Time`. (The implementation would be similar to the gist mentioned in parse_time section)
 
   - Finish up work on formatting interface of `astropy.Time`.

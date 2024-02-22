@@ -12,13 +12,13 @@ SunPy
 _Describe in a few word your open-source project, why you would like to participate
 to SOCIS and what you hope to gain by participating._
 
-SunPy has recently turn 3 years old.  Sunpy is a young open-source project which aims
+SunPy has recently turn 3 years old. Sunpy is a young open-source project which aims
 to provide a complete framework in Python for solar, heliospheric, and space weather
 data analysis.
 We envision it as an alternate choice to the ''de facto'' standard library
 [SolarSoft](http://www.mssl.ucl.ac.uk/surf/sswdoc/solarsoft/) (SSW) that is widely
 used within the solar community.
-SSW is based on the  [Interactive Data Language](http://www.ittvis.com/language/en-us/productsservices/idl.aspx) (IDL)
+SSW is based on the [Interactive Data Language](http://www.ittvis.com/language/en-us/productsservices/idl.aspx) (IDL)
 programming environment, which is propriety software, with costly recurring licensing fees.
 Since SSW is built with IDL, it limits the access to solar data analysis to those
 people and institutions who can afford the license fees and makes it difficult for
@@ -144,7 +144,7 @@ before, during and after SOCIS? How are you going to ensure your students' conti
 involvement with the project after SOCIS concludes?_
 
 During the program, the students will be encouraged to actively participate in
-community discussions through our mail list and/or forum.  We will also require
+community discussions through our mail list and/or forum. We will also require
 students to write weekly posts on his/her own blog and feature articles in the
 project's [blog](http://www.sunpy.org/blog/) describing the status of their work.
 This will give visibility to their work to all members of the project, and
@@ -178,7 +178,7 @@ Mailing list.
 
 ## IRC channel(s)
 
- #sunpy at Freenode.net
+#sunpy at Freenode.net
 
 ## Additional notes
 

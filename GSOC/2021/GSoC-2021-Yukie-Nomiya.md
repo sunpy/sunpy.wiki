@@ -73,26 +73,26 @@ Then for each file in the directory the filelist function matches its file patte
 
 A lot of issues with the current API have been reported by users. For example:
 
-* If the "base URL" of a pattern contains a regex, the scraper won't find any matches.
+- If the "base URL" of a pattern contains a regex, the scraper won't find any matches.
 
 ![example 1](https://user-images.githubusercontent.com/49163604/114612984-11f80000-9ca3-11eb-9957-ef2ecdde8556.png)
 
 In this example, the class does not visit the file tree so it can't match the subdirectories in `%Y/%m/%d/` and therefore returns an empty list of files.
 
-* The class does not allow to use of both regex and named arguments.
+- The class does not allow to use of both regex and named arguments.
 
 ![example 2](https://user-images.githubusercontent.com/49163604/114613347-7d41d200-9ca3-11eb-9a32-6f8ccd9b1a51.png)
 
 This happens because if, for instance, we have the regex `[a-z]{3}` the `{3}` part of the regex has a special meaning for the format function and would break the implementation.
 E.G: `r"[a-z]{3}{instrument}".format(instrument='swap')` will raise the exception "IndexError: Replacement index 3 out of range for positional args tuple"
 
-* The scraper breaks when there is a `T` between date and time.
+- The scraper breaks when there is a `T` between date and time.
 
 <img src="https://user-images.githubusercontent.com/49163604/114613522-bb3ef600-9ca3-11eb-9f1f-3dd4f4d6a96f.png" alt="example 3" width="500"/>
 
 (Both patterns should work in this case).
 
-* If the pattern contains a regex that includes a dot ('.'), the Scraper won't work properly. This is caused by the fact that the class uses the `split('.')` function on the pattern to separate the name of the searched file from its extension.
+- If the pattern contains a regex that includes a dot ('.'), the Scraper won't work properly. This is caused by the fact that the class uses the `split('.')` function on the pattern to separate the name of the searched file from its extension.
 
 **How do you plan to implement the project?**
 
@@ -118,29 +118,29 @@ Once all this is done, it should be possible to write a wrapper around the new `
 
 ## Development Schedule
 
-* **Community Bonding Period** (May 17, 2021 - June 7, 2021)
+- **Community Bonding Period** (May 17, 2021 - June 7, 2021)
 
   In this phase, I will need to discuss the following topics with my assigned mentor/mentors: the project timeline, the meetings schedule, the project priorities and finally, any further research required before the coding period starts.
 
-* **Week 1-2** (June 7, 2021 - June 21, 2021)
+- **Week 1-2** (June 7, 2021 - June 21, 2021)
 
   Finalize the API design document.
 
-* **Week 3-4** (June 21, 2021 - July 5, 2021)
+- **Week 3-4** (June 21, 2021 - July 5, 2021)
 
-  Implement all the *FileTree classes + tests
+  Implement all the \*FileTree classes + tests
 
-* **Week 5-6** (July 5, 2021 - July 19, 2021)
+- **Week 5-6** (July 5, 2021 - July 19, 2021)
 
   Implement BaseScraper + tests
 
   _Midpoint Evaluation (July 12, 2021)_
 
-* **Week 7-8** (July 19, 2021 - August 2, 2021)
+- **Week 7-8** (July 19, 2021 - August 2, 2021)
 
   Implement DatedScraper + tests
 
-* **Week 9-10** (August 2, 2021 - August 16, 2021)
+- **Week 9-10** (August 2, 2021 - August 16, 2021)
 
   Write documentation on how to migrate to the new API/or in case of backward compatible API implementing the wrapper to mimic the old API.
 

@@ -58,7 +58,7 @@ If multiple machines are not available, I would suggest multithreading because s
 
 +) I would ensure the scraper is kept up to date with the latest developments in web scraping and data processing, using the most up-to-date and effective libraries and frameworks.
 
-+)  The documentation for the Scraper class could be refined by providing clear examples and use cases. This would help users to understand how to use the Scraper class and how it works, as well as what its limitations are.
++) The documentation for the Scraper class could be refined by providing clear examples and use cases. This would help users to understand how to use the Scraper class and how it works, as well as what its limitations are.
 
 +) I would also add support for authentication (OAuth).
 
@@ -130,7 +130,7 @@ Finalizing last-minute changes.
 
 Submit code for review and feedback from mentors.
 
-**Final Week (August 21 - August  28)**
+**Final Week (August 21 - August 28)**
 
 Functional replacement ready for review and merging into SunPy.
 

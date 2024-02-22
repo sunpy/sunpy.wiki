@@ -6,33 +6,33 @@
 
 #### **Student Information**
 
-* Name: Prateek Chanda
+- Name: Prateek Chanda
 
-* Time Zone : +05:30 GMT
+- Time Zone : +05:30 GMT
 
-* IRC Handle : prateekiiest
+- IRC Handle : prateekiiest
 
-* Github ID: [prateekiiest](https://github.com/prateekiiest)
+- Github ID: [prateekiiest](https://github.com/prateekiiest)
 
-* Blog - [Prateek Chanda @Med](https://medium.com/@prateekkol21)[ium](https://medium.com/@prateekkol21)
+- Blog - [Prateek Chanda @Med](https://medium.com/@prateekkol21)[ium](https://medium.com/@prateekkol21)
 
-* Twitter -[prateekiiest](https://twitter.com/prateekiiest)
+- Twitter -[prateekiiest](https://twitter.com/prateekiiest)
 
-* LinkedIn : [My LinkedIn Profile](https://www.linkedin.com/in/prateek-chanda-iiest/)
+- LinkedIn : [My LinkedIn Profile](https://www.linkedin.com/in/prateek-chanda-iiest/)
 
-* Website : [CodeFolio](https://prateekiiest.github.io/photorama/)
+- Website : [CodeFolio](https://prateekiiest.github.io/photorama/)
 
-* Mail : prateekkol21@gmail.com or prateek.dd2015@cs.iiests.ac.in
+- Mail : prateekkol21@gmail.com or prateek.dd2015@cs.iiests.ac.in
 
 #### **University Information**
 
-* *University*: Indian Institute of Engineering Science and Technology, Shibpur
+- _University_: Indian Institute of Engineering Science and Technology, Shibpur
 
-* *Major*: Computer Science and Engineering
+- _Major_: Computer Science and Engineering
 
-* *Current Academic Year* : Third Year
+- _Current Academic Year_ : Third Year
 
-* *Graduate Year*: 2019
+- _Graduate Year_: 2019
 
 #### **Personal Background**
 
@@ -40,33 +40,33 @@ I am currently an undergraduate student from India, pursuing computer science as
 
 #### **Experience In Programming**
 
-* I did one project as part of my work with SunPy - [Solar Data Analysis](https://github.com/prateekiiest/Solar-Data-Analysis-with-SunPy)
+- I did one project as part of my work with SunPy - [Solar Data Analysis](https://github.com/prateekiiest/Solar-Data-Analysis-with-SunPy)
 
-* I did two major projects on Machine Learning in Python which majorly uses statistical analysis (pandas, numpy, scipy) and the use of Jupyter Notebook. These were project works for Udacity Machine Learning Nanodegree: [Titanic Survival Exploration,](https://github.com/prateekiiest/titanic_survival_exploration)   [Boston Housing.](https://github.com/prateekiiest/boston_housing)
+- I did two major projects on Machine Learning in Python which majorly uses statistical analysis (pandas, numpy, scipy) and the use of Jupyter Notebook. These were project works for Udacity Machine Learning Nanodegree: [Titanic Survival Exploration,](https://github.com/prateekiiest/titanic_survival_exploration) [Boston Housing.](https://github.com/prateekiiest/boston_housing)
 
-* I worked recently on one of my personal projects based in python which saw many active participation from different communities. The project being called [Code Sleep Python](https://github.com/prateekiiest/Code-Sleep-Python). It is a project based in python for building desktop applications and games in python
+- I worked recently on one of my personal projects based in python which saw many active participation from different communities. The project being called [Code Sleep Python](https://github.com/prateekiiest/Code-Sleep-Python). It is a project based in python for building desktop applications and games in python
 
-* I also did one research internship during previous summer working on a data mining project using Python - [Group Activity Recognition](https://github.com/prateekiiest/Student-Group-Activity-Recognition).
+- I also did one research internship during previous summer working on a data mining project using Python - [Group Activity Recognition](https://github.com/prateekiiest/Student-Group-Activity-Recognition).
 
-* All my independent project works (mostly in Python) can be seen in my [Repositories List](https://github.com/prateekiiest?utf8=%E2%9C%93&tab=repositories&q=&type=source&language=).
+- All my independent project works (mostly in Python) can be seen in my [Repositories List](https://github.com/prateekiiest?utf8=%E2%9C%93&tab=repositories&q=&type=source&language=).
 
 #### **Open Source experience**
 
-* Contributing to Organizations like *SunPy*, *FOSSASIA* and other small organisations. I have currently total 163 Pull Requests and 72 issues being worked so far, with a total 1,165 contributions in the last year.
+- Contributing to Organizations like _SunPy_, _FOSSASIA_ and other small organisations. I have currently total 163 Pull Requests and 72 issues being worked so far, with a total 1,165 contributions in the last year.
 
-* Mentored other students under different Open Source events like *Hacktoberfest* ,*Kharagpur Winter of Code*and *24 Pull Requests* on some of my own personal projects primarily written in Python.
+- Mentored other students under different Open Source events like _Hacktoberfest_ ,*Kharagpur Winter of Code*and _24 Pull Requests_ on some of my own personal projects primarily written in Python.
 
-* Got the opportunity to speak at different*Open Source Summits* and  *Python Conferences*. Got invited to different developer conferences like *[RISE Hong Kong 201*7](https://riseconf.com/),*FOSSASIA Open Tech*,*[Google Developers Solve for Indi*a](https://events.withgoogle.com/solve-for-india-2017/) among others.
+- Got the opportunity to speak at different*Open Source Summits* and _Python Conferences_. Got invited to different developer conferences like *[RISE Hong Kong 201*7](https://riseconf.com/),*FOSSASIA Open Tech*,*[Google Developers Solve for Indi\*a](https://events.withgoogle.com/solve-for-india-2017/) among others.
 
-* Currently I am the [GitHub Campus Expert](https://githubcampus.expert/prateekiiest/) of my university and along with direct support from GitHub I am helping to grow my community in campus, involving more people in Open Source.
+- Currently I am the [GitHub Campus Expert](https://githubcampus.expert/prateekiiest/) of my university and along with direct support from GitHub I am helping to grow my community in campus, involving more people in Open Source.
 
-* * *
+---
 
 #### **Interest In OpenAstronomy**
 
 OpenAstronomy consisting of 14 sub-organisations is a collaboration between open source astronomy and astrophysics projects that are being used by astrophysicists all around the world. The analysis of solar data obtained from observatories like SDO helps multiple types of research from being able to detect sunspot locations or study solar flares over a time frame. I watched this [TED Talk by Miho Janvier](https://www.ted.com/talks/miho_janvier_lessons_from_a_solar_storm_chaser#t-291234) where she discusses effects of solar storms, how solar storms get created and how it affects Earth, along with space weather. Hence I got more interested in this. I had always been in love with the field astronomy but never really got the opportunity to work on a project until I started working on the SunPy project.
 
-I did not qualify for my first GSOC with Open Astronomy back in 2017. But I did not give up. I had always loved the project and wanted to contribute as much as I can. Having worked with the SunPy project for the past 1 year and being in close touch with the community, I learnt many new things in open source, team management, adding new features, and lastly the joy of your contribution being accepted. It has been really a great experience so far contributing to Sunpy.  I feel it as a privilege to be able to contribute to such an open-source software in the field of astronomy. OpenAstronomy along with Google Summer of Code will thus give me this unique opportunity to be a part of this amazing project.
+I did not qualify for my first GSOC with Open Astronomy back in 2017. But I did not give up. I had always loved the project and wanted to contribute as much as I can. Having worked with the SunPy project for the past 1 year and being in close touch with the community, I learnt many new things in open source, team management, adding new features, and lastly the joy of your contribution being accepted. It has been really a great experience so far contributing to Sunpy. I feel it as a privilege to be able to contribute to such an open-source software in the field of astronomy. OpenAstronomy along with Google Summer of Code will thus give me this unique opportunity to be a part of this amazing project.
 
 **Contribution to Sunpy**
 
@@ -182,19 +182,19 @@ This project aims at building the foundations of **sunkit-image**, a SunPy affil
 
 As part of the project there are major 4 milestones that need to be completed. If time permits as per my proposed timeline, I plan to work on the optional extras which I have listed below as part of **post-gsoc** goals
 
-* Implement the normalizing-radial-graded filter (NRGF) algorithm.
+- Implement the normalizing-radial-graded filter (NRGF) algorithm.
 
-* Porting the Multi-Scale Gaussian Normalisation code in the sunkit-image repository.
+- Porting the Multi-Scale Gaussian Normalisation code in the sunkit-image repository.
 
-* Implementation of the OCCULT-2 Algorithm for coronal loop tracing.
+- Implementation of the OCCULT-2 Algorithm for coronal loop tracing.
 
-* Implement image resampling algorithm and update it to the Astropy project.
+- Implement image resampling algorithm and update it to the Astropy project.
 
 ### **Detailed Description**
 
 A detailed analysis of each part of the project is described as follows
 
-#### **Implementation of the Normal-Radial-Graded Filter ****(****NRGF)**
+#### **Implementation of the Normal-Radial-Graded Filter \*\***(\***\*NRGF)**
 
 **Motivation**
 
@@ -202,7 +202,7 @@ As we shift outwards from the solar center, we observe a sharp fall in the inten
 
 **How NRGF solves the problem?**
 
- Normalizing radial graded filter (NRGF) uses a simple approach for removing this radial gradient in the image as proposed in this [paper](http://adsabs.harvard.edu/abs/2006SoPh..236..263M) "*The Depiction of Coronal Structure in White-Light Images*". Considering at a particular height (radius, r) we get a circular strip of the coronal region. So for r  = 0 (center) to r = R (some radius) we get a number of such circular strips. For each such strip, we can divide it into small slots each corresponding to the angle measured with respect to the center. For each such slot, we first calculate the mean of the corresponding circular strip intensity, the slot lies in and subtract this mean from that particular slot intensity. Next we calculate the standard deviation of the intensity of the circular strip and divide the previous difference calculated by it. This way we can reduce much of the steepness in the radial density gradient. The main idea is presented in this [issue image](https://github.com/sunpy/sunkit-image/issues/3#issue-298998631).
+Normalizing radial graded filter (NRGF) uses a simple approach for removing this radial gradient in the image as proposed in this [paper](http://adsabs.harvard.edu/abs/2006SoPh..236..263M) "_The Depiction of Coronal Structure in White-Light Images_". Considering at a particular height (radius, r) we get a circular strip of the coronal region. So for r = 0 (center) to r = R (some radius) we get a number of such circular strips. For each such strip, we can divide it into small slots each corresponding to the angle measured with respect to the center. For each such slot, we first calculate the mean of the corresponding circular strip intensity, the slot lies in and subtract this mean from that particular slot intensity. Next we calculate the standard deviation of the intensity of the circular strip and divide the previous difference calculated by it. This way we can reduce much of the steepness in the radial density gradient. The main idea is presented in this [issue image](https://github.com/sunpy/sunkit-image/issues/3#issue-298998631).
 
 **What my work will include**
 
@@ -222,9 +222,9 @@ The proposed algorithm provides an efficient process which normalizes the data l
 
 **What my work will include**
 
-The algorithm has been specified in this [paper](https://link.springer.com/content/pdf/10.1007%2Fs11207-014-0523-9.pdf) "*Multi-Scale Gaussian Normalization for Solar Image Processing"** **.*The[IDL code](http://eagle.imaps.aber.ac.uk/mgn.pro) has already been implemented for the MGN code but some areas of the code have contradiction to the actual algorithm stated in the paper. Firstly its needed to check in which areas the IDL code is inconsistent with the paper. For example here are a few inconsistencies that I found while comparing the IDL code with the corresponding paper algorithm. They are listed in this [thread](https://github.com/sunpy/sunkit-image/issues/1#issuecomment-369625009).
+The algorithm has been specified in this [paper](https://link.springer.com/content/pdf/10.1007%2Fs11207-014-0523-9.pdf) "*Multi-Scale Gaussian Normalization for Solar Image Processing"\*\* \*\*.*The[IDL code](http://eagle.imaps.aber.ac.uk/mgn.pro) has already been implemented for the MGN code but some areas of the code have contradiction to the actual algorithm stated in the paper. Firstly its needed to check in which areas the IDL code is inconsistent with the paper. For example here are a few inconsistencies that I found while comparing the IDL code with the corresponding paper algorithm. They are listed in this [thread](https://github.com/sunpy/sunkit-image/issues/1#issuecomment-369625009).
 
-Two python implementations of the MGN algorithm has been mentioned in this [issue](https://github.com/sunpy/sunpy/pull/1899). One has been implemented by @Cadair [here](https://github.com/sunpy/sunpy/pull/1899/files#diff-ec25d2a41758e53b3ab8c9dca5ab4e96)  and the other one by @ebuchlin [here](https://git.ias.u-psud.fr/ebuchlin/aia-movie/blob/master/medocimage/mgn.py). The output image based on an input*AIA* image data with necessary input parameters needs to be compared among the two python implementations along with the IDL output. After this, we need to check which is more memory efficient and time efficient. I have already worked on comparing the two implementations by seeing the memory utilization of the two codes and also the time taken by each of them. The memory usage comparisons can be seen [here](https://github.com/sunpy/sunkit-image/issues/1).
+Two python implementations of the MGN algorithm has been mentioned in this [issue](https://github.com/sunpy/sunpy/pull/1899). One has been implemented by @Cadair [here](https://github.com/sunpy/sunpy/pull/1899/files#diff-ec25d2a41758e53b3ab8c9dca5ab4e96) and the other one by @ebuchlin [here](https://git.ias.u-psud.fr/ebuchlin/aia-movie/blob/master/medocimage/mgn.py). The output image based on an input*AIA* image data with necessary input parameters needs to be compared among the two python implementations along with the IDL output. After this, we need to check which is more memory efficient and time efficient. I have already worked on comparing the two implementations by seeing the memory utilization of the two codes and also the time taken by each of them. The memory usage comparisons can be seen [here](https://github.com/sunpy/sunkit-image/issues/1).
 
 The output of the two codes proposed by @Cadair and @ebuchlin is shown in this [issue](https://github.com/sunpy/sunkit-image/issues/1#issuecomment-369515706). As it can be seen, the outputs are quite different. So careful investigation needs to be done what are the implementation differences between the two codes and also compare that with the paper. Some of the inconsistencies which I found have been mentioned in [issue 1](https://github.com/sunpy/sunkit-image/issues/1#issuecomment-369625009). Some of the flaws associated with the current implementation in ebuchlin's code are listed [here](https://github.com/sunpy/sunkit-image/issues/1#issuecomment-375879917).
 
@@ -234,7 +234,7 @@ Also in addition the main MGN function in the code may be broken down to sub-fun
 
 **Motivation**
 
-Detection of coronal loops in solar images (*TRACE, SDO/AIA*) is an important aspect while analysing solar images. Coronal loops can be found in regions closer to sunspots and active regions in the Sun. We can derive specific information about the coronal loop structure by detecting such loops and also gain knowledge about the coronal heating problem. Hence we need a pattern recognition algorithm that can segment the solar image into different regions thereby, extracting finer details of one-dimensional curvilinear features from the image.
+Detection of coronal loops in solar images (_TRACE, SDO/AIA_) is an important aspect while analysing solar images. Coronal loops can be found in regions closer to sunspots and active regions in the Sun. We can derive specific information about the coronal loop structure by detecting such loops and also gain knowledge about the coronal heating problem. Hence we need a pattern recognition algorithm that can segment the solar image into different regions thereby, extracting finer details of one-dimensional curvilinear features from the image.
 
 **How the algorithm solves the problem**
 
@@ -242,17 +242,17 @@ The proposed algorithm in the [paper](https://arxiv.org/pdf/1307.5046.pdf) imple
 
 The OCCULT Algorithm works in 4 steps
 
-* **Background suppression** - This step is actually needed to deal with noisy data where we want to suppress any structure detection in the background. The [paper](https://arxiv.org/pdf/1307.5046.pdf) presents a novel approach of setting the lower intensity values of the image to the median intensity multiplied by a constant factor qmed. The parts of the image having intensity less than this base value are rendered a constant value. This can be easily implemented in terms of code, where by in the map data we check for such low intensity values (zmin) which will be set to a constant  k, where k is the product of the median intensity of the map data multiplied by qmed. The IDL code accordingly does that in its code under [MINIMUM FLUX CORRECTION](https://hesperia.gsfc.nasa.gov/ssw/packages/mjastereo/idl/tracing_auto.pro)
+- **Background suppression** - This step is actually needed to deal with noisy data where we want to suppress any structure detection in the background. The [paper](https://arxiv.org/pdf/1307.5046.pdf) presents a novel approach of setting the lower intensity values of the image to the median intensity multiplied by a constant factor qmed. The parts of the image having intensity less than this base value are rendered a constant value. This can be easily implemented in terms of code, where by in the map data we check for such low intensity values (zmin) which will be set to a constant k, where k is the product of the median intensity of the map data multiplied by qmed. The IDL code accordingly does that in its code under [MINIMUM FLUX CORRECTION](https://hesperia.gsfc.nasa.gov/ssw/packages/mjastereo/idl/tracing_auto.pro)
 
-* **High Pass Filtering and Low Pass Filtering** The low pass filter can be used to smooth out the data and remove redundant noise from the data, while the high pass filter enhances the fine structure. The IDL version of the code implements the high pass filter mechanism using the smooth function in [tracing_auto](https://hesperia.gsfc.nasa.gov/ssw/packages/mjastereo/idl/tracing_auto.pro).
+- **High Pass Filtering and Low Pass Filtering** The low pass filter can be used to smooth out the data and remove redundant noise from the data, while the high pass filter enhances the fine structure. The IDL version of the code implements the high pass filter mechanism using the smooth function in [tracing_auto](https://hesperia.gsfc.nasa.gov/ssw/packages/mjastereo/idl/tracing_auto.pro).
 
-* **Loop Structure Tracing** Here we wish to find the loop trajectory or the path. So we start with the position having the maximum flux intensity and from that point we start tracking it in a bi-directional manner, based on the direction of the ridge with maximum flux. It has been implemented in the IDL code [in this portion](https://hesperia.gsfc.nasa.gov/ssw/packages/mjastereo/idl/tracing_step.pro).
+- **Loop Structure Tracing** Here we wish to find the loop trajectory or the path. So we start with the position having the maximum flux intensity and from that point we start tracking it in a bi-directional manner, based on the direction of the ridge with maximum flux. It has been implemented in the IDL code [in this portion](https://hesperia.gsfc.nasa.gov/ssw/packages/mjastereo/idl/tracing_step.pro).
 
-* **Loop Subtraction in Residual Image** - Once a full loop structure has been traced, we don't want to rescan the former area of the detected loop for the next iteration of the algorithm. From an implementation point of view, we can set the former area intensity values to 0 and hence when we iterate for checking the maximum flux intensity, these regions will not come into picture. I made a list of which of the IDL codes performs what function in this [issue](https://github.com/sunpy/sunkit-image/issues/9#issuecomment-368243951).
+- **Loop Subtraction in Residual Image** - Once a full loop structure has been traced, we don't want to rescan the former area of the detected loop for the next iteration of the algorithm. From an implementation point of view, we can set the former area intensity values to 0 and hence when we iterate for checking the maximum flux intensity, these regions will not come into picture. I made a list of which of the IDL codes performs what function in this [issue](https://github.com/sunpy/sunkit-image/issues/9#issuecomment-368243951).
 
 **What my work will include**
 
-I have prepared a rough pseudo-code implementation of the proposed algorithm and have uploaded them in a [gist](https://gist.github.com/prateekiiest/993d1a1cd0a8a25ce8675c56bc534689). I plan to implement the algorithm in a modular fashion by writing separate functions for *background suppression*, *filtering* , *loop tracing* and the*loop subtraction* part to provide more clarity to the user. Finally once done, the output needs to be cross-checked with that of the IDL implementation and the output of the algorithm needs to be verified (using TRACE Data).  After this, I will work on documenting the relevant portions of the algorithm along with working on some examples demonstrating the working of the algorithm. In the end the code needs to be thoroughly tested before finally merging into the main package.
+I have prepared a rough pseudo-code implementation of the proposed algorithm and have uploaded them in a [gist](https://gist.github.com/prateekiiest/993d1a1cd0a8a25ce8675c56bc534689). I plan to implement the algorithm in a modular fashion by writing separate functions for _background suppression_, _filtering_ , _loop tracing_ and the*loop subtraction* part to provide more clarity to the user. Finally once done, the output needs to be cross-checked with that of the IDL implementation and the output of the algorithm needs to be verified (using TRACE Data). After this, I will work on documenting the relevant portions of the algorithm along with working on some examples demonstrating the working of the algorithm. In the end the code needs to be thoroughly tested before finally merging into the main package.
 
 #### **Implementation of Image Resampling**
 
@@ -262,7 +262,7 @@ Image Resampling forms one of the most crucial steps in solar image data analysi
 
 **How the algorithm solves the problem**
 
-The following [paper](https://link.springer.com/article/10.1023%2FB%3ASOLA.0000021743.24248.b0) "*On Resampling of Solar Images*” introduces a novel method to perform resampling of a single pixel under an arbitrary coordinate transformation. Considering a nxn 2D image,the algorithm first calculates the inverse jacobian matrix of the  subroutine Ci ( that returns inverse-mapped vector of the input pixel vector). It then works on calculating the Jacobian's singular values by working on the singular value decomposition and finally filters out noise through hanning filter and gaussian filter. There has been several optimization techniques for this that have been proposed in this paper which I would try to implement once the main algorithm gets implemented.
+The following [paper](https://link.springer.com/article/10.1023%2FB%3ASOLA.0000021743.24248.b0) "_On Resampling of Solar Images_” introduces a novel method to perform resampling of a single pixel under an arbitrary coordinate transformation. Considering a nxn 2D image,the algorithm first calculates the inverse jacobian matrix of the subroutine Ci ( that returns inverse-mapped vector of the input pixel vector). It then works on calculating the Jacobian's singular values by working on the singular value decomposition and finally filters out noise through hanning filter and gaussian filter. There has been several optimization techniques for this that have been proposed in this paper which I would try to implement once the main algorithm gets implemented.
 
 **What my work will include**
 
@@ -348,17 +348,17 @@ I would still contribute to this project after GSOC ends. If I can finish the pr
 
 ## **Software Packages to be used**
 
-* **Sunpy** - modules to be used mainly include sunpy.coordinates and sunpy.map
+- **Sunpy** - modules to be used mainly include sunpy.coordinates and sunpy.map
 
-* **Astropy** - modules like astropy.units , astropy.wcs
+- **Astropy** - modules like astropy.units , astropy.wcs
 
-* **Scipy** - Some simple image processing modules like gamma transformation
+- **Scipy** - Some simple image processing modules like gamma transformation
 
-* **Skimage** -Modules under skimage like for normalization purposes
+- **Skimage** -Modules under skimage like for normalization purposes
 
-* **Numpy** - Numpy will be used majorly throughout the whole sunkit project
+- **Numpy** - Numpy will be used majorly throughout the whole sunkit project
 
-* **Matplotlib** -  will be used for plotting the maps, the original ones and the processed ones.
+- **Matplotlib** - will be used for plotting the maps, the original ones and the processed ones.
 
 ## **How I will successfully complete the project**
 
@@ -380,17 +380,17 @@ I have not participated in GSoC before. This is the first time that I would be p
 
 **Are you also applying to other projects?**
 
-SunPy is the only organisation I am applying to and I am applying to another project *Transition to Astropy Time* under SunPy. But this project is my first priority among the two .
+SunPy is the only organisation I am applying to and I am applying to another project _Transition to Astropy Time_ under SunPy. But this project is my first priority among the two .
 
 ### **Commitment**
 
-* I don't have any other internships or work for the summer. I don't have any other plans to go on vacation.
+- I don't have any other internships or work for the summer. I don't have any other plans to go on vacation.
 
-* My classes for the new semester will begin around August 2nd, but I would still be able to give sufficient time for the project as academic load is very less during the initial few weeks of the semester. Hence it will not be much of a problem during the final week. I will be able to spare 30-35 hours for the project per week easily.
+- My classes for the new semester will begin around August 2nd, but I would still be able to give sufficient time for the project as academic load is very less during the initial few weeks of the semester. Hence it will not be much of a problem during the final week. I will be able to spare 30-35 hours for the project per week easily.
 
-* Also, because my summer vacation will be starting on May 3, I will start working on the project early so that I can try to complete the project well before the deadline ( around 1-2 weeks before the deadline ).
+- Also, because my summer vacation will be starting on May 3, I will start working on the project early so that I can try to complete the project well before the deadline ( around 1-2 weeks before the deadline ).
 
-* I have my semester exams from around 22nd of April to 1 May. So I will not be able to contribute much time to the project work during this time. Still I will try to devote 2-3 hours during the weekdays to do my work. After May 1 till May 14 (Community Bonding Period) I will be able to discuss with mentors more about the details of the project goals.
+- I have my semester exams from around 22nd of April to 1 May. So I will not be able to contribute much time to the project work during this time. Still I will try to devote 2-3 hours during the weekdays to do my work. After May 1 till May 14 (Community Bonding Period) I will be able to discuss with mentors more about the details of the project goals.
 
 ## **Eligibility**
 

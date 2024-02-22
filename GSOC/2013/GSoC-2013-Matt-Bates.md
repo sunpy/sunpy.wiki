@@ -110,12 +110,12 @@ Buffer period to be used to finish previous milestones or if time allows complet
 
 ## Contributions to SunPy
 
-* [split(int) function added to time_range](https://github.com/sunpy/sunpy/pull/428)
+- [split(int) function added to time_range](https://github.com/sunpy/sunpy/pull/428)
 
 ## Code Samples
 
-* My current group project in C++, showing knowledge many things including working with external libraries: [Terraria Clone](https://github.com/rmbreak/terraria-clone)
-* My past project in Java, showing web interactions relevant to the projects: [Zombies!](http://www.mediafire.com/download.php?4o1q659fbw85l28)
-* My group mobile app hackathon project working with Dominion Enterprises' Boats.com API, showing knowledge using databases: [Boat Thing](https://github.com/dominionenterprises/dmm-hacku)
+- My current group project in C++, showing knowledge many things including working with external libraries: [Terraria Clone](https://github.com/rmbreak/terraria-clone)
+- My past project in Java, showing web interactions relevant to the projects: [Zombies!](http://www.mediafire.com/download.php?4o1q659fbw85l28)
+- My group mobile app hackathon project working with Dominion Enterprises' Boats.com API, showing knowledge using databases: [Boat Thing](https://github.com/dominionenterprises/dmm-hacku)
 
 Thanks to [Ankit Agrawal](https://github.com/sunpy/sunpy/wiki/GSoC-2013--Ankit-Agrawal) for the help setting up this page

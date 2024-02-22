@@ -4,7 +4,7 @@ Increase SunPy's Image processing capability, image alignment, rotation and warp
 
 Name: Pouyan Azari
 Email: pouyan.azari (at) uni-wuerzburg.de, pouaza-4 (at) student.ltu.se
-Studies: 2Year Space Science and Technology Student at Lulea Technical University in Sweden. Bachelor in  Aerospace Computer Science from University of Würzburg in Germany.
+Studies: 2Year Space Science and Technology Student at Lulea Technical University in Sweden. Bachelor in Aerospace Computer Science from University of Würzburg in Germany.
 Languages: English, German
 Github Handle: pouyana
 
@@ -26,23 +26,35 @@ Increase SunPy's Image processing capability, image alignment, rotation and warp
 
 Getting familiar with sunpy and scikit image.
 Find the difference between sunpy.image.Crotate and skimage.transform
+
 ## Week 3/6
+
 Writing the equivalent of C code with the help of scikit-image
 Writing test cases.
+
 ## Week 7/8
+
 Working on fine-alignment problem
 Writing test cases
+
 ## Week 8/10
+
 Working on the last part of the purpose idea which involves analysis of sun surface futures.
 Writing test case
+
 ## Week 11/12
+
 Working on what's left or missing.
+
 ## Week 13/14
+
 Documentation
 
 # Platforms:
+
 Linux(variety of distros), Windows 7, Windows 8, (Mac OSx if needed)
 
 # Availability:
+
 Available everyday from 10-18
 ETC+1 (Berlin or Stockholm time)

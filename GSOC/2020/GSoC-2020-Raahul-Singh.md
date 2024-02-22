@@ -30,17 +30,17 @@ For the forecasting, the biggest challenge would be the data preprocessing and m
 For any machine learning project, the preprocessing plays a major role in the ability of the learning algorithm to learn from the data set.
 In the Sunspotter data set, there is a significant bias. The following is a list of the percentage of positive samples per class (not mutually exclusive):
 
-| Forecasting Parameter  | Percentage of Positive samples         |
-| ---                    | ---                                    |
-|No-flare                |24.00%                                  |
-|C1flr12hr               |11.37%                                  |
-|C1flr24hr               |14.40%                                  |
-|C5flr12hr               | 8.12%                                  |
-|C5flr24hr               | 8.97%                                  |
-|M1flr12hr               | 7.22%                                  |
-|M1flr24hr               | 7.55%                                  |
-|M5flr12hr               | 7.56%                                  |
-|M5flr24hr               | 7.66%                                  |
+| Forecasting Parameter | Percentage of Positive samples |
+| --------------------- | ------------------------------ |
+| No-flare              | 24.00%                         |
+| C1flr12hr             | 11.37%                         |
+| C1flr24hr             | 14.40%                         |
+| C5flr12hr             | 8.12%                          |
+| C5flr24hr             | 8.97%                          |
+| M1flr12hr             | 7.22%                          |
+| M1flr24hr             | 7.55%                          |
+| M5flr12hr             | 7.56%                          |
+| M5flr24hr             | 7.66%                          |
 
 - For dealing with this problem, I propose using a method similar to the one described in the paper `Predicting Solar Flares Using a Novel Deep Convolutional Neural Network` [Xuebao Li, Yanfang Zheng, et al 2020](https://iopscience.iop.org/article/10.3847/1538-4357/ab6d04/pdf).
 - For the sake of conciseness, the main ideas are:
@@ -58,9 +58,10 @@ I, therefore, propose to use an Autoencoder to distil the information in the ima
 
 - Autoencoder is an unsupervised artificial neural network that learns how to efficiently compress and encode data then learns how to reconstruct the data back from the reduced encoded representation to a representation that is as close to the original input as possible. Autoencoder, by design, reduces data dimensions by learning how to ignore the noise in the data.
 
-    Here are some awesome resources on Autoencoders:
-    1. [An introduction to different flavours of Autoencoders](https://www.jeremyjordan.me/autoencoders/)
-    2. [What Regularized Auto-Encoders Learn from the Data Generating Distribution](https://arxiv.org/abs/1211.4246)
+  Here are some awesome resources on Autoencoders:
+
+  1. [An introduction to different flavours of Autoencoders](https://www.jeremyjordan.me/autoencoders/)
+  2. [What Regularized Auto-Encoders Learn from the Data Generating Distribution](https://arxiv.org/abs/1211.4246)
 
 - In addition to being used with a neural network, this lower-dimensional encoding can also be fed to simpler Machine Learning models. In my experience, the complexity and the representation of data plays a very important role in any learning task. If with simpler models, we can get results comparable to computationally heavy black box algorithms like neural networks, we should prefer them as they are easier to debug and explain.
 
@@ -87,16 +88,16 @@ I shall also take inspiration from popular blogs with [some nice code references
 I plan on implementing various algorithms in order of increasing model complexity.
 These models will map various inputs to the following forecast parameters.
 
-| Forecast Parameter     | Description                                                            |
-| ---                    | ---                                                                    |
-| `c1flr12hr`            | at least one C1.0 or greater flare within 12 hr after the observation. |
-| `c1flr24hr`            | at least one C1.0 or greater flare within 24 hr after the observation. |
-| `c5flr12hr`            | at least one C5.0 or greater flare within 12 hr after the observation. |
-| `c5flr24hr`            | at least one C5.0 or greater flare within 24 hr after the observation. |
-| `m1flr12hr`            | at least one M1.0 or greater flare within 12 hr after the observation. |
-| `m1flr24hr`            | at least one M1.0 or greater flare within 24 hr after the observation. |
-| `m5flr12hr`            | at least one M5.0 or greater flare within 12 hr after the observation. |
-| `m5flr24hr`            | at least one M5.0 or greater flare within 24 hr after the observation. |
+| Forecast Parameter | Description                                                            |
+| ------------------ | ---------------------------------------------------------------------- |
+| `c1flr12hr`        | at least one C1.0 or greater flare within 12 hr after the observation. |
+| `c1flr24hr`        | at least one C1.0 or greater flare within 24 hr after the observation. |
+| `c5flr12hr`        | at least one C5.0 or greater flare within 12 hr after the observation. |
+| `c5flr24hr`        | at least one C5.0 or greater flare within 24 hr after the observation. |
+| `m1flr12hr`        | at least one M1.0 or greater flare within 12 hr after the observation. |
+| `m1flr24hr`        | at least one M1.0 or greater flare within 24 hr after the observation. |
+| `m5flr12hr`        | at least one M5.0 or greater flare within 12 hr after the observation. |
+| `m5flr24hr`        | at least one M5.0 or greater flare within 24 hr after the observation. |
 
 The accuracy of the model in predicting these parameters would be its accuracy in forecasting the solar weather.
 
@@ -117,11 +118,11 @@ This project will have the following deliverables:
 
 ### Timeline
 
-___
+---
 
 #### Community Bonding Period
 
-___
+---
 
 - The basic layout for implementing the Search Events Object shall be designed at this time. I would take into account the work done in the FIDO project and work towards implementing the Search Events Object as per our requirement. The efforts on this project will also complement the FIDO metadata project with tools and uses cases.
 
@@ -134,11 +135,11 @@ ___
 
   [Glicko](https://github.com/sublee/glicko) is an implementation I found on GitHub that I can fork and use according to our data set.
 
-___
+---
 
 #### Coding Period Begins
 
-___
+---
 
 #### Week 1
 
@@ -183,14 +184,15 @@ ___
 - This will be a buffer week to ensure :
 
 * The Search Events Object is implemented, fully documented and well tested.
+
 - We have all the Exploratory Data analysis plots for SunPy Examples Gallery.
 - The basic Machine Learning model is up and running.
 
-___
+---
 
 #### Phase 1 Evaluation
 
-___
+---
 
 #### Week 5
 
@@ -202,12 +204,12 @@ ___
 
 - The best performing algorithm shall be trained and tested on this reduced data set. It is expected to give a boost in the prediction accuracy.
 
-#### Week 6 -  Week 7
+#### Week 6 - Week 7
 
 - At this point, we move into the domain of Deep Learning.
 
 - For week 6, I shall be implementing a Deep Convolution Neural Network based on the paper, <br/>
- `Deep Learning-Based Solar Flare Forecasting Model. I. Results for Line-of-sight Magnetograms` [Huang et al.](https://iopscience.iop.org/article/10.3847/1538-4357/aaae00/pdf)
+  `Deep Learning-Based Solar Flare Forecasting Model. I. Results for Line-of-sight Magnetograms` [Huang et al.](https://iopscience.iop.org/article/10.3847/1538-4357/aaae00/pdf)
 
 - We begin using the images of the Active Regions obtained from [sunspotter](http://www.sunspotter.org) and map them to the flare observation labels.
 
@@ -228,11 +230,12 @@ This shall be implemented using either the PyTorch or TensorFlow2.0 libraries, w
 - Comparing the results with the un-augmented network, we shall have further evidence whether the ELO complexity score correlates to the flare production or not.
 
 This shall be implemented using either the PyTorch or TensorFlow2.0 libraries, which shall be decided after discussing with the mentors.
-___
+
+---
 
 #### Phase 2 Evaluation
 
-___
+---
 
 #### Week 9 - Week 10
 
@@ -255,11 +258,11 @@ This shall be a rather unchartered territory and I will give a full two weeks to
 
 - The final week shall be used to add final touches to the deliverables.
 
-___
+---
 
 #### Final Evaluation
 
-___
+---
 
 ## Personal Info
 
@@ -278,9 +281,9 @@ ___
 - Programming Languages: Python, C++, C, Java(Basic knowledge)
 - Contributions to SunPy:
   - As of writing this proposal, [I have 8 merged and 5 WIP PRs on SunPy repo.](https://github.com/sunpy/sunpy/pulls?q=is%3Apr+Raahul+Singh+is%3Aclosed)
-   <br/>Some prominent ones are :
+    <br/>Some prominent ones are :
     - [Significant reducuction of the download time for the data set used in this project through the HelioViewer API.](https://github.com/sunpy/sunpy/pull/3862)
-    - [Rectangle coordinate parser to support multiple ways of specifying rectangular regions of  interest.](https://github.com/sunpy/sunpy/pull/3737)
+    - [Rectangle coordinate parser to support multiple ways of specifying rectangular regions of interest.](https://github.com/sunpy/sunpy/pull/3737)
     - [Integrating parfive==1.1rc2 with SunPy.](https://github.com/sunpy/sunpy/pull/3822)
     - [Implementing Limb Darkening correction.](https://github.com/sunpy/sunpy/pull/3728)
     - [Informing user when and what coordinate information may be missing when making a map.](https://github.com/sunpy/sunpy/pull/3692)

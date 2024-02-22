@@ -20,7 +20,7 @@
 
 - Mail: sashankmishra27@gmail.com or iit2016515@iiita.ac.in
 
-* * *
+---
 
 ### University Information
 
@@ -32,7 +32,7 @@
 
 - Graduation Year: 2020
 
-* * *
+---
 
 ### Experience In Programming
 
@@ -48,7 +48,7 @@
 
 - I was the Google Code-In 2019 mentor for the **TensorFlow** organization. I mentored school children to start open-source contributions and introduced them to Machine Learning.
 
-- I have been one of the heads of the Technical Club of my college and gave various workshops discussing the importance of open source development, usage of Git,  and other topics.
+- I have been one of the heads of the Technical Club of my college and gave various workshops discussing the importance of open source development, usage of Git, and other topics.
 
 #### RELEVANT PULL REQUESTS
 
@@ -85,7 +85,7 @@
 
 </table>
 
-* * *
+---
 
 ### Interest In OpenAstronomy
 

@@ -31,6 +31,7 @@ python, science, solar physics
 New and Simplified BSD licenses
 
 #### Logo URL
+
 <https://raw2.github.com/sunpy/sunpy-logo/master/generated/sunpy_icon_64x64.png>
 
 #### Ideas list
@@ -38,23 +39,27 @@ New and Simplified BSD licenses
 [[Gsoc 2014 ideas]]
 
 #### Mailing list
+
 <https://groups.google.com/d/forum/sunpy-dev>
 
 #### Organization home page url
+
 <http://www.sunpy.org/>
 
 #### IRC channel
 
-```#sunpy``` on Freenode
+`#sunpy` on Freenode
 
 #### Feed URL
 
 #### Google+ URL
+
 <https://plus.google.com/+SunpyOrg>
 
 #### Twitter URL
 
 #### Blog page
+
 <http://sunpy.org/blog/>
 
 #### Facebook URL
@@ -70,7 +75,7 @@ Veteran
 #### Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
 
 SunPy is a community-developed, free and open-source solar data analysis environment for Python. In the solar community almost all of the data is available for free to the public as per NASA policy. Unfortunately the tools to explore and analyze that data are mostly written for a proprietary analysis environment (IDL). The goal of SunPy is to enable anyone to use and analyze solar data thereby empowering the public and expanding the community of solar scientists. By participating in the Google Summer of Code we expect to not only help us expand SunPy by incorporating new functionality, but also promote our efforts in other communities beside solar physics and hopefully attract new contributors.
-SunPy has successfully participated in the ESA Summer Of Code In Space program, through which we have had three students contribute to SunPy's development and two students from last year GSOC programme (under the Python Software Foundation).  All the six students have been from computer science, this has improved SunPy's code considerably while teaching the solar physicist who are contributing to the development process.   We hope to gain more quality in the code and new developers to the team (three of the six students are active in our community), while using this opportunity to introduce our potential summer student(s) to astronomy and solar physics.
+SunPy has successfully participated in the ESA Summer Of Code In Space program, through which we have had three students contribute to SunPy's development and two students from last year GSOC programme (under the Python Software Foundation). All the six students have been from computer science, this has improved SunPy's code considerably while teaching the solar physicist who are contributing to the development process. We hope to gain more quality in the code and new developers to the team (three of the six students are active in our community), while using this opportunity to introduce our potential summer student(s) to astronomy and solar physics.
 
 #### How many potential mentors do you have for this year's program? What criteria did you use to select them?
 

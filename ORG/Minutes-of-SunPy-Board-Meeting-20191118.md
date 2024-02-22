@@ -10,16 +10,16 @@
 
 ### Agenda
 
-* **SunPy Roles**
-* **NumFocus Summit Report**
-* **Python in Heliophysics Report**
-* **SunPy Survey and Papers**
-* **SunPy Coordination Meeting**
-* **Instrument Package Working Group**
-* **OpenAstronomy**
-* **Other Business**
+- **SunPy Roles**
+- **NumFocus Summit Report**
+- **Python in Heliophysics Report**
+- **SunPy Survey and Papers**
+- **SunPy Coordination Meeting**
+- **Instrument Package Working Group**
+- **OpenAstronomy**
+- **Other Business**
 
-***
+---
 
 ### Meeting Notes
 
@@ -28,7 +28,7 @@
 [List of Proposed Roles](https://demo.codimd.org/rYN6JhH2RzK50QUBzyVcSA?view#)
 
 Discussion of difference between _Affiliated package liaison_ and _Instrument package liaison_<BR>
-    Affiliated package liaison is for a specific set of SunPy-adjacent packages; instrument packages might not be, or want to be, affiliated packages, so needs are different.
+Affiliated package liaison is for a specific set of SunPy-adjacent packages; instrument packages might not be, or want to be, affiliated packages, so needs are different.
 
 How we get this rolling? We don't need a vote, just a "blessing" from the board.<BR>
 Stuart wants to write a blog post, with time commitments estimates, and email the mailing list.
@@ -36,8 +36,8 @@ A PR will be created with a time limit for comments.
 
 Monica got some suggestions from Brigitta at Astropy that she tried to incorporate in the roles list.
 
-* Don't have too many roles – this leads to viscosity in taking action
-* Number of community and technical roles should be balanced, to indicate equal importance.
+- Don't have too many roles – this leads to viscosity in taking action
+- Number of community and technical roles should be balanced, to indicate equal importance.
 
 <U>Actions:</U><BR>
 – blog post and email about available roles<BR>
@@ -47,20 +47,20 @@ Monica got some suggestions from Brigitta at Astropy that she tried to incorpora
 
 Board received an update from Stuart and Monica on the NumFOCUS Summit. Primary topics were:
 
-* Governance:<BR>
-Steven to look over the board governance ([SEP-002](https://github.com/sunpy/sunpy-SEP/blob/master/SEP-0002.md)) and propose edits<BR>
-The current process makes making decisions harder than it needs to be (Steve notes that allowing votes only at board meetings is onerous).<BR>
-Monica will contact Sophie and confirm her appointment as Education and Community lead<BR>
-* Code of Conduct reporting: <BR>
-For example: The [NumFOCUS code of conduct](https://numfocus.org/code-of-conduct) has a direct link to a [Reporting Form](https://numfocus.typeform.com/to/ynjGdT) to register potential violations of the CoC.<BR>
-Sophie will come up with a draft
-Stuart will connect Sophie with Gina at NumFOCUS and Sophie will come up with a draft reporting form.
-* Attracting funding:<BR>
-We should put together a flyer about project vision (why), key target areas (what), and funding needs (how much).<BR>
-SunPy has a mission statement (how we operate), but not much of a vision statement (where we are going)
-* Discourse for SunPy:<BR>
-Stuart applied for and got a free instance.
-This might be more useful for developer communication than board;
+- Governance:<BR>
+  Steven to look over the board governance ([SEP-002](https://github.com/sunpy/sunpy-SEP/blob/master/SEP-0002.md)) and propose edits<BR>
+  The current process makes making decisions harder than it needs to be (Steve notes that allowing votes only at board meetings is onerous).<BR>
+  Monica will contact Sophie and confirm her appointment as Education and Community lead<BR>
+- Code of Conduct reporting: <BR>
+  For example: The [NumFOCUS code of conduct](https://numfocus.org/code-of-conduct) has a direct link to a [Reporting Form](https://numfocus.typeform.com/to/ynjGdT) to register potential violations of the CoC.<BR>
+  Sophie will come up with a draft
+  Stuart will connect Sophie with Gina at NumFOCUS and Sophie will come up with a draft reporting form.
+- Attracting funding:<BR>
+  We should put together a flyer about project vision (why), key target areas (what), and funding needs (how much).<BR>
+  SunPy has a mission statement (how we operate), but not much of a vision statement (where we are going)
+- Discourse for SunPy:<BR>
+  Stuart applied for and got a free instance.
+  This might be more useful for developer communication than board;
 
 <U>Actions:</U><BR>
 – Steven to propose edits to SEP-002.<BR>

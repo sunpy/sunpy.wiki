@@ -4,16 +4,16 @@
 
 1. **Student Information**
 
-* Name: Hemant Khatri
+- Name: Hemant Khatri
 
-* Time Zone : +05:30 GMT
+- Time Zone : +05:30 GMT
 
-* IRC Handle: hemant27
+- IRC Handle: hemant27
 
-* Github ID: [hemantkhatri27](https://github.com/hemantkhatri27)
+- Github ID: [hemantkhatri27](https://github.com/hemantkhatri27)
 
-* Messaging: Google Hangout ([hemant.skhatri@gmail.com](mailto:hemant.skhatri@gmail.com) or  15ucs050@lnmiit.ac.in)
-* Blog:[My Blog](http://hemantskhatri.blog.com/)
+- Messaging: Google Hangout ([hemant.skhatri@gmail.com](mailto:hemant.skhatri@gmail.com) or 15ucs050@lnmiit.ac.in)
+- Blog:[My Blog](http://hemantskhatri.blog.com/)
 
 ```
 DavidPS: Don't forget the link to the blog
@@ -21,31 +21,31 @@ DavidPS: Don't forget the link to the blog
 
 2. **University and Education**
 
-* University: The LNM Institute of Information Technology
+- University: The LNM Institute of Information Technology
 
-* Major: Computer Science and Engineering
+- Major: Computer Science and Engineering
 
-* Current Year : 1st
+- Current Year : 1st
 
-* Graduate Year: 2019
+- Graduate Year: 2019
 
 3. **Programming Experience**
 
-* Intermediate in  C language
-* I recently  worked with a Professor on a research project
-             related to dark matter, dark energy, Gravitational waves in which I
-             worked with GNU plots and also involved a lot of C programming as well.
+- Intermediate in C language
+- I recently worked with a Professor on a research project
+  related to dark matter, dark energy, Gravitational waves in which I
+  worked with GNU plots and also involved a lot of C programming as well.
 
-* Intermediate knowledge of Python and Python for Data Science.
-            I started learning Python about 2 months ago.However I haven't worked on projects involving Python.
+- Intermediate knowledge of Python and Python for Data Science.
+  I started learning Python about 2 months ago.However I haven't worked on projects involving Python.
 
-* I am comfortable in writing programs in Python. Also, I am pretty comfortable working with Matplotlib.
+- I am comfortable in writing programs in Python. Also, I am pretty comfortable working with Matplotlib.
 
-* I did workout all the sample examples given in the
-            documentation analyzed on changing a particular attribute what changes
-            come to the [LightCurve](http://docs.sunpy.org/en/stable/guide/data_types/lightcurve.html)/[Maps](http://docs.sunpy.org/en/stable/guide/data_types/maps.html).
+- I did workout all the sample examples given in the
+  documentation analyzed on changing a particular attribute what changes
+  come to the [LightCurve](http://docs.sunpy.org/en/stable/guide/data_types/lightcurve.html)/[Maps](http://docs.sunpy.org/en/stable/guide/data_types/maps.html).
 
-* I am comfortable working with Git/Github.
+- I am comfortable working with Git/Github.
 
 ```
 DavidPS: Could you add links to examples of the projects you've been involved?
@@ -53,38 +53,38 @@ DavidPS: Could you add links to examples of the projects you've been involved?
 
 4. **Proposal Abstract**
 
-* I intend to take up the SunPy Gallery, Docs, Website upgrades
-            idea. This would involve some research on the SunPy existing tutorials
-            i.e. Lightcurve tutorial, SunPy overview and SunPy 0.6 Release Preview
-            (which support Jupyter )as well as on the existing map and Lightcurves
-            submodules, data clipping, masking, map cubing etc.
+- I intend to take up the SunPy Gallery, Docs, Website upgrades
+  idea. This would involve some research on the SunPy existing tutorials
+  i.e. Lightcurve tutorial, SunPy overview and SunPy 0.6 Release Preview
+  (which support Jupyter )as well as on the existing map and Lightcurves
+  submodules, data clipping, masking, map cubing etc.
 
-* Also it would involve improving the SunPy documentation making
-            it more interactive for new users. Inserting more information on these (
-            Plotting in SunPy, Time in SunPy,Region of interest, Customizing SunPy)
-            would be my aim
+- Also it would involve improving the SunPy documentation making
+  it more interactive for new users. Inserting more information on these (
+  Plotting in SunPy, Time in SunPy,Region of interest, Customizing SunPy)
+  would be my aim
 
-* The work on the website of SunPy involves  writing blogs
-          improving documentation.
+- The work on the website of SunPy involves writing blogs
+  improving documentation.
 
-* For plotting I would use Matplotlib.
+- For plotting I would use Matplotlib.
 
-* I did checkout the [SEP\_007](https://github.com/hemantkhatri27/sunpy-SEP) so I am pretty familiar with what.
-          has been done till now on SunPy.[SEP\_007](https://github.com/sunpy/sunpy-SEP) The proposal makes an API change, which will move LightCurve to follow the API of the Map submodule.
+- I did checkout the [SEP_007](https://github.com/hemantkhatri27/sunpy-SEP) so I am pretty familiar with what.
+  has been done till now on SunPy.[SEP_007](https://github.com/sunpy/sunpy-SEP) The proposal makes an API change, which will move LightCurve to follow the API of the Map submodule.
 
 ```
 DavidPS: It would be better if the links are to the sunpy repository
          (unless you are changing something that you want to show)
 ```
 
-5. **Software Packages  to be used**
-          Numpy, Matplotlib,Scipy,Astropy
-          Numpy : Since, the project involves working with scientific data. This requires the use of Numpy .
-          Matplotlib : It will be used for plotting lightcurves as well as is essential when changing a bit of data of maps submodule.
-          Sphinx : Sphinx is a tool that allows us to create as many restructured documents as we want and then it merges them together into a single website or a book.It uses HTML, LaTeX as its output format. I do have a good knowledge of HTML,LaTeX and have started using Sphinx as well.
-            Since Scipy,Astropy are dependencies of SunPy, I might need them while working on the project.
+5.  **Software Packages to be used**
+    Numpy, Matplotlib,Scipy,Astropy
+    Numpy : Since, the project involves working with scientific data. This requires the use of Numpy .
+    Matplotlib : It will be used for plotting lightcurves as well as is essential when changing a bit of data of maps submodule.
+    Sphinx : Sphinx is a tool that allows us to create as many restructured documents as we want and then it merges them together into a single website or a book.It uses HTML, LaTeX as its output format. I do have a good knowledge of HTML,LaTeX and have started using Sphinx as well.
+    Since Scipy,Astropy are dependencies of SunPy, I might need them while working on the project.
 
-6. **How will I complete the Project**
+6.  **How will I complete the Project**
 
           I started  looking into SunPy about 2-3 weeks back. I was
           pretty active on IRC asking out mentors about SunPy. I am pretty
@@ -105,7 +105,7 @@ DavidPS: It would be better if the links are to the sunpy repository
           improve the gallery and also if I am able to do major changes to SunPy ,
           I will try preparing SunPy enhancement proposals(SEP).
 
-7. **Benefits to the Community**
+7.  **Benefits to the Community**
 
           Since I started my journey of development in SunPy lately I
           might be able to address more issues that beginners face than someone
@@ -115,7 +115,7 @@ DavidPS: It would be better if the links are to the sunpy repository
           developers will be solved as my main aim would be to work on
           documentation, website etc.
 
-8. **Open Source experience**
+8.  **Open Source experience**
 
           **Google Code-In 2015**: I participated in Google Code-In 2015 and
           was successful in completing a task under the community FOSSAsia in
@@ -132,12 +132,12 @@ DavidPS: add links to these, that way mentors can get a better picture of
           Recently I made 2 pull requests:
 
 1. [\#1710](https://github.com/sunpy/sunpy/pull/1710): It involved
-    change in Developer's guide document, also changed another file for
-    the issue [\#1704](https://github.com/sunpy/sunpy/issues/1704).
+   change in Developer's guide document, also changed another file for
+   the issue [\#1704](https://github.com/sunpy/sunpy/issues/1704).
 
 2. [\#1707](https://github.com/sunpy/sunpy/pull/1707): This pull
-    request tried to make a diskspace check before downloading sample
-    data . My work on this is still on.
+   request tried to make a diskspace check before downloading sample
+   data . My work on this is still on.
 
 I have been a Ubuntu user for more than 6 months .
 
@@ -147,7 +147,7 @@ I have been a Ubuntu user for more than 6 months .
 
 This period will be dedicated to knowing about the project more and
 more. I would seek answers as in what format(bug fixes, tutorials,
-SEP's)  do my mentors want me to improve the website and the
+SEP's) do my mentors want me to improve the website and the
 documentation(Region Of Interest ,Customizing SunPy etc), which
 subtopics does the SunPy community expect me to focus on the most.
 
@@ -157,7 +157,7 @@ This period will be dedicated to inserting tasks in the Docs and
 refactoring the Net Documentation. Probably improving present docs and
 inserting new ones in SunPy User Guide (mainly Plotting in SunPy, Time
 in SunPy, Region of Interest, Customizing SunPy) would be my main
-target. Some  Possible options would be:
+target. Some Possible options would be:
 
 1. Adding histogram, customization using Matplotlib basic tutorial
 
@@ -187,7 +187,7 @@ This period will be dedicated to improving and adding examples to SunPy
 gallery. Probably a SunPy map tutorial,also I plan to add some video
 tutorials on basics of Lightcurves and Maps.These videos will be of 5-10 minutes that would teach basic concepts as well as how to plot maps and lightcurves, modifying them etc.(10 days)
 
- Also, the main task would
+Also, the main task would
 be to make full use of Jupyter notebooks (which I would have learned by
 then).I would mentors' guidance regarding Jupyter notebooks and how well I can make use of it. Adding tutorials for various options available with Matplotlib
 could be one option as well.(15-20 days)
@@ -203,7 +203,7 @@ DavidPS: a break down as the block above would be helpful.
 Insert Tasks for the Website would be done in this period.Website has a pretty old-fashioned layout. I plan
 make the website layout a bit better by adding background images in the [About](http://sunpy.org/about/) and [Blog](http://sunpy.org/blog/index.html) webpage. Also here I would review my work on the website continuously in my college. (7-10 days)
 
- A much need FAQ section could be added to the website. Also, if time
+A much need FAQ section could be added to the website. Also, if time
 permits I would add some tutorials for Astropy as well. FAQ section would contain questions related to Google Summer of Code, how to start contributing , fixing issues, using Git/Github etc. (5 days)
 
 Would look forward to some bug fixing or further changes in
@@ -234,10 +234,10 @@ day for the project.
 Also due to a family function in mid-June I might take 2 days off.
 Rest I have no other summer plans so would be working around 6-7 hours a
 day making it around 35-40 hours a week. I have 24\*7 access to
-high-speed  internet. I have not participated in GSoC before and I am
+high-speed internet. I have not participated in GSoC before and I am
 not applying to any other organization .
 
-11. **About  Me**
+11. **About Me**
 
 I am a first-year Undergrad at The LNM Institute of Information
 Technology, Jaipur, India.

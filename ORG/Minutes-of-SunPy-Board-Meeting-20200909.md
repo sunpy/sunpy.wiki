@@ -1,8 +1,7 @@
 **Present**: Bin Chen, Tiago Pereira, Russel Hewett, Monica Bobra, Steven Christe, Stuart Mumford, Kevin Reardon, David Perez-Suarez, Jack Ireland
 **Absent**: Sabrina Savage, Jack Ireland (came at end of meeting)
 
-Meeting Notes
--------------
+## Meeting Notes
 
 There may be difficulties in recruiting new board members at this time.
 Ask current expired members to continue in the interim (Steven and David agree).
@@ -11,8 +10,7 @@ Sabrina indicated the desire to step down.
 Plan for electing or renewing board members in ~January 2021 (before we lose a quorum).
 _Stuart_: possibly split Executive Director into an Executive Board, and convert current board into an “Advisory Board”
 
-Actions
--------
+## Actions
 
 **Motion**: Reappoint Steven and David to Board, for a period from March 2020 to March 2022.
 **Approved**: Monica, Bin, Russell, Stuart, Tiago, Kevin
@@ -43,6 +41,6 @@ Russell: Lecture series - science topics but enabled by SunPy. Or a SunPy fellow
 
 Future plans:
 
-* Have a couple meetings in next 1-2 months to:
-  * Discuss SPD coordination plans
-  * Discuss future SunPy governance
+- Have a couple meetings in next 1-2 months to:
+  - Discuss SPD coordination plans
+  - Discuss future SunPy governance

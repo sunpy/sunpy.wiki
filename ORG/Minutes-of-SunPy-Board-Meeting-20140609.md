@@ -23,6 +23,7 @@
 - Vote is held on the acceptance of the Units SEP (SEP-0004: using AstroPy units within SunPy). Result: **6-0 in favour of the clause.**
 
 - **Lead Developer report:**
+
   - Sunpy 0.4.1 has been released.
   - Currently SunPy has problems compiling under Anaconda 2.0. Working on a solution.
   - Travis is now set up to run in parallel, to speed up testing of PRs. Still outstanding issues with Travis timing out when downloading data or querying web-based services like VSO.

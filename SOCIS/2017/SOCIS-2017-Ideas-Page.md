@@ -1,12 +1,12 @@
 ### X-ray VIsibility Synthesis ImagiNg or Xray-VISION
 
-*Suggested Mentor(s):* [Shane Maloney](),
+_Suggested Mentor(s):_ [Shane Maloney](),
 
-*Difficulty:* Intermediate/Advanced
+_Difficulty:_ Intermediate/Advanced
 
-*Astronomy knowledge needed:* Fourier Transform knowledge nice to have but not essential
+_Astronomy knowledge needed:_ Fourier Transform knowledge nice to have but not essential
 
-*Programming skills:* Python
+_Programming skills:_ Python
 
 #### Description
 
@@ -19,10 +19,10 @@ different methodologies have been developed to solve this problem.
 The objective of this project is to create an afiliated package which will
 provide high-level access to generalised algorithms such as but not limited to:
 
-* [CLEAN](http://adsabs.harvard.edu/abs/1974A%26AS...15..417H)
-* [Multiscale CLEAN](https://ieeexplore.ieee.org/document/4703304/)
-* [MEM](http://iopscience.iop.org/article/10.1086/498225)
-* PIXON [1](iopscience.iop.org/article/10.1086/133207), [2](adsabs.harvard.edu/abs/2001MNRAS.324..108E).
+- [CLEAN](http://adsabs.harvard.edu/abs/1974A%26AS...15..417H)
+- [Multiscale CLEAN](https://ieeexplore.ieee.org/document/4703304/)
+- [MEM](http://iopscience.iop.org/article/10.1086/498225)
+- PIXON [1](iopscience.iop.org/article/10.1086/133207), [2](adsabs.harvard.edu/abs/2001MNRAS.324..108E).
 
 This could be accomplished by creating pure python implementations (preferred),
 creating wrappers around existing implementations or a combination of both. This
@@ -46,13 +46,13 @@ project and present tasks and timeline for completion.
 
 ### sunkit-image
 
-*Suggested Mentor(s):* [Jack Ireland](https://github.com/wafels), [Stuart Mumford](http://github.com/Cadair)
+_Suggested Mentor(s):_ [Jack Ireland](https://github.com/wafels), [Stuart Mumford](http://github.com/Cadair)
 
-*Difficulty:* Beginner
+_Difficulty:_ Beginner
 
-*Astronomy knowledge needed:* None
+_Astronomy knowledge needed:_ None
 
-*Programming skills:* Python
+_Programming skills:_ Python
 
 In this project you would create the foundations of the 'sunkit-image' SunPy
 affiliated package, a package to contain image processing routines and
@@ -78,12 +78,12 @@ the following goals (roughly in this order):
 optional extras:
 
 6. Refactor and write a Python wrapper for [FLCT](https://arxiv.org/abs/0712.4289) [code](http://solarmuri.ssl.berkeley.edu/overview/publicdownloads/software.html).
-8. Implement image alignment using feature detection and tracking. [Example](http://scikit-image.org/docs/dev/auto_examples/features_detection/plot_brief.html)
+7. Implement image alignment using feature detection and tracking. [Example](http://scikit-image.org/docs/dev/auto_examples/features_detection/plot_brief.html)
 
 **Expected Outcomes**
 
-* Have copied in and documented and tested the MGN code.
-* Have opened a PR to SunPy to convert the `sunpy.physics` module to use `sunpy.coordinates`.
-* Have implemented the Map warping code.
-* Have got the SunPy PR for coordinates in `sunpy.physics` merged.
-* Have implemented OCCULT-2.
+- Have copied in and documented and tested the MGN code.
+- Have opened a PR to SunPy to convert the `sunpy.physics` module to use `sunpy.coordinates`.
+- Have implemented the Map warping code.
+- Have got the SunPy PR for coordinates in `sunpy.physics` merged.
+- Have implemented OCCULT-2.

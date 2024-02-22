@@ -21,6 +21,7 @@
 **Topic 1:**
 
 - 2 new releases: 0.8.4 & 0.8.3
+
   - 0.8.4 required for AstroPy compatibility
   - 0.8.3 does not currently work with AstroPy due to an issue with a bug fix
 
@@ -45,6 +46,7 @@ New VSO/SunPy liaison
 **Topic 3:**
 
 - SPD committee agenda item:
+
   - Jack will present request to SPD committee at upcoming TESS meeting
 
 - TESS presentations:
