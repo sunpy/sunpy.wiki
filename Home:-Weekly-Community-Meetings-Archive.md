@@ -9,6 +9,50 @@ The purpose of this document is only to provide a place to collaboratively and q
 
 **This document may change dramatically or be purged periodically.**
 
+## 6 March 2024
+
+### Agenda
+
+* Welcome to Newcomers
+* PyHC Spring Meeting is next week
+    * sunpy talk is the first day
+* PyHC Summer School--is anyone else going? 
+    * Will would like help if possible
+    * Boulder, 
+* `sunkit-image` plans?
+* PR Review
+
+### Notes
+
+- `sunkit-image`
+    - Discussion of https://github.com/sunpy/sunkit-image/pull/188
+        - Consensus is that we want this and are fine with it just being a wrapper function
+        - We all seem to agree that there is value in wrapper functions--collect all functionality in one place, enforce something like a consistent interface
+        - Needs
+            - tests
+            - some changes to the function signature
+            - gallery example entry
+        - Needs the map/data array decorator
+        - Laura to follow up with Fred when it comes to next steps
+    - Scope out what `sunkit-image` *is*--we need to codify it and put it in the docs
+        - We could devote a *small* amount of time at the coordination meeting to doing this
+        - This has the potential to be one of our most used affiliated packages
+    - This will help us vet future contributions
+- PyHC Summer School
+    - https://github.com/SolarOrbiterWorkshop/solo_workshop_gsfc/blob/main/solo_workshop_gsfc_tutorial_oct2023.ipynb
+    - Good inspiration for PYSPEDAS work?
+- OSTFL Funding Call
+    - Will unsure about putting something in, not sure what it would be
+    - Stuart more convinced we should, it would be a shame to let it go by and not propose
+    - Astropy have gone the route of parceling out money to software people all over the world to do things
+    - Could we go this route? This would seem more beneficial as we just dont have, at any US institution, a large enough group of people that can be paid, have time to do the work, and have the expertise to do the work
+    - Spreading the money around would partially solve this problem, though it would mean this couldn't be 'science' money
+    - To do this we need two things:
+        1. A list of things we want to do--this can be project wide; a good place to start would be identifying the gaps in the ecosystem currently
+        2. A governance structure/system for evaluating proposals of work and handing out money; our current proposed restructuring of the governance has elements of this, but would probably need more
+    - We are static/shrinking in terms of active core members, but we are increasing in the number of people we are supporting in the community
+
+
 ## 14 February 2024
 
 ### Agenda
