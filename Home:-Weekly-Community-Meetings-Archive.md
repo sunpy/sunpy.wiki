@@ -13,33 +13,33 @@ The purpose of this document is only to provide a place to collaboratively and q
 
 ### Agenda
 
-* Welcome to Newcomers
-* Upcoming events
-    * Will giving a talk at DoE Python Exchange event https://meetup.doepy.org/
-    * Albert will be the lone SunPy representative at TESS (week of 8 April)
-    * Nabil and Will will be at the PyHC Summer School (week of 20 May)
-* `sunkit-image` follow-up
-* PR Review
-    * [![Bernie](https://i.imgflip.com/8jvrpp.jpg)](https://github.com/sunpy/sunpy/pulls?q=is%3Aopen+is%3Apr+label%3A%22Needs+Review%22)
+- Welcome to Newcomers
+- Upcoming events
+  - Will giving a talk at DoE Python Exchange event https://meetup.doepy.org/
+  - Albert will be the lone SunPy representative at TESS (week of 8 April)
+  - Nabil and Will will be at the PyHC Summer School (week of 20 May)
+- `sunkit-image` follow-up
+- PR Review
+  - [![Bernie](https://i.imgflip.com/8jvrpp.jpg)](https://github.com/sunpy/sunpy/pulls?q=is%3Aopen+is%3Apr+label%3A%22Needs+Review%22)
 
 ### Notes
 
 - Optional dependency discussion
 - What should be included in `pip install sunpy[all]`
 - Dask and asdf
-    - special cases because you have to import them in *your* code in order for `sunpy` to use them
+  - special cases because you have to import them in _your_ code in order for `sunpy` to use them
 - glymur (lxml), scikit-image, opencv
-    - add extras for each of these
+  - add extras for each of these
 - then decide whether these should be included in `all`
 - decisions
-    - Remove dask extra
-    - Keep asdf extra
-    - image gets turned to scikit-image
-    - opencv stays
-    - spice
+  - Remove dask extra
+  - Keep asdf extra
+  - image gets turned to scikit-image
+  - opencv stays
+  - spice
 - what goes in `all`?
-    - Stuart and Will inclined to make `all` actually include 
-    - Making `all` the default
+  - Stuart and Will inclined to make `all` actually include
+  - Making `all` the default
 - See this PR for all final decision making: https://github.com/sunpy/sunpy/pull/7536
 
 ## 6 March 2024
