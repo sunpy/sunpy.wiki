@@ -146,7 +146,7 @@ project. Including the following:
 * [Add limb darkening correction #68](https://github.com/sunpy/sunkit-image/issues/68): Multiple uncompleted attempts have been directed to try to resolve this
 issue. I intend to have a look at them and complete the issue. A large portion of this issue has already been
 implemented before in this [pull request](https://github.com/sunpy/sunpy/pull/3728). I plan on picking up the pull request and completing it.
-*[ Soft morphological filtering of solar images #10](https://github.com/sunpy/sunkit-image/issues/10): This issue is very interesting. [The proposed algorithm](https://www.aanda.org/articles/aa/pdf/2006/38/aa4852-06.pdf)
+* [ Soft morphological filtering of solar images #10](https://github.com/sunpy/sunkit-image/issues/10): This issue is very interesting. [The proposed algorithm](https://www.aanda.org/articles/aa/pdf/2006/38/aa4852-06.pdf)
 filters out cosmic rays using morphological operations. Filter optimization is achieved using a genetic
 algorithm approach. However, there’s already an [example](https://github.com/sunpy/sunkit-image/pull/35) that demonstrates how to remove cosmic ray hits.
 Which can be added to the example gallery instead of implementing the feature. If the implementation of the
