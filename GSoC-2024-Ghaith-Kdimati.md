@@ -1,12 +1,12 @@
 # Improve sunkit-image
 ## 1. SELF-INTRODUCTION
 ### Personal Information
-Full name: Ghaith Kdimati
-University: Cairo University
-Time Zone: (GMT+2)
-Email: ghaithkdimati@gmail.com
-Github username: Ghaithq
-Element.io username: Ghaithk
+* Full name: Ghaith Kdimati
+* University: Cairo University
+* Time Zone: (GMT+2)
+* Email: ghaithkdimati@gmail.com
+* Github username: Ghaithq
+* Element.io username: Ghaithk
 ### **Short Bio**
 I'm currently a third-year Computer Engineering student at Cairo University with a keen interest in
 Astronomy. I came across SunPy and found it to be an exciting opportunity to contribute to a project that aligns
