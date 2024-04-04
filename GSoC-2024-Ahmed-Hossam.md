@@ -65,7 +65,7 @@ This project will be built upon the groundwork laid by [a previous GSoC Project]
 * Design the class diagram for sunpy.net.hek.
 * Refactor and reimplement some functions in the finished work in GSoC 23
 project.
-* Create a new utility file named util.py that includes some HEKClient functions
+* Create a new utility file named `util.py` that includes some HEKClient functions
 that doesn't make sense to be attached to the client, in addition to new utility
 functions as well.
 * Add documentation strings for each function.
@@ -137,7 +137,7 @@ working on the project.
 ### Midterm Evaluation (July 9)
 ### Week 6 (July 10 - July 17):
 * Writing unit tests for HEKClient
-* Creating a pull request for test_hek.py and seeking reviews
+* Creating a pull request for `test_hek.py` and seeking reviews
 ### Week 7 (July 18 - July 25):
 * Seeing if there is additional work to be done, and seeking reviews before the final
 evaluation.
