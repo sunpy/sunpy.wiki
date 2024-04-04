@@ -41,8 +41,9 @@ track posts, comments, and shares for each user on a social media
 platform. User objects are stored in an AVL tree (chosen for balanced
 search and retrieval operations). <br>
 * Social Media App https://github.com/ahmedhosssam/quora-clone: <br>
-A Full Stack Social Media Application using React and Firebase. <br>
-I’m also a competitive programmer and I’m active on [codeforces](https://codeforces.com/profile/ahmedhosssam). <br>
+A Full Stack Social Media Application using React and Firebase. <be>
+
+**I’m also a competitive programmer and I’m active on [codeforces](https://codeforces.com/profile/ahmedhosssam).** <br>
 # Improved solar feature and event representation
 ## Introduction
 **Problem Definition:** Sunpy provides access to solar features and events held by the
