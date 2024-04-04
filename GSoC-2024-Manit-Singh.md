@@ -102,7 +102,7 @@ It's crucial to update the documentation whenever new metadata is added. This en
 ### Week 9-10 (July 21 - August 3)
 * Cover all the attributes in filtering/searching, along with any feedback mentors provided.
 * Update the documentation for all the new metadata fields.
-### Week 11-12 (August 4- August 17)
+### Week 11-12 (August 4 - August 17)
 * Address any bugs or errors encountered throughout the implementation process. Enhance the overall code quality and refine its structure. Additionally, tackle any unforeseen issues that may arise and require attention.
 * If everything is done and there is time, I would definitely like to work on the stretch goal, i.e constructing TAP queries using astroquery TAP.
 ## Final Evaluation(August 21)
