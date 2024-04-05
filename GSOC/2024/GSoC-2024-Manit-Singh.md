@@ -72,10 +72,10 @@ This table consists of _level_ (processing level of the data)_, filename, filesi
 Lists all versions of the files received into the SOAR. As mentioned in the GSoC issue, might not need it in the start but does have something that can be covered.
 Consists of their active _filename, filesize, repository id_ etc.
 
-**v*<instrument>*<ll/sc>\_fits:** <br>
+**v\_<instrument><ll/sc>\_fits:** <br>
 Consists of data from a specific instrument. Each instrument has 2 fields: _Low Latency (LL) and Science (SC)_. A lot of scope for implementation in this table. I will start adding metadata from this table initially, as even the issue suggested there is a lot of generic metadata in this table that needs to be implemented.
 
-Additional functionality to work with more metadata such as wavelength, detector etc can be added by joining the v*<ll/sc>\_data_item and the v*<instrument>\_<ll/sc>\_fits tables. This allows return of more metadata with a single query and allows for filtering using the new metadata fields. Also the repository files table can be used to query on archived data (mentioned in the main GSoC issue)
+Additional functionality to work with more metadata such as wavelength, detector etc can be added by joining the v<ll/sc>\_data_item and the v<instrument>\_<ll/sc>\_fits tables. This allows return of more metadata with a single query and allows for filtering using the new metadata fields. Also the repository files table can be used to query on archived data (mentioned in the main GSoC issue)
 
 Attributes like _'Physobs', 'Resolution', 'Detector', 'Sample', 'Wavelength', 'Source'_ already exist in `sunpy.net` attribute system, these can be implemented similar to how _‘Time’,’Instrument’, ‘Level’ and ‘Provider’_ have been implemented. This [comment on this issue](https://github.com/sunpy/sunpy-soar/issues/46#issuecomment-1557936562), provides important insights on every metadata we plan on implementing and their respective tables and columns from which the data can be fetched from.
 We will firstly need to make changes in `sunpy-soar/client`. In the `SOARClient`’s method `_can_handle_query()` these new attributes will need to be added so that the query supports them. We will also need to make changes to the `_construct_payload()` function to allow support querying multiple tables, that is we would need to update it to add support for constructing the ‘where’ part of the ADQL query to support metadata from multiple tables.
@@ -132,7 +132,7 @@ It's crucial to update the documentation whenever new metadata is added. This en
 - Address any bugs or errors encountered throughout the implementation process. Enhance the overall code quality and refine its structure. Additionally, tackle any unforeseen issues that may arise and require attention.
 - If everything is done and there is time, I would definitely like to work on the stretch goal, i.e constructing TAP queries using astroquery TAP.
 
-## Final Evaluation(August 21)
+## Final Evaluation(August 26)
 
 # Availability
 
