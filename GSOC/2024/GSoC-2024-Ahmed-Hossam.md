@@ -35,7 +35,7 @@ https://www.linkedin.com/in/ahmedhossamm/ <br>
 - [Remove vendored obsgeo_to_frame in favor of using Astropy #7470](https://github.com/sunpy/sunpy/pull/7470)
   _Merged_
 - [A more appropriate way to define moon_radius constants #7465](https://github.com/sunpy/sunpy/pull/7465) _Merged_
-- [Add exception and warning for a.helio.MaxRecords #7540](https://github.com/sunpy/sunpy/pull/7540) _Open_
+- [Add exception and warning for a.helio.MaxRecords #7540](https://github.com/sunpy/sunpy/pull/7540) _Merged_
 - [Reimplement Slugify #7461](https://github.com/sunpy/sunpy/pull/7461) _Closed_
 - [pytest error in pytest.ini #7455](https://github.com/sunpy/sunpy/issues/7455) _Issue_
 
