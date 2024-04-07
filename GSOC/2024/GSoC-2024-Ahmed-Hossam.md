@@ -103,7 +103,7 @@ following: <br>
 - Reorganize `parse_columns_to_table` by adding some variables to reduce
   complexity.
 - The function `parse_astropy_unit(str)` needs to be rewritten.
-  **Creating a new utility file `util.py`** <br>
+- **Creating a new utility file `util.py`** <br>
   The following functions will be moved from **HEKClient** into a new `util.py` file: <br>
   `def parse_times (table)` <br>
   `def parse_unit (table, attribute, is_coord_prop = False)` <br>
