@@ -65,14 +65,14 @@ There are various tables that have useful data for implementation.
 
 **Description of some important tables and their extent of use:**
 
-**v\_<ll/sc>\_data_item - Latest Versions** <br>
+**`v_<ll/sc>_data_item - Latest Versions`** <br>
 This table consists of _level_ (processing level of the data)_, filename, filesize, sensor_ etc. Currently the soar web interface and sunpy-soar only support fetching/filtering on the metadata stored in the v*<ll/sc>\_data_item table. This data consists of the \_filename, filesize, data observation end time, SOOP name*.
 
-**v\_<ll/sc>\_repository_file** <br>
+**`v_<ll/sc>_repository_file`** <br>
 Lists all versions of the files received into the SOAR. As mentioned in the GSoC issue, might not need it in the start but does have something that can be covered.
 Consists of their active _filename, filesize, repository id_ etc.
 
-**v\_<instrument><ll/sc>\_fits:** <br>
+**`v_<instrument>_<ll/sc>_fits`** <br>
 Consists of data from a specific instrument. Each instrument has 2 fields: _Low Latency (LL) and Science (SC)_. A lot of scope for implementation in this table. I will start adding metadata from this table initially, as even the issue suggested there is a lot of generic metadata in this table that needs to be implemented.
 
 Additional functionality to work with more metadata such as wavelength, detector etc can be added by joining the v<ll/sc>\_data_item and the v<instrument>\_<ll/sc>\_fits tables. This allows return of more metadata with a single query and allows for filtering using the new metadata fields. Also the repository files table can be used to query on archived data (mentioned in the main GSoC issue)
