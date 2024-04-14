@@ -121,6 +121,8 @@ For clarity and maintainability, I would be in parallel documenting, and detaili
 and schema design, and tags and URIs associated with each corresponding Convertor Classes would
 be written along with tests to validate the functionality of the implementation.
 
+![image](https://github.com/sunpy/sunpy/assets/117067393/5d77be0f-a330-48d3-9221-2191ae2c9897)
+
 ## Timeline of the Project
 
 ### Community Bonding Period(May 1 - May 26)
@@ -129,8 +131,6 @@ During the community bonding period, having developed a fair bit of knowledge of
 the initial phase of the project and develop a prototype of Schema and Convertor Class for the ndcube.NDCube object to discuss the prototype and get feedback on whether the prototype aligns with the project requirements. I will also try to complete my pending [PR] by the end of the Community Bonding Period. 
 
 To ensure efficient implementation I would try to commit every subsequent change I make to the WIP PR to keep my work on track and provide visibility for mentors to offer guidance if I veer off course from my goals. 
-
-![image](https://github.com/sunpy/sunpy/assets/117067393/5d77be0f-a330-48d3-9221-2191ae2c9897)
 
 ### Week 1 (May 27th - June 2nd) 
 
