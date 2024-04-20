@@ -78,9 +78,7 @@ There is a WIP example that is discussed [here](https://github.com/sunpy/sunkit-
 ### [Refactor the coalignment module](https://github.com/sunpy/sunkit-image/issues/83) :
 
 Currently, this module, which includes code from `sunpy.image.coalignment` and `sunpy.physics.solar_rotation`, has an inconsistent API(for example, it is non obvious for a user to choose which coalignment method they want to apply on their map sequence.)  and redundant code(for example, the repetition of array creation code for storing both arcseconds and pixel shifts ). Refactoring it will streamline the user readability, facilitate the integration of new image alignment methods, simplify debugging, and ultimately elevate the quality of the repository. The top level proposed structure of the Coalignment module is outlined below,
-![image](
 ![Screenshot from 2024-03-29 06-19-27](https://github.com/sunpy/sunpy/assets/117574289/85dfa79a-1243-4ecb-8924-91757f82caf1)
-)
 In the updated code, users can simply call `mapsequence_coalign`, passing the map sequence. They have the option to specify different algorithms by setting the `method` parameter, or they can obtain the shifts without applying them directly to the mapSequence by setting `apply_shift` to false. This simplification of the API enhances usability and offers greater flexibility for users. <br>
 
 Additionally, there are some algorithmic issues, like the `mapsequence_coalign_by_rotation` highlighted in [this](https://github.com/sunpy/sunkit-image/issues/186) matter and discussed by Albert. Based on his suggestions I’ve drafted a modified algorithm that, based on my understanding, takes into account the full `PC_ij` matrix and the required changes that follow for correct conversion in this [gist](https://gist.github.com/Deus1704/980f962ef2848cf32647558330ccd770).
