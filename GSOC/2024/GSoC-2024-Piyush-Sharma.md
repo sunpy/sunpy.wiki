@@ -7,17 +7,19 @@
 ### Mentors: Daniel Ryan, Stuart Mumford, Brett Graham
 
 ### About Me
- - Name: Piyush Sharma
- - University: IIT Roorkee
- - Major: Integrated BS-MS in Mathematics And Computing
- - Timezone: IST (UTC +5:30)
- - Contact Email: [`piyushsharma04321@gmail.com`](piyushsharma04321@gmail.com)
- - Github Id: [`ViciousEagle03`](https://github.com/ViciousEagle03)
- - Element.io Username: VEagle
+
+- Name: Piyush Sharma
+- University: IIT Roorkee
+- Major: Integrated BS-MS in Mathematics And Computing
+- Timezone: IST (UTC +5:30)
+- Contact Email: [`piyushsharma04321@gmail.com`](piyushsharma04321@gmail.com)
+- Github Id: [`ViciousEagle03`](https://github.com/ViciousEagle03)
+- Element.io Username: VEagle
 
 ### Platform Details
- - OS: Ubuntu 22.04
- - Editor: VS Code
+
+- OS: Ubuntu 22.04
+- Editor: VS Code
 
 ### Background
 
@@ -32,10 +34,11 @@ I have a few Python projects hosted on my [`GitHub`](http://www.github.com/Vicio
 and dedication to the language. [`[Relevant Project]`](https://github.com/ViciousEagle03/AIR_DART_2.0)
 
 ### Contribution/Pull Requests in SunPy/NDCube/Astropy
- -  https://github.com/astropy/astropy/pull/15985 [Merged]
- - https://github.com/sunpy/sunpy/pull/7453 [Merged]
- -  https://github.com/sunpy/ndcube/pull/666 [Open]
- -  Assisted with issue #663 in sunpy/ndcube repository
+
+- https://github.com/astropy/astropy/pull/15985 [Merged]
+- https://github.com/sunpy/sunpy/pull/7453 [Merged]
+- https://github.com/sunpy/ndcube/pull/666 [Open]
+- Assisted with issue #663 in sunpy/ndcube repository
 
 ### Approach to the project
 
@@ -91,34 +94,34 @@ instances into a YAML file, supporting the construction of these objects back fr
 respectively. The schema for the NDCube object would then be adjusted to include optional properties
 for ExtraCoords and GlobalCoords.
 
-To associate each Convertor class with the serialization process we would need to register the
-Convertor Classes with the ASDF using the extension URIs.
+To associate each Converter class with the serialization process we would need to register the
+Converter Classes with the ASDF using the extension URIs.
 
 ### Extend Serialization Support for WCS Objects
 
-Unlike gWCS objects, astropy.wcs.WCS does not support serialization to asdf, to enable the serialization, I would implement the necessary methods in the Convertor class and ensure proper schema design within the asdf-astropy package to add the support.
+Unlike gWCS objects, astropy.wcs.WCS does not support serialization to asdf, to enable the serialization, I would implement the necessary methods in the Converter class and ensure proper schema design within the asdf-astropy package to add the support.
 
-We would also need to designate URI tags to both the Convertor Class and schema design, this would help to distinguish between astropy.wcs.WCS object and gwcs.WCS object during the serialization process of the NDCube object and the correct Convertor to associate with the associated WCS object. This part of the project aims to broaden the scope of serialization support to include astropy.wcs.WCS
+We would also need to designate URI tags to both the Converter Class and schema design, this would help to distinguish between astropy.wcs.WCS object and gwcs.WCS object during the serialization process of the NDCube object and the correct Converter to associate with the associated WCS object. This part of the project aims to broaden the scope of serialization support to include astropy.wcs.WCS
 class and other relevant WCS wrapper classes.
 
-Now the next phase would be to enable the manipulated NDCube object to be able to be saved to ASDF format and this would require convertors to be written for various WCS wrapper classes, that is, SlicedLowLevelWCS, ResampledLowLevelWCS, CompoundLowLevelWCS, and ReorderedLowLevelWCS
+Now the next phase would be to enable the manipulated NDCube object to be able to be saved to ASDF format and this would require converters to be written for various WCS wrapper classes, that is, SlicedLowLevelWCS, ResampledLowLevelWCS, CompoundLowLevelWCS, and ReorderedLowLevelWCS
 to ensure when an NDCube object is manipulated or transformed then the serialization process takes into account of the changes and accurately save the object to ASDF file. The extension class will need to be written to incorporate this serialization logic into the ASDF ecosystem.
 
 I would then restructure the schema of the NDCube object to take into account the added support for various types of WCS objects. The test suite would then be expanded to cover a diverse range of scenarios, ensuring comprehensive support for different WCS objects.
 
 ### Advanced Serialization for Complex NDCube Objects
 
-Once the basic serialization of the ndcube.NDCube object with various WCS representations is implemented, the next step would involve extending the serialization process to include optional properties/metadata like mask, uncertainty, and PSF. A well-structured Schema and a Convertor must
+Once the basic serialization of the ndcube.NDCube object with various WCS representations is implemented, the next step would involve extending the serialization process to include optional properties/metadata like mask, uncertainty, and PSF. A well-structured Schema and a Converter must
 be added for the astropy.nddata.NDUncertainty class within [`asdf_astropy`](https://github.com/astropy/asdf-astropy) to preserve the metadata
-during serialization. After registering the Convertor, I would update the schema for NDCube to include the properties of metadata as optional properties. This development will enable NDCube to efficiently
+during serialization. After registering the Converter, I would update the schema for NDCube to include the properties of metadata as optional properties. This development will enable NDCube to efficiently
 handle complex metadata configurations, enabling accurate conversion to ASDF format.
 
 NDCubeSequence, a class for handling multiple contiguous NDCube objects, and NDCollection, a container class for unordered grouping of NDCube or NDCubeSequence instances. Both of the classes depend on NDCube instances. Leveraging the already developed serialization methods for
 ndcube.NDcube objects, Converters for NDCubeSequence, and NDCollection would utilize compound serialization. Additionally, Schema definitions for these classes would reference the schema of the NDCube class, ensuring consistency within the serialization framework. After this, the converters will be registered to the ASDF library. Extend the existing test suite for NDCube to cover NDCollection and
 NDCubeSequence classes.
 
-For clarity and maintainability, I would be in parallel documenting, and detailing the Convertor Classes
-and schema design, and tags and URIs associated with each corresponding Convertor Classes would
+For clarity and maintainability, I would be in parallel documenting, and detailing the Converter Classes
+and schema design, and tags and URIs associated with each corresponding Converter Classes would
 be written along with tests to validate the functionality of the implementation.
 
 ![image](https://github.com/sunpy/sunpy/assets/117067393/5d77be0f-a330-48d3-9221-2191ae2c9897)
@@ -127,111 +130,115 @@ be written along with tests to validate the functionality of the implementation.
 
 ### Community Bonding Period(May 1 - May 26)
 
-During the community bonding period, having developed a fair bit of knowledge of asdf serialization I aim to contribute to solving some issues within the [`asdf-astropy`](https://github.com/astropy/asdf-astropy) repository to help me get acquainted with the working knowledge of Schema design and Convertors. I would discuss with the mentors if any change needs to be made to the proposal, regarding the timeline and weekly project goals. I will be taking my end-term examination till 8th May, so I will be fairly busy until then. I plan to start working on
-the initial phase of the project and develop a prototype of Schema and Convertor Class for the ndcube.NDCube object to discuss the prototype and get feedback on whether the prototype aligns with the project requirements. I will also try to complete my pending [PR] by the end of the Community Bonding Period. 
+During the community bonding period, having developed a fair bit of knowledge of asdf serialization I aim to contribute to solving some issues within the [`asdf-astropy`](https://github.com/astropy/asdf-astropy) repository to help me get acquainted with the working knowledge of Schema design and Converters. I would discuss with the mentors if any change needs to be made to the proposal, regarding the timeline and weekly project goals. I will be taking my end-term examination till 8th May, so I will be fairly busy until then. I plan to start working on
+the initial phase of the project and develop a prototype of Schema and Converter Class for the ndcube.NDCube object to discuss the prototype and get feedback on whether the prototype aligns with the project requirements. I will also try to complete my pending [PR] by the end of the Community Bonding Period.
 
-To ensure efficient implementation I would try to commit every subsequent change I make to the WIP PR to keep my work on track and provide visibility for mentors to offer guidance if I veer off course from my goals. 
+To ensure efficient implementation I would try to commit every subsequent change I make to the WIP PR to keep my work on track and provide visibility for mentors to offer guidance if I veer off course from my goals.
 
-### Week 1 (May 27th - June 2nd) 
+### Week 1 (May 27th - June 2nd)
 
 - Discuss the structure of the schema design of NDCube with its .wcs attribute as gwcs.WCS.
 - Make a WIP PR to the ndcube repository to add the support of serialization to ASDF.
-- Implement the Convertor for the NDCube class.
+- Implement the Converter for the NDCube class.
 - Documentation for the same.
 
-### Week 2 (June 3rd - June 9th) 
+### Week 2 (June 3rd - June 9th)
 
 - Design the schema for GlobalCoords and ExtraCoords classes.
-- Write Convertors for both the classes.
+- Write Converters for both the classes.
 - Make schemas installable as ASDF library resources for easy access.
-- Implement the Extension class to register the Convertors.
+- Implement the Extension class to register the Converters.
 - Documentation and tests for the same.
 
-### Week 3 (June 10th - June 16th) 
+### Week 3 (June 10th - June 16th)
 
 - Review and refine the schemas for NDCube, GlobalCoords, and ExtraCoords.
 - Further testing to ensure smooth interaction within the ASDF ecosystem.
-- Document the implemented Convertors and schema.
+- Document the implemented Converters and schema.
 
-### Week 4 (June 17th -June 23rd) 
+### Week 4 (June 17th -June 23rd)
 
 - Ensure the complete implementation of the ASDF extension infrastructure to the ndcube package.
 - Test serialization and deserialization of NDCube objects using ASDF.
 - Extend the existing test suite with additional examples of saving and loading NDCube objects backed
-by different gwcs.WCS objects.
+  by different gwcs.WCS objects.
 - Discuss with mentors regarding the existing ASDF extension framework, and whether any
-enhancement or adjustment is needed to optimize the framework's efficiency.
+  enhancement or adjustment is needed to optimize the framework's efficiency.
 
-### Week 5 (June 24th - June 30th) 
+### Week 5 (June 24th - June 30th)
 
-- Begin designing the schema and implement the Convertors for astropy.wcs.WCS within the
-[`asdf-astropy`](https://github.com/astropy/asdf-astropy) package.
+- Begin designing the schema and implement the Converters for astropy.wcs.WCS within the
+  [`asdf-astropy`](https://github.com/astropy/asdf-astropy) package.
 - Implement the Extension class to register the Converter written within asdf-astropy.
 - Complete any remaining task before 1st evaluation.
 
-### Week 6 (July 1st - July 7th) 
+### Week 6 (July 1st - July 7th)
 
 - Complete any remaining task before 1st evaluation.
 - Design the schema and implement Converters for the remaining WCS wrapper classes,
-SlicedLowLevelWCS, ResampledLowLevelWCS, CompoundLowLevelWCS, and
-ReorderedLowLevelWCS classes.
+  SlicedLowLevelWCS, ResampledLowLevelWCS, CompoundLowLevelWCS, and
+  ReorderedLowLevelWCS classes.
 - Documentation and test for the same.
 
-## Midterm Evaluation 
+## Midterm Evaluation
 
-### Week 7- Week 8 (July 9th - July 21th) 
+### Week 7- Week 8 (July 9th - July 21th)
 
 - Discuss with mentors regarding the progress and address any issues raised during the midterm
-evaluation.
+  evaluation.
 - Get the PR merged for ndcube to support the existing serialization of NDCube objects.
-- Implement the Extension class to register the convertors for all the WCS wrapper classes.
+- Implement the Extension class to register the converters for all the WCS wrapper classes.
 - Document the support enabling the saving of manipulated NDCube objects to ASDF format.
 - Test serialization and deserialization of manipulated NDCube objects using ASDF.
 
-### Week 9 (July 22nd - July 28th) 
+### Week 9 (July 22nd - July 28th)
+
 - Buffer week for leftover tasks.
-Week 10 (July 29th - August 4th)
-- Implement Convertors and schemas for the astropy.data.NDUncertainity class in asdf-astropy.
+  Week 10 (July 29th - August 4th)
+- Implement Converters and schemas for the astropy.data.NDUncertainity class in asdf-astropy.
 - Documentation and tests for the same.
-- Write the Extension class to register the Convertors.
+- Write the Extension class to register the Converters.
 - Test serialization and deserialization of NDCube object with optional properties set.
 
-### Week 10 (July 29th - August 4th) 
-- Implement Convertors and schemas for the astropy.data.NDUncertainity class in [`asdf-astropy`](https://github.com/astropy/asdf-astropy).
+### Week 10 (July 29th - August 4th)
+
+- Implement Converters and schemas for the astropy.data.NDUncertainity class in [`asdf-astropy`](https://github.com/astropy/asdf-astropy).
 - Documentation and tests for the same.
-- Write the Extension class to register the Convertors.
+- Write the Extension class to register the Converters.
 - Test serialization and deserialization of NDCube object with optional properties set.
 
-### Week 11 - Week 12 (August 5th - August 18th) 
-- Design the schema and implement the Convertors for NDCubeSequence and NDCollection.
+### Week 11 - Week 12 (August 5th - August 18th)
+
+- Design the schema and implement the Converters for NDCubeSequence and NDCollection.
 - Documentation and tests for the same.
-- Implement the Extension classes to register the Convertors.
+- Implement the Extension classes to register the Converters.
 - Test serialization and deserialization of NDCubeSequence and NDCollection instances.
 
-### Week 13(August 19th - August 26th) 
+### Week 13(August 19th - August 26th)
+
 - Write up documentation for remaining tasks.
 - Write documentation about the usage of the project.
 - Ensure all the documentation related to the project is properly organized.
 - Get feedback on the overall project from the mentors.
 - Complete any leftover task.
 
-## Final Evaluation! 
+## Final Evaluation!
 
-## GSoC 
+## GSoC
 
-### Q) Have you previously participated in GSoC? 
+### Q) Have you previously participated in GSoC?
 
-No 
+No
 
-### Q) Are you applying to other projects? 
+### Q) Are you applying to other projects?
 
-No, I am solely applying for this project within this organization. 
+No, I am solely applying for this project within this organization.
 
-### Q) How much time do you plan to invest in the project before, during, and after the Summer of Code? 
+### Q) How much time do you plan to invest in the project before, during, and after the Summer of Code?
 
 My end-term examinations are scheduled from May 1st to May 8th. However, since this period aligns with the Community Bonding phase, I don’t think this will be an issue as the coding period starts on May 26th.
 From May 8th to July 20th, I will have college vacations, so I would easily be able to dedicate 40 hours/week to the project given its medium-sized(175 Hours) scope, also I do not have any major commitments during my summer vacations. Even after classes resume on July 21st, I am confident that I will still be able to allocate over 35 hours per week, as there will be no examinations or major commitments.
 
-### Q) Are you eligible to receive payments from Google? 
+### Q) Are you eligible to receive payments from Google?
 
 Yes, I am eligible to receive payment from Google.

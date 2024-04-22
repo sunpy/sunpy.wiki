@@ -66,7 +66,7 @@ There are various tables that have useful data for implementation.
 **Description of some important tables and their extent of use:**
 
 **`v_<ll/sc>_data_item - Latest Versions`** <br>
-This table consists of _level_ (processing level of the data)_, filename, filesize, sensor_ etc. Currently the soar web interface and sunpy-soar only support fetching/filtering on the metadata stored in the v<ll/sc>\_data_item table. This data consists of the _filename, filesize, data observation end time, SOOP name_.
+This table consists of _level_ (processing level of the data)_, filename, filesize, sensor_ etc. Currently the soar web interface and sunpy-soar only support fetching/filtering on the metadata stored in the v<ll/sc>\_data*item table. This data consists of the \_filename, filesize, data observation end time, SOOP name*.
 
 **`v_<ll/sc>_repository_file`** <br>
 Lists all versions of the files received into the SOAR. As mentioned in the GSoC issue, might not need it in the start but does have something that can be covered.

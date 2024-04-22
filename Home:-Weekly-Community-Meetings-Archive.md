@@ -13,34 +13,33 @@ The purpose of this document is only to provide a place to collaboratively and q
 
 ### Agenda
 
-* Welcome to Newcomers
-* Governance
-* `sunkit-image` follow-up
-    * https://github.com/sunpy/sunkit-image/pull/188
-* Coordination meeting planning
-    * Project board: https://github.com/orgs/sunpy/projects/3
-    * Meeting planning notes: https://demo.hedgedoc.org/BOOMHZEpQ4esaQrh_iwmCA#
-        * Jack has requested a tag-up with the VSO folks one afternoon since they are meeting the same time we are
-        * What would be most useful to discuss? Collect list of outstanding VSO/data provider issues?
-* PR Review
+- Welcome to Newcomers
+- Governance
+- `sunkit-image` follow-up
+  - https://github.com/sunpy/sunkit-image/pull/188
+- Coordination meeting planning
+  - Project board: https://github.com/orgs/sunpy/projects/3
+  - Meeting planning notes: https://demo.hedgedoc.org/BOOMHZEpQ4esaQrh_iwmCA#
+    - Jack has requested a tag-up with the VSO folks one afternoon since they are meeting the same time we are
+    - What would be most useful to discuss? Collect list of outstanding VSO/data provider issues?
+- PR Review
 
 ### Notes
 
 - Project-wide gallery discussion
-    - spurred by eclipse example--where does it go, need a better place than the blog
-    - back to this idea of "learn sunpy"
-    - Executable book? Example gallery?
-    - We've talked about this for a long time--can we just do it?
+  - spurred by eclipse example--where does it go, need a better place than the blog
+  - back to this idea of "learn sunpy"
+  - Executable book? Example gallery?
+  - We've talked about this for a long time--can we just do it?
 - `sunkit-image` WOW
-    - Laura to follow-up Monday, if someone else wants to do it in the meantime, feel free
+  - Laura to follow-up Monday, if someone else wants to do it in the meantime, feel free
 - Governance
-    - Look over the SEP
-    - Announce in Solar News (Will) and UKSP (Stuart)
+  - Look over the SEP
+  - Announce in Solar News (Will) and UKSP (Stuart)
 - Regular project-wide updates
-    - Make community more aware of what is happening on the project
-    - some don't see parts of the ecosystem very often
-    - discuss at coordination meeting
-
+  - Make community more aware of what is happening on the project
+  - some don't see parts of the ecosystem very often
+  - discuss at coordination meeting
 
 ## 27 March 2024
 

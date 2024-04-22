@@ -2,7 +2,7 @@
 
 ## Personal Details
 
-Name: Jayraj Dulange <br> 
+Name: Jayraj Dulange <br>
 University: Indian Institute of Technology Gandhinagar <br>
 Time Zone: IST (GMT+5:30) <br>
 Email: jayraj.jayraj@iitgn.ac.in <br>
@@ -16,15 +16,18 @@ Hey there, I'm Jayraj Dulange, a sophomore at [Indian Institute of Technology, G
 ## Relevant Projects
 
 - Wrote a python [script](https://github.com/Deus1704/Identification_of_Word_Inside_Audio_Waveform) from scratch to identify the Hindi words present in an audio and subsequently annotate the audio waveforms with the actual words.
-- [Implemented](https://github.com/Deus1704/Super_Resolution_Using_RFF) a machine learning model for Super Resolution using Random Fourier Features and Linear regression. 
+- [Implemented](https://github.com/Deus1704/Super_Resolution_Using_RFF) a machine learning model for Super Resolution using Random Fourier Features and Linear regression.
 
 ## Open Source History
 
 Being new to open source, I had participated in [Winter of Code 2023](https://winterofcode.com/), an open source contribution challenge similar to Hacktoberfest, to gain experience. I got 2 pull requests merged during the month-long event.[[1]](https://github.com/OWASP-BLT/BLT/pull/1656) [[2]](https://github.com/OWASP-BLT/BLT/pull/1697)
 
 ## Contributions to SunPy community
+
 Below is the list of my top contributions that I have made to SunPy and sunkit-image.
+
 ### My submitted pull requests
+
 1. [sunkit-image] [implements stara #195](https://github.com/sunpy/sunkit-image/pull/195) [Draft]
 2. [sunpy] [fixes the solar_rotate_coordinate() #7526](https://github.com/sunpy/sunpy/pull/7526) [Open]
 3. [sunpy] [Adds a warn when using both assume_spherical_screen() and propagate_with_solar_surface() context managers with reproject_to() #7437](https://github.com/sunpy/sunpy/pull/7437) [Open]
@@ -41,7 +44,7 @@ No, I haven’t.
 
 ### **Are you also applying to other projects?**
 
-No, I’m not. 
+No, I’m not.
 
 ### **Are you eligible to receive payments from Google?**
 
@@ -72,12 +75,13 @@ This matter has been formally closed, with confirmation from Nabil that it has b
 ### [ASDA has no gallery example #45](https://github.com/sunpy/sunkit-image/issues/45) :
 
 There is a WIP example that is discussed [here](https://github.com/sunpy/sunkit-image/issues/45). After finishing the previous declass task, my primary goal would be to ensure:
+
 - That all the TODOs mentioned in this example are fulfilled with appropriate explanations
 - The output obtained is the desired and infer based on the output.
 
 ### [Refactor the coalignment module](https://github.com/sunpy/sunkit-image/issues/83) :
 
-Currently, this module, which includes code from `sunpy.image.coalignment` and `sunpy.physics.solar_rotation`, has an inconsistent API(for example, it is non obvious for a user to choose which coalignment method they want to apply on their map sequence.)  and redundant code(for example, the repetition of array creation code for storing both arcseconds and pixel shifts ). Refactoring it will streamline the user readability, facilitate the integration of new image alignment methods, simplify debugging, and ultimately elevate the quality of the repository. The top level proposed structure of the Coalignment module is outlined below,
+Currently, this module, which includes code from `sunpy.image.coalignment` and `sunpy.physics.solar_rotation`, has an inconsistent API(for example, it is non obvious for a user to choose which coalignment method they want to apply on their map sequence.) and redundant code(for example, the repetition of array creation code for storing both arcseconds and pixel shifts ). Refactoring it will streamline the user readability, facilitate the integration of new image alignment methods, simplify debugging, and ultimately elevate the quality of the repository. The top level proposed structure of the Coalignment module is outlined below,
 ![Screenshot from 2024-03-29 06-19-27](https://github.com/sunpy/sunpy/assets/117574289/85dfa79a-1243-4ecb-8924-91757f82caf1)
 In the updated code, users can simply call `mapsequence_coalign`, passing the map sequence. They have the option to specify different algorithms by setting the `method` parameter, or they can obtain the shifts without applying them directly to the mapSequence by setting `apply_shift` to false. This simplification of the API enhances usability and offers greater flexibility for users. <br>
 
@@ -95,10 +99,9 @@ Persistence transform is a really effective way to visualize the evolution of so
 
 I have already looked in the cause of the issue, discussed and solved this issue before in this [pull request](https://github.com/sunpy/sunkit-image/pull/193) and confirmed with Nabil that this issue is no longer included in the GSoc list of issues that are to be dealt with.
 
-
 ### [Figure out what from SunPy core can be moved here #5](https://github.com/sunpy/sunkit-image/issues/5) :
 
-While the sunpy core does contain some visualization tools, these are primarily utilized 	within other sunpy modules. As such, it's not immediately clear which functions or methods could be beneficially relocated to sunkit-image. I believe that a conversation with the mentors about their specific expectations and requirements would be more productive than us proposing potential functions to relocate. This would ensure that any relocation aligns with their vision and the overall project goals. I have indeed discussed some methods that could potentially be relocated [here](https://github.com/sunpy/sunkit-image/issues/5#issuecomment-2028118567).
+While the sunpy core does contain some visualization tools, these are primarily utilized within other sunpy modules. As such, it's not immediately clear which functions or methods could be beneficially relocated to sunkit-image. I believe that a conversation with the mentors about their specific expectations and requirements would be more productive than us proposing potential functions to relocate. This would ensure that any relocation aligns with their vision and the overall project goals. I have indeed discussed some methods that could potentially be relocated [here](https://github.com/sunpy/sunkit-image/issues/5#issuecomment-2028118567).
 
 ## [Bonus] Apart from the issues mentioned above, few others that I believe could be completed.
 
@@ -112,7 +115,8 @@ While the sunpy core does contain some visualization tools, these are primarily 
 
 ## Timeline
 
-### Pre-GSOC period    (Before May 1)
+### Pre-GSOC period (Before May 1)
+
 - Go through the ASDA paper again and understand all the terms in depth.
 - Ask questions
 - Complete my draft pull request in sunpy and sunkit-image.
@@ -123,11 +127,11 @@ During the community bonding period, I plan to participate in the weekly SunPy m
 
 ### Week 1 (May 27th - June 2nd)
 
-- Declass ASDA, ensuring proper documentation of the <b>mathematical expressions</b> utilized within. 
+- Declass ASDA, ensuring proper documentation of the <b>mathematical expressions</b> utilized within.
 - Initialize a pull request and receive feedback and integrate them in the code.
 - Complete the reading and understanding of the current WIP ASDA example.
 
-### Week 2  (June 3rd - June 9th)
+### Week 2 (June 3rd - June 9th)
 
 - Begin with adding explanations to the ASDA example and get feedback on it.
 - Create a draft pull request and keep it updated with the latest changes so as to keep track of the actual work.
@@ -147,49 +151,49 @@ During the community bonding period, I plan to participate in the weekly SunPy m
 - Complete the coalignment example, have working figure tests implemented and get them reviewed.
 - Begin writing the <b>persistence</b> transform example.
 
-### Week 6  (July 1st - July 7th)
+### Week 6 (July 1st - July 7th)
 
 - Finish the persistence transform example, initialize a pull request and seek reviews and suggestions.
 - Address any remaining task before first evaluation.
 - Initiate <b>performance profiling</b> of frequently utilized functions, starting with coalign using match template, as it relies on the `match_template` from `skimage`.
 - Develop detailed <b>performance reports</b> for each evaluated function.
 
-### *Midterm Evaluation*
+### _Midterm Evaluation_
 
-### Week 7- Week 8   (July 9th - July 21st)
+### Week 7- Week 8 (July 9th - July 21st)
 
 - Discuss with the mentors regarding progress and address any issue raised during the midterm evaluation.
 - Initiate the refinement and extension of the existing <b>Limb Darkening Correction (LDC)</b> implementation. Collect the data for an appropriate figure test.
 - Write the required figure tests and a numerical test.
 - Initialize a pull request and seek reviews and suggestions.
 
-### Week 9    (July 22nd - July 28th)
+### Week 9 (July 22nd - July 28th)
 
 - Finish the LDC implementation, update the sunkit-image documentation.
 - Begin the transfer of the finalized methods from the sunpy core to sunkit-image.
 - Ensure that there are appropriate redirections to the sunkit-image documentation, in the sunpy documentation.
 
-### Week 10  (July 29th - August 4th)
+### Week 10 (July 29th - August 4th)
 
 - Complete the relocation process of the methods. Document the changes.
 - Finish performance profiling, identify bottlenecks.
 - Compile performance reports for identified functions, pinpoint bottlenecks, and propose efficiency enhancements.
 
-### Week 11   (August 5th - August 11th)
+### Week 11 (August 5th - August 11th)
 
 - Implement the proposed enhancements. Create a pull request and get reviews.
 - Initiate the implementation of the Noise-gating method. Consult with mentors regarding the choice between importing or developing the algorithm.
 - Write unit and figure tests for noise-gating based on the sunpy mapsequence.
 
-### Week 12   (August 12th - August 18th)
+### Week 12 (August 12th - August 18th)
 
 - Complete the implementation along with tests.
 - Add a gallery example to demonstrate the use of noise-gating method.
-- Initialize a pull request and get reviews. 
+- Initialize a pull request and get reviews.
 
-### Week 13   (August 19th - August 26th)
+### Week 13 (August 19th - August 26th)
 
 - Buffer week before the final evaluation.
 - Final update on the blog summarizing all the work done up to this week.
 
-### *Final Evaluation*
+### _Final Evaluation_
