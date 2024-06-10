@@ -26,8 +26,8 @@ In most cases, PRs which haven't been merged within a week of the release will b
 | v7.0 Feature Freeze  | 2025-04-18     |             |
 | v6.1 Release         | 2024-11-01     |             |
 | v6.1 Feature Freeze  | 2024-10-18     |             |
-| v6.0 Release         | 2024-05-03     |             |
-| v6.0 Feature Freeze  | 2024-04-19     |             |
+| v6.0 Release         | 2024-11-01     |             |
+| v6.0 Feature Freeze  | 2024-10-18     |             |
 | v5.1 Release         | 2023-11-03     | 2022-11-21  |
 | v5.1 Feature Freeze  | 2023-10-20     |             |
 | v5.0 Release         | 2023-05-06     | 2023-06-04  |
