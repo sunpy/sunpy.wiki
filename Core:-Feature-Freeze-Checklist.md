@@ -7,7 +7,7 @@ When the checklist is finished you should be able to tag an rc from the newly cr
 
 The following steps are to be taken on the main branch (via PR) prior to branching:
 
-1. Check everything is in the "What's New" and copy edit and reorder the entries.
+1. Check everything is in the "What's New", copy edit and reorder the entries.
 1. Update the `.mailmap` and `.zenodo.json` files. These are metadata files about the authorship of the code.
    1. The `.mailmap` file needs updating manually, to remove any duplicates and where possible to add peoples real names. The best way to do this is to first run `git shortlog -es vX.Ydev..HEAD` where `vX.Y` is the previous release number. Look down this list and check for duplicates and people without real names. Edit the `.mailmap` file until all these are fixed.
    2. Next run the `tools/update_zenodo.py` file, this script uses the output of `git shortlog` to update the `.zenodo.json` file. Check the printed output of the script and the diff for sanity.
