@@ -103,7 +103,7 @@ Post to:
 Message
 -------
 
-The SunPy Project present to you, the latest release of `sunpy`, version X.Y.
+The SunPy Project presents to you the latest release of `sunpy`, version X.Y.
 
 In this major release new features include:
 
