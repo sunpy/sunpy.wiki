@@ -100,28 +100,28 @@ Post to:
   - [Solar news mailing list](https://solarnews.nso.edu/)
 
 ```text
-Email Template
------
+Message
+-------
 
-Dear all,
+The SunPy Project present to you the latest release of sunpy, version X.Y.
+In this major release new features include:
 
-The SunPy developers present to you the latest release of sunpy <version>.
-In this update the headline fixes are <fill in>
+- A
+- B
+- C
+- D
 
-The full changelog is:
+There are also plenty of bug fixes, documentation improvements, and several removals of deprecated functionality.
 
-<fill in>
+The full what’s new can be found at [What’s New in sunpy X.Y? — sunpy X.Y documentation 2](https://docs.sunpy.org/en/stable/whatsnew/X.Y.html), and the full changelog at [Full Changelog — sunpy X.Y documentation](https://docs.sunpy.org/en/stable/whatsnew/changelog.html).
 
-To update you can run these following commands:
+To update you can run either:
 
-pip users:
+“pip install --upgrade sunpy” (for pip users)
+“conda update sunpy” (for conda users)
 
-pip install --upgrade sunpy
+:clap: Finally, we would like to give a shout out to new contributors to sunpy for this major release: < list all names >.
 
-Conda Users:
-
-conda update sunpy
-
-Please enjoy,
-The SunPy Developers
+SunPy is a community powered project, and would not exist without continual input from contributors around the world!
 ```
+
