@@ -105,7 +105,7 @@ Email Template
 
 Dear all,
 
-The SunPy developers present to you the latest release of SunPy <version>.
+The SunPy developers present to you the latest release of sunpy <version>.
 In this update the headline fixes are <fill in>
 
 The full changelog is:
