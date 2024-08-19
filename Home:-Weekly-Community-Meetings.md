@@ -9,4 +9,4 @@ Community members should feel free to edit the agenda and add items as appropria
 Agenda items not covered at this week's meeting will be bumped to the agenda for the following week.
 Typically, the lead developer or deputy lead developer will announce the community meeting in the chat a few hours prior to the start of the meeting.
 
-[Agenda and notes should be added here](https://demo.hedgedoc.org/GAEnxycXQcCQLrAFN7ie8A?edit) before/during the meeting. After each meeting, the notes will be copied into the archive linked above.
+Agenda and notes should be added here before/during the meeting. After each meeting, the notes will be copied into the archive linked above.

@@ -125,4 +125,3 @@ To update you can run either:
 
 SunPy is a community powered project, and would not exist without continual input from contributors around the world!
 ```
-

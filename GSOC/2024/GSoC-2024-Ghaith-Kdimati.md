@@ -255,7 +255,7 @@ A couple of notes concerning the schedule:
 
 - Reviewing feedback
 - Finalizing issue #42.
-- Woking on issue #134 concerning cleaning up sunkit_image.trace API
+- Working on issue #134 concerning cleaning up sunkit_image.trace API
 
 ### WEEK 4
 
@@ -265,7 +265,7 @@ A couple of notes concerning the schedule:
 ### WEEK 5
 
 - Reviewing feedback
-- Woking on issue #5 concerning figuring out what from SunPy core can be moved to sunkit-image
+- Working on issue #5 concerning figuring out what from SunPy core can be moved to sunkit-image
 - Working on issue #68 by completing the pull request 6
 
 ### WEEK 6

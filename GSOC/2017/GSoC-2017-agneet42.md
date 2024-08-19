@@ -57,7 +57,7 @@ A few important issues need to be discussed with the mentors such as whether ste
 
 The IDL code has been from [here](https://hesperia.gsfc.nasa.gov/ssw/gen/idl/solar/diff_rot.pro).
 
-The code has a function/s like a diff_rot function which calculates differential rotation of the sun given a duration, latitude, a rotation type and a frame time. It uses astropy.units to take the inputs of duration and latitude where latitude is a heliographic coordinate latitude in Degrees and a rot_hpc function where variables x and y are used which are astropy.units.Quantites representing Helio-projective x and y coordinates in arcseconds, respectively.
+The code has a function/s like a diff_rot function which calculates differential rotation of the sun given a duration, latitude, a rotation type and a frame time. It uses astropy.units to take the inputs of duration and latitude where latitude is a heliographic coordinate latitude in Degrees and a rot_hpc function where variables x and y are used which are astropy.units.Quantities representing Helio-projective x and y coordinates in arcseconds, respectively.
 
 The aim of this module is to ensure that the sunpy.coordinates functionality is used in all the coordinate conversion code. For example, in rot_hpc, we need to check whether the input is a sunpy-coordinate and then convert it to heliographic coordinates. As all the new rotated coordinates are calculated in the heliographic coordinate system. Also, rot_hpc was named so to make it explicit that helioprojective coordinates are being input and returned. So the name too has to change to something less specific
 

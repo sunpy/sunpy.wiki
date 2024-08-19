@@ -48,7 +48,7 @@ SunPy is a package for solar physics that is also used for solar data analysis. 
 
 ### Motivation
 
-The Helioviewer API is quite extensive and it is difficult to cover all the functionlities provided by the API. In the current scenario, a user can only access the JPEG images and meta information of these files. Thus a low level wrapper can be implemented for all the API. One of the main aims of this module is the implement this as if will help the clients write fancy clients in python for the API.
+The Helioviewer API is quite extensive and it is difficult to cover all the functionalities provided by the API. In the current scenario, a user can only access the JPEG images and meta information of these files. Thus a low level wrapper can be implemented for all the API. One of the main aims of this module is the implement this as if will help the clients write fancy clients in python for the API.
 
 ### Deliverables
 

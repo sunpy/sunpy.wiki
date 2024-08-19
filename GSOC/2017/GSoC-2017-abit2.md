@@ -118,7 +118,7 @@ Presently it will be implemented on sunpycube package, it may change depending o
 
 The problem we are trying to solve is that there is a series of maps in a SJI file which requires a class that can store the wcs, meta and data, and also has necessary tools for analysis and visualisation. The IRISSJI class will solve this problem and enable users to do different operations like analysis and visualisation.
 
-Making changes in the sunpycube (atmost 1 week). I think I will save 2-3 days here.
+Making changes in the sunpycube (at most 1 week). I think I will save 2-3 days here.
 
 Making the class of IRISSJI with init and preprocessing the data and a few basic functions (1 week).
 
@@ -138,7 +138,7 @@ This will enable user to create the raster objects with raster files and make an
 
 The wishlist of the functionalities for IRIS-Raster Object will include function that will enable users to truncate data and calibrate. The requirements of different tools will be given by the IRIS team in the ([link](https://github.com/sunpy/irispy/wiki/Requirements%5CWishlist-for-an-IRIS-Raster-Object)).
 
-Improving on the present code like supporting the sit and stare observation (atmost 3-4 days, If we use the present code to develop).
+Improving on the present code like supporting the sit and stare observation (at most 3-4 days, If we use the present code to develop).
 
 Writing tools for calibration, tools to convert to physical unit, rotation. (8-10 days).
 
