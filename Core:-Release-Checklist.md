@@ -84,7 +84,7 @@ _For a major release:_
 
 Post to:
 
-- [ ] Twitter
+- [ ] Mastodon
 
 ### Email
 
