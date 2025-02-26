@@ -8,22 +8,10 @@ In most cases, PRs which haven't been merged within a week of the release will b
 
 | Release              | Scheduled Date | Actual Date |
 | -------------------- | -------------- | ----------- |
-| v10.1 Release        | 2028-11-03     |             |
-| v10.1 Feature Freeze | 2028-10-20     |             |
-| v10.0 Release        | 2028-05-05     |             |
-| v10.0 Feature Freeze | 2028-04-21     |             |
-| v9.1 Release         | 2027-11-05     |             |
-| v9.1 Feature Freeze  | 2027-10-22     |             |
-| v9.0 Release         | 2027-05-07     |             |
-| v9.0 Feature Freeze  | 2027-04-23     |             |
-| v8.1 Release         | 2026-11-06     |             |
-| v8.1 Feature Freeze  | 2026-10-23     |             |
-| v8.0 Release         | 2026-05-01     |             |
-| v8.0 Feature Freeze  | 2026-04-17     |             |
-| v7.1 Release         | 2025-11-07     |             |
-| v7.1 Feature Freeze  | 2025-10-17     |             |
-| v7.0 Release         | 2025-05-02     |             |
-| v7.0 Feature Freeze  | 2025-04-18     |             |
+| v7.1 Release         | 2025-12-05     |             |
+| v7.1 Feature Freeze  | 2025-11-21     |             |
+| v7.0 Release         | 2025-05-30     |             |
+| v7.0 Feature Freeze  | 2025-05-16     |             |
 | v6.1 Release         | 2024-11-01     | 2025-02-24  |
 | v6.1 Feature Freeze  | 2024-10-18     |             |
 | v6.0 Release         | 2024-05-01     | 2024-07-19  |
