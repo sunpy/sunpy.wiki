@@ -38,7 +38,8 @@ Once this is done there is a couple of things left to do before the first rc rel
 1. Create a new backport label for the newly created branch (https://github.com/sunpy/sunpy/labels).
    The label should have the name "backport X.Y" and description "on-merge: backport to X.Y".
 2. Update the `sub_package_update.yml` file with the new backport labels.
-3. On release branches we use the milestone checker in the Giles bot to ensure that all backport PRs are attached to a release.
+3. Update `scheduled_builds.yml` to add the new branch version.
+4. On release branches we use the milestone checker in the Giles bot to ensure that all backport PRs are attached to a release.
    We need to enable this by editing the `pyproject.toml` file. Add the following to this file, somewhere under the `[tool.gilesbot]` heading:
 
    ```yaml
@@ -47,14 +48,14 @@ Once this is done there is a couple of things left to do before the first rc rel
    missing_message_long = "This pull request does not have a milestone assigned to it. Only maintainers can change this, so you don't need to worry about it. :smile:"
    ```
 
-4. Remove all changelog fragments on the main branch.
+5. Remove all changelog fragments on the main branch.
 
-4. Commit (and PR) the removed changelog fragments to main.
+6. Commit (and PR) the removed changelog fragments to main.
 
-5. Tag the main branch with the "start of development" tag for the next version using `git tag vX.Ydev` So if you just branched 3.0 you would tag main with `v3.1dev`.
+7. Tag the main branch with the "start of development" tag for the next version using `git tag vX.Ydev` So if you just branched 3.0 you would tag main with `v3.1dev`.
    Push this tag to upstream with `git push upstream vX.Ydev`.
 
-6. Enable the new branch on read the docs. Mark it as hidden, so it does not show up on the version picker.
+8. Enable the new branch on read the docs. Mark it as hidden, so it does not show up on the version picker.
    This is mainly to ensure that the builds work on that branch.
 
 ## Pre-releases
