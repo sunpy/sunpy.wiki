@@ -12,7 +12,8 @@ The following steps are to be taken on the main branch (via PR) prior to branchi
    1. The `.mailmap` file needs updating manually, to remove any duplicates and where possible to add peoples real names. The best way to do this is to first run `git shortlog -es vX.Ydev..HEAD` where `vX.Y` is the previous release number. Look down this list and check for duplicates and people without real names. Edit the `.mailmap` file until all these are fixed.
    2. Next run the `tools/update_zenodo.py` file, this script uses the output of `git shortlog` to update the `.zenodo.json` file. Check the printed output of the script and the diff for sanity.
 1. Update the vendored modules in `/sunpy/extern/` if they need updating, these should be copied from their latest releases on GitHub.
-1. Update the stored `sunpy/net/vso/data/attrs.json` and `sunpy/net/jsoc/data/attrs.json` files by running the `tools/update_attrs_json.py` file, commit and PR the changes.
+1. Update the stored `attrs.json` files used by our clients by running the `tools/update_attrs_json.py` file, commit and PR the changes.
+1. Generate list of package versions to bump using `tools/version_bumps.py` and then manually update the `pyproject.toml` and the whatsnew.
 1. Check if the API stability yaml needs updating.
 1. Generate the statistics for the what's new with with `./tools/generate_releaserst.xsh X.Y.0 vX.Zdev --pat=<YOUR GH PAT>`, where `X.Y` is the previous major version number and `X.Z` is the version of the dev tag since that last major release.
    An example is for 6.0.0 rc1, you write `5.1.0 v6.0dev`
