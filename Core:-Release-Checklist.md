@@ -2,7 +2,8 @@
 
 ## Before major releases
 
-- [ ] Ensure What's New have been finalised at feature freeze time.
+- [ ] Ensure zenodo.json and .mailmap are upto date.
+- [ ] Ensure What's New have been finalised at feature freeze time, including author info from updated .mailmap.
 - [ ] Do a conda-forge build for at least one of the release candidates.
 - [ ] Check license end year and update if needed.
 
