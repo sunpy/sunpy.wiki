@@ -88,7 +88,7 @@ Post to:
 - [ ] Mastodon
 
 ```text
-We are pleased to announce the latest release of the SunPy core library. A Python package for solar physics research. For more information about what's included in this release see [What’s New in sunpy X.Y? — sunpy X.Y documentation 2](https://docs.sunpy.org/en/stable/whatsnew/X.Y.html).
+We are pleased to announce the latest release of the SunPy core library - version X.Y.Z. A Python package for solar physics research. For more information about what's included in this release see [What’s New in sunpy X.Y? — sunpy X.Y documentation 2](https://docs.sunpy.org/en/stable/whatsnew/X.Y.html).
 
 [Attach a picture from the what's new]
 ```
