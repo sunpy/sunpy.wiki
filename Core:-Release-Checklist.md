@@ -87,6 +87,12 @@ Post to:
 
 - [ ] Mastodon
 
+```text
+We are pleased to announce the latest release of the SunPy core library. A Python package for solar physics research. For more information about what's included in this release see [What’s New in sunpy X.Y? — sunpy X.Y documentation 2](https://docs.sunpy.org/en/stable/whatsnew/X.Y.html).
+
+[Attach a picture from the what's new]
+```
+
 ### Email
 
 - [ ] Post release announcement to [OpenAstronomy discourse](https://community.openastronomy.org/c/sunpy/5)
@@ -104,7 +110,7 @@ Post to:
 Message
 -------
 
-The SunPy Project presents to you the latest release of `sunpy`, version X.Y.
+The SunPy Project is pleased to announce the latest release of `sunpy`, version X.Y.
 
 In this major release new features include:
 
