@@ -8,7 +8,7 @@ In most cases, PRs which haven't been merged within a week of the release will b
 
 | Release              | Scheduled Date | Actual Date |
 | -------------------- | -------------- | ----------- |
-| v8.1 Release         | 2026-12-05     |             |
+| v8.1 Release         | 2026-12-04     |             |
 | v8.1 Feature Freeze  | 2026-11-27     |             |
 | v8.0 Release         | 2026-06-06     |             |
 | v8.0 Feature Freeze  | 2026-05-23     |             |
