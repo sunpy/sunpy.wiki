@@ -2,10 +2,10 @@
 
 ## Before major releases
 
-- [ ] Ensure zenodo.json and .mailmap are upto date.
-- [ ] Ensure What's New have been finalised at feature freeze time, including author info from updated .mailmap.
-- [ ] Do a conda-forge build for at least one of the release candidates.
-- [ ] Check license end year and update if needed.
+- [x] Ensure zenodo.json and .mailmap are upto date.
+- [x] Ensure What's New have been finalised at feature freeze time, including author info from updated .mailmap.
+- [x] Do a conda-forge build for at least one of the release candidates.
+- [x] Check license end year and update if needed.
 
 ## Before release candidates
 
@@ -21,7 +21,7 @@ Set the release version environment variable:
 export SUNPY_VERSION="X.Y.Z"
 ```
 
-- [ ] Update the changelog using [towncrier](https://pypi.org/project/towncrier/) (not for rc releases):
+- [x] Update the changelog using [towncrier](https://pypi.org/project/towncrier/) (not for rc releases):
 
 ```bash
 towncrier build --version $SUNPY_VERSION
@@ -29,14 +29,14 @@ towncrier build --version $SUNPY_VERSION
 
 **if it's a rc release do not do this**, the changelog is only rendered automatically in the documentation for pre-releases.
 
-- [ ] Commit the changes
+- [x] Commit the changes
 
 ```bash
 git add .
 git commit -m "Release v$SUNPY_VERSION"
 ```
 
-- [ ] Push directly to the release branch on SunPy
+- [x] Push directly to the release branch on SunPy
 
 ```bash
 git push upstream X.Y
