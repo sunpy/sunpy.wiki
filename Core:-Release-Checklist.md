@@ -75,9 +75,9 @@ _For a major release:_
 
 - [x] cherry-pick the commit where the changelog was rendered to the main branch.
 - [x] Add the new release to the CRON CI at https://github.com/sunpy/sunpy/blob/main/.github/workflows/scheduled_builds.yml
-- [ ] Update the major version shown on https://sunpy.org/ in the [sunpy.org repo](https://github.com/sunpy/sunpy.org).
-- [ ] Add a new [label](https://github.com/sunpy/sunpy/labels) called "backport x.y", and if releasing a x.0 version remove old backport labels.
-- [ ] Update the dates in the [release calendar](https://github.com/sunpy/sunpy/wiki/Core%3A-Release-Calendar) with the actual release date
+- [x] Update the major version shown on https://sunpy.org/ in the [sunpy.org repo](https://github.com/sunpy/sunpy.org).
+- [x] Add a new [label](https://github.com/sunpy/sunpy/labels) called "backport x.y", and if releasing a x.0 version remove old backport labels.
+- [x] Update the dates in the [release calendar](https://github.com/sunpy/sunpy/wiki/Core%3A-Release-Calendar) with the actual release date
 
 ## Announcements
 
