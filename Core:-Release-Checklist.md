@@ -68,12 +68,12 @@ This will (re)start the tag job on [GitHub Actions](https://github.com/sunpy/sun
 - [ ] Make sure all builds of sunpy are complete and uploaded (conda-forge and wheels)
 - [ ] Create the release on GitHub releases, copy the changelog into the description. The following pandoc command will convert it to markdown: `pandoc --wrap=none -t markdown_strict CHANGELOG.rst > changelog.md`, which can then be copy-pasted from.
 - [x] Ensure the tag has built on read the docs and the "stable" marker has been updated. **Ensure that all the gallery examples have built correctly, restart the build if not**.
-- [ ] Close milestone associated with the release on the [milestones page](https://github.com/sunpy/sunpy/milestones)
+- [x] Close milestone associated with the release on the [milestones page](https://github.com/sunpy/sunpy/milestones)
 - [x] Open an extra milestone for the version after, we want to keep two future versions milestone active.
 
 _For a major release:_
 
-- [ ] cherry-pick the commit where the changelog was rendered to the main branch.
+- [x] cherry-pick the commit where the changelog was rendered to the main branch.
 - [ ] Add the new release to the CRON CI at https://github.com/sunpy/sunpy/blob/main/.github/workflows/scheduled_builds.yml
 - [ ] Update the major version shown on https://sunpy.org/ in the [sunpy.org repo](https://github.com/sunpy/sunpy.org).
 - [ ] Add a new [label](https://github.com/sunpy/sunpy/labels) called "backport x.y", and if releasing a x.0 version remove old backport labels.
