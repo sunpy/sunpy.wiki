@@ -1,5 +1,3 @@
-# Adding figure test to a new repo.
-
 1. Create, update, and merge CircleCI config to a branch (see sunpy core repo for example https://github.com/sunpy/sunpy/tree/9998761bc4f05b58d0b426102a571ca89481da05/.circleci)
 1. Configure project on CircleCI
 1. Generate password less ssh key
