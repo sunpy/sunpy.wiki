@@ -61,7 +61,7 @@ If there is an issue at this step, either fix in the main sunpy repo, or a fix t
 Since we use tags you will need to update the tag and force push it.
 This will (re)start the tag job on [GitHub Actions](https://github.com/sunpy/sunpy/actions)
 
-- [ ] Update the conda forge [sunpy-feedstock repo](https://github.com/conda-forge/sunpy-feedstock), the bot will do it (normally) but can be slow. **For release candidates** follow the [instructions for doing a pre-release on conda-forge](https://conda-forge.org/docs/maintainer/knowledge_base.html#pre-release-builds).
+- [x] Update the conda forge [sunpy-feedstock repo](https://github.com/conda-forge/sunpy-feedstock), the bot will do it (normally) but can be slow. **For release candidates** follow the [instructions for doing a pre-release on conda-forge](https://conda-forge.org/docs/maintainer/knowledge_base.html#pre-release-builds).
 
 ## After Release
 
