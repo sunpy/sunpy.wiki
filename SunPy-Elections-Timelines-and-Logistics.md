@@ -16,7 +16,7 @@ We should open mid July (4 of weeks before Sept 1st) nominations should open
 gantt
     title Steering Committee Election Timeline (Shortest Possible)
     dateFormat X
-    axisFormat week %s
+    axisFormat %s weeks
     tickInterval 1second
     todayMarker off
 
