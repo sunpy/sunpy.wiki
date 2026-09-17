@@ -39,13 +39,12 @@ There's no deadline or timeline for this, this can happen at any time of the yea
 
 # Steering Committee Election History
 
-1st round: Stuart Mumford, Albert Shih, Laura Hayes - started in Sept 2024
+1st round: Stuart Mumford (3 year term), Laura Hayes (2 year term), Albert Shih (1 year term) - started in Sept 2024
 
 2nd round - Shane Maloney came on for Albert Shih
             Stuart Mumford, Shane Maloney, Laura Hayes - started in Sept 2025
 
-3rd round - Laura to come off Steering committee
-            or Laura to rejoin. 
+3rd round - Laura term expired
 
 
 
