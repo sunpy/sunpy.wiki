@@ -33,7 +33,9 @@ gantt
 
 Short path - a custodian nomination open for 2 weeks for another other custodian to reject, and then 5 custodians approve
 Any project custodian can request that a nomination goes through election.
+
 This takes three weeks. 
+
 There's no deadline or timeline for this, this can happen at any time of the year.
 
 
