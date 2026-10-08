@@ -21,7 +21,7 @@ Set the release version environment variable:
 export SUNPY_VERSION="X.Y.Z"
 ```
 
-- [ ] Update the changelog using [towncrier](https://pypi.org/project/towncrier/) (not for rc releases):
+- [x] Update the changelog using [towncrier](https://pypi.org/project/towncrier/) (not for rc releases):
 
 ```bash
 towncrier build --version $SUNPY_VERSION
@@ -29,14 +29,14 @@ towncrier build --version $SUNPY_VERSION
 
 **if it's a rc release do not do this**, the changelog is only rendered automatically in the documentation for pre-releases.
 
-- [ ] Commit the changes
+- [x] Commit the changes
 
 ```bash
 git add .
 git commit -m "Release v$SUNPY_VERSION"
 ```
 
-- [ ] Push directly to the release branch on SunPy
+- [x] Push directly to the release branch on SunPy
 
 ```bash
 git push upstream X.Y
