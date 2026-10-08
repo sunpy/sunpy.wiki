@@ -47,7 +47,7 @@ git push upstream X.Y
 
 If you need to fix anything do so on the branch and forward port to main as need be (to reduce the CI builds).
 
-- [ ] Tag on and push (the tag is the full version number preceded by a `v`)
+- [x] Tag on and push (the tag is the full version number preceded by a `v`)
 
 ```bash
 git checkout X.Y
