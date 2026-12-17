@@ -44,7 +44,7 @@ Once this is done there is a couple of things left to do before the first rc rel
    ```
 1. Create a new backport label for the newly created branch (https://github.com/sunpy/sunpy/labels).
    The label should have the name "backport X.Y" and description "on-merge: backport to X.Y".
-1. Update the `sub_package_update.yml` file with the new backport labels (on main and release branch).
+1. Update `scheduled_builds.yml` to add the new branch version (on main and release branch).
 1. Remove all changelog fragments on the main branch.
 1. Commit (and PR) the removed changelog fragments to main.
 1. Tag the main branch with the "start of development" tag for the next version using `git tag vX.Ydev` So if you just branched 3.0 you would tag main with `v3.1dev`.
